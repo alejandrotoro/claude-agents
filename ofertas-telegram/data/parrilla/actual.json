@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T09:52:38-05:00",
+ "actualizado": "2026-11-29T14:26:26-05:00",
  "productos": {
   "afilador": "Afilador de cuchillos",
   "guantes": "Guantes térmicos",
@@ -24,7 +24,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:122506237",
@@ -42,7 +42,25 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
+  },
+  {
+   "id": "falabella:154857614",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Pro Multifuncional Mango Ergonómico · TECNOHOGAR JS",
+   "url": "https://www.falabella.com.co/falabella-co/product/154857613/afilador-de-cuchillos-pro-multifuncional-mango-ergonomico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/154857614_01/public",
+   "moneda": "COP",
+   "precio": 19900,
+   "precio_antes": 49900,
+   "descuento": 60,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T14:26:26-05:00",
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119411286",
@@ -60,7 +78,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594822",
@@ -78,7 +96,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:128176737",
@@ -96,7 +114,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:641860",
@@ -114,7 +132,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:133407703",
@@ -132,7 +150,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:713011",
@@ -150,25 +168,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B079J4KT8H",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Grilling Accessories, Grill Tools, Fathers Day Grilling Gifts for dad, Heavy Duty Stainless Steel Grill Set BBQ Grill Accessories for Outdoor Grill with Aluminum Case and Apron",
-   "url": "https://www.amazon.com/dp/B079J4KT8H",
-   "imagen": "https://m.media-amazon.com/images/I/81i+4JZR+dL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 25.64,
-   "precio_antes": 59.99,
-   "descuento": 57,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:122506452",
@@ -186,7 +186,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:158636880",
@@ -204,7 +204,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151986592",
@@ -222,7 +222,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:3048260",
@@ -240,7 +240,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119405533",
@@ -258,7 +258,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594826",
@@ -276,7 +276,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:122505408",
@@ -294,7 +294,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:140427101",
@@ -312,7 +312,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $759.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:9937712578839",
@@ -330,25 +330,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B079WWFZY6",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "4-in-1 Kitchen Knife Accessories: 3-Stage Knife Sharpener Helps Repair, Restore, Polish Blades and Cut-Resistant Glove (Black)",
-   "url": "https://www.amazon.com/dp/B079WWFZY6",
-   "imagen": "https://m.media-amazon.com/images/I/81Zk39cqnvL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 14.99,
-   "precio_antes": 30,
-   "descuento": 50,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:141447306",
@@ -366,7 +348,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:141020326",
@@ -384,7 +366,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594825",
@@ -402,7 +384,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:158869425",
@@ -420,7 +402,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119410981",
@@ -438,7 +420,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594821",
@@ -456,25 +438,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0BZ84MYP4",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Canvas Aprons for Men Women, Heavy Duty BBQ Apron with Pockets",
-   "url": "https://www.amazon.com/dp/B0BZ84MYP4",
-   "imagen": "https://m.media-amazon.com/images/I/71J942YDRoL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 11.99,
-   "precio_antes": 22.99,
-   "descuento": 48,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:176109",
@@ -492,7 +456,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151515769",
@@ -510,7 +474,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120766199",
@@ -528,7 +492,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $189.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151516276",
@@ -546,7 +510,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $256.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:125442232",
@@ -564,7 +528,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:154857334",
@@ -582,7 +546,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:155086158",
@@ -600,7 +564,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119256654",
@@ -618,7 +582,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705364",
@@ -636,7 +600,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152077751",
@@ -654,25 +618,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B07GJXT272",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Henckels Handheld Knife Sharpener, Easy to Use, Ergonomic Non-Slip Handle",
-   "url": "https://www.amazon.com/dp/B07GJXT272",
-   "imagen": "https://m.media-amazon.com/images/I/51unv28LClL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 13.99,
-   "precio_antes": 24.99,
-   "descuento": 44,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152211495",
@@ -690,25 +636,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $911.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B01MXDZ367",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Zwilling 4-Stage Ultra-Sharp Knife Sharpener, Easy to Use Safe No Slip Base",
-   "url": "https://www.amazon.com/dp/B01MXDZ367",
-   "imagen": "https://m.media-amazon.com/images/I/71S3AIC2XAL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 19.99,
-   "precio_antes": 34.99,
-   "descuento": 43,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:141130001",
@@ -726,7 +654,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $363.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:3076198",
@@ -744,7 +672,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:469989",
@@ -762,7 +690,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:156317524",
@@ -780,7 +708,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:655264",
@@ -798,7 +726,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:156317075",
@@ -816,7 +744,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:69567366",
@@ -834,7 +762,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:10406448988439",
@@ -852,25 +780,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0HHLRBTKN",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Rolling Knife Sharpener, Knife Sharpener with Diamond & Ceramic Sharpening Discs, 15° & 20° Magnetic Angle Guides for Kitchen, Chef, Pocket & Hard Steel Knives",
-   "url": "https://www.amazon.com/dp/B0HHLRBTKN",
-   "imagen": "https://m.media-amazon.com/images/I/61dev7fDSfL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 37.99,
-   "precio_antes": 61.89,
-   "descuento": 39,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:147783408",
@@ -888,7 +798,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:147782969",
@@ -906,7 +816,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $578.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:655265",
@@ -924,7 +834,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:8214431662359",
@@ -942,25 +852,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0HQ6CTS5R",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Electric Knife Sharpener 100% Diamond Abrasives, 3 Stages Knife Sharpener",
-   "url": "https://www.amazon.com/dp/B0HQ6CTS5R",
-   "imagen": "https://m.media-amazon.com/images/I/61OpFS3PEeL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 62.69,
-   "precio_antes": 99.99,
-   "descuento": 37,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:469988",
@@ -978,7 +870,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:547012",
@@ -996,7 +888,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:147783284",
@@ -1014,7 +906,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $685.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:10370772861207",
@@ -1032,25 +924,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0BLXSCGL8",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "5 Precision Adjust Knife Sharpener- 3-Stage Premium Kitchen Knife Sharpener",
-   "url": "https://www.amazon.com/dp/B0BLXSCGL8",
-   "imagen": "https://m.media-amazon.com/images/I/51DaIRUdRUL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 32.28,
-   "precio_antes": 49.99,
-   "descuento": 35,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120846496",
@@ -1068,7 +942,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $319.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:655266",
@@ -1086,25 +960,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0FN7XKP9C",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "5-in-1 Electric Knife Sharpener for Kitchen Knives-Scissor Sharpener",
-   "url": "https://www.amazon.com/dp/B0FN7XKP9C",
-   "imagen": "https://m.media-amazon.com/images/I/61-VBkc38bL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 39.79,
-   "precio_antes": 59.99,
-   "descuento": 34,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152176238",
@@ -1122,7 +978,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:72947305",
@@ -1140,7 +996,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:654204",
@@ -1158,25 +1014,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B09PZDXSLL",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Orange Ninja Serrated & Kitchen Knife Sharpener – 4-Stage Sharpening Tool",
-   "url": "https://www.amazon.com/dp/B09PZDXSLL",
-   "imagen": "https://m.media-amazon.com/images/I/61fhLli2yzL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 23.74,
-   "precio_antes": 35.99,
-   "descuento": 34,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594839",
@@ -1194,25 +1032,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "falabella:145667077",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador De Cuchillos Eléctrico · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/145667076/Afilador-De-Cuchillos-Electrico",
-   "imagen": "https://media.falabella.com.co/falabellaCO/145667077_01/public",
-   "moneda": "COP",
-   "precio": 39990,
-   "precio_antes": 59990,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119722343",
@@ -1230,7 +1050,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:712327",
@@ -1248,7 +1068,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:133236560",
@@ -1266,7 +1086,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:142024518",
@@ -1284,7 +1104,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $391.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705365",
@@ -1302,7 +1122,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705273",
@@ -1320,7 +1140,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705276",
@@ -1338,25 +1158,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B01L8MUHIS",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "SHARPAL 101N 6-in-1 Pocket Knife Sharpener & Survival Tool",
-   "url": "https://www.amazon.com/dp/B01L8MUHIS",
-   "imagen": "https://m.media-amazon.com/images/I/71xgBDwsHvL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 9.99,
-   "precio_antes": 14.99,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594829",
@@ -1374,7 +1176,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594836",
@@ -1392,7 +1194,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
+  },
+  {
+   "id": "falabella:118841325",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador de cuchillos Profio acero inoxidable · TRAMONTINA",
+   "url": "https://www.falabella.com.co/falabella-co/product/118841320/Afilador-de-cuchillos-Tramontina-Profio-acero-inoxidable",
+   "imagen": "https://media.falabella.com.co/sodimacCO/312288_1/public",
+   "moneda": "COP",
+   "precio": 199900,
+   "precio_antes": 294900,
+   "descuento": 32,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T14:26:26-05:00",
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:312288",
@@ -1410,7 +1230,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:9872927949079",
@@ -1428,7 +1248,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152601346",
@@ -1446,7 +1266,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120845930",
@@ -1464,7 +1284,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $501.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152086540",
@@ -1482,7 +1302,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:158775722",
@@ -1500,7 +1320,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $1.024.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:141129782",
@@ -1518,7 +1338,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $394.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705246",
@@ -1536,7 +1356,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151080689",
@@ -1554,7 +1374,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $244.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746382659680",
@@ -1572,7 +1392,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746377744480",
@@ -1590,7 +1410,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:141128151",
@@ -1608,7 +1428,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $902.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:8214429270295",
@@ -1626,7 +1446,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:10059069948183",
@@ -1644,7 +1464,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:8212667433239",
@@ -1662,7 +1482,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746379087968",
@@ -1680,7 +1500,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458491007072",
@@ -1698,7 +1518,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152211493",
@@ -1716,7 +1536,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $744.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119409002",
@@ -1734,7 +1554,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594823",
@@ -1752,7 +1572,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119405846",
@@ -1770,7 +1590,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594824",
@@ -1788,7 +1608,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152079980",
@@ -1806,7 +1626,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053306976",
@@ -1824,7 +1644,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458490876000",
@@ -1842,7 +1662,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458490941536",
@@ -1860,7 +1680,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458490810464",
@@ -1878,7 +1698,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378367072",
@@ -1896,7 +1716,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378956896",
@@ -1914,7 +1734,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378891360",
@@ -1932,7 +1752,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458490581088",
@@ -1950,7 +1770,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458490646624",
@@ -1968,7 +1788,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458490548320",
@@ -1986,7 +1806,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746375549024",
@@ -2004,7 +1824,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:9289117237527",
@@ -2022,7 +1842,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313052946528",
@@ -2040,7 +1860,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053110368",
@@ -2058,7 +1878,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313052979296",
@@ -2076,7 +1896,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053143136",
@@ -2094,7 +1914,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053241440",
@@ -2112,7 +1932,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053208672",
@@ -2130,7 +1950,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053274208",
@@ -2148,7 +1968,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053175904",
@@ -2166,7 +1986,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313053044832",
@@ -2184,7 +2004,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458488811616",
@@ -2202,7 +2022,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458488746080",
@@ -2220,7 +2040,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458488516704",
@@ -2238,7 +2058,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458488582240",
@@ -2256,7 +2076,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458488385632",
@@ -2274,7 +2094,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458487631968",
@@ -2292,7 +2112,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458484944992",
@@ -2310,7 +2130,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458486452320",
@@ -2328,7 +2148,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458483404896",
@@ -2346,7 +2166,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458482094176",
@@ -2364,7 +2184,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458481078368",
@@ -2382,7 +2202,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458475180128",
@@ -2400,7 +2220,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458474197088",
@@ -2418,7 +2238,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458472296544",
@@ -2436,7 +2256,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458465546336",
@@ -2454,7 +2274,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458463481952",
@@ -2472,7 +2292,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458462105696",
@@ -2490,7 +2310,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458460991584",
@@ -2508,7 +2328,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458455584864",
@@ -2526,7 +2346,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458460172384",
@@ -2544,7 +2364,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458454241376",
@@ -2562,7 +2382,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458452734048",
@@ -2580,7 +2400,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746384003168",
@@ -2598,7 +2418,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378661984",
@@ -2616,7 +2436,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378563680",
@@ -2634,7 +2454,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458449784928",
@@ -2652,7 +2472,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458448932960",
@@ -2670,7 +2490,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458447720544",
@@ -2688,7 +2508,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458446377056",
@@ -2706,7 +2526,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746374107232",
@@ -2724,7 +2544,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746375057504",
@@ -2742,7 +2562,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746373976160",
@@ -2760,7 +2580,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458445426784",
@@ -2778,7 +2598,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458439135328",
@@ -2796,7 +2616,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458440806496",
@@ -2814,7 +2634,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458438152288",
@@ -2832,7 +2652,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458436579424",
@@ -2850,7 +2670,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458435301472",
@@ -2868,7 +2688,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458432581728",
@@ -2886,7 +2706,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458431434848",
@@ -2904,7 +2724,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15420715991136",
@@ -2922,7 +2742,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458428289120",
@@ -2940,7 +2760,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458424979552",
@@ -2958,7 +2778,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383609952",
@@ -2976,7 +2796,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383675488",
@@ -2994,7 +2814,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383511648",
@@ -3012,7 +2832,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383347808",
@@ -3030,7 +2850,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383151200",
@@ -3048,7 +2868,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458423177312",
@@ -3066,7 +2886,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746377252960",
@@ -3084,7 +2904,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458411348064",
@@ -3102,7 +2922,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:718442",
@@ -3120,7 +2940,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378465376",
@@ -3138,7 +2958,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458409578592",
@@ -3156,7 +2976,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458408300640",
@@ -3174,7 +2994,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458405974112",
@@ -3192,7 +3012,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458404401248",
@@ -3210,7 +3030,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458401026144",
@@ -3228,7 +3048,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458397388896",
@@ -3246,7 +3066,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458396078176",
@@ -3264,7 +3084,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746378793056",
@@ -3282,7 +3102,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458394931296",
@@ -3300,7 +3120,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458391162976",
@@ -3318,7 +3138,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458388639840",
@@ -3336,7 +3156,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458388508768",
@@ -3354,7 +3174,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458388213856",
@@ -3372,7 +3192,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458297970784",
@@ -3390,7 +3210,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383806560",
@@ -3408,7 +3228,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458292564064",
@@ -3426,7 +3246,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458291875936",
@@ -3444,7 +3264,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458290729056",
@@ -3462,7 +3282,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458280243296",
@@ -3480,43 +3300,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0CGGVHBQG",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "The Original Tumbler Rolling Knife Sharpener™ (Wood)",
-   "url": "https://www.amazon.com/dp/B0CGGVHBQG",
-   "imagen": "https://m.media-amazon.com/images/I/71Ul5pk96TL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 90.3,
-   "precio_antes": 129,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0DR3BHQMB",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Tumbler Pro Rolling Knife Sharpener™ (Black)",
-   "url": "https://www.amazon.com/dp/B0DR3BHQMB",
-   "imagen": "https://m.media-amazon.com/images/I/71YRYgbhugL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 111.3,
-   "precio_antes": 159,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458278015072",
@@ -3534,7 +3318,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458276868192",
@@ -3552,7 +3336,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458264776800",
@@ -3570,7 +3354,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458260451424",
@@ -3588,7 +3372,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594838",
@@ -3606,7 +3390,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:146092526",
@@ -3624,7 +3408,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120845638",
@@ -3642,7 +3426,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $577.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151084210",
@@ -3660,7 +3444,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $847.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:718441",
@@ -3678,7 +3462,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:160022635",
@@ -3696,7 +3480,7 @@
    "temporada": null,
    "nota": "Con tarjeta CMR: $235.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:133407287",
@@ -3714,7 +3498,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:718443",
@@ -3732,7 +3516,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:3126737",
@@ -3750,7 +3534,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:146689296",
@@ -3768,7 +3552,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:146704441",
@@ -3786,7 +3570,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151476777",
@@ -3804,7 +3588,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594828",
@@ -3822,7 +3606,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594832",
@@ -3840,7 +3624,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594834",
@@ -3858,7 +3642,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:123138345",
@@ -3876,7 +3660,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:524511",
@@ -3894,7 +3678,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:596288",
@@ -3912,7 +3696,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705277",
@@ -3930,7 +3714,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:718439",
@@ -3948,7 +3732,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152420252",
@@ -3966,7 +3750,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:122250235",
@@ -3984,7 +3768,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:703110",
@@ -4002,7 +3786,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:524508",
@@ -4020,7 +3804,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:524513",
@@ -4038,7 +3822,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:524512",
@@ -4056,7 +3840,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:524510",
@@ -4074,7 +3858,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:524509",
@@ -4092,25 +3876,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B01LYALUB3",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "KITCHEN PERFECTION Silicone Smoker Oven Gloves - Extreme Heat Resistant BBQ",
-   "url": "https://www.amazon.com/dp/B01LYALUB3",
-   "imagen": "https://m.media-amazon.com/images/I/71w6v+X4L-L._AC_UY218_.jpg",
-   "moneda": "USD",
-   "precio": 21.53,
-   "precio_antes": 29.12,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:159651580",
@@ -4128,7 +3894,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $934.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:705252",
@@ -4146,25 +3912,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0HJ7KPKC3",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "4-in-1 Electric Knife Sharpener for Home Cooks Kitchen",
-   "url": "https://www.amazon.com/dp/B0HJ7KPKC3",
-   "imagen": "https://m.media-amazon.com/images/I/71Nt6WWzD3L._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 59.99,
-   "precio_antes": 79.99,
-   "descuento": 25,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:140562768",
@@ -4182,7 +3930,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:641880",
@@ -4200,7 +3948,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:158727429",
@@ -4218,25 +3966,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B08FWNCNH9",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Longzon 5-in-1 Kitchen Knife Accessories 4 Stage Knife Sharpener and Cut-Resistant Glove, Quickly Sharpens Restores Dull Blades, Easy & Safe Home Manual Use, Fits Most Knives & Scissors, Black+Silver",
-   "url": "https://www.amazon.com/dp/B08FWNCNH9",
-   "imagen": "https://m.media-amazon.com/images/I/71Iw87jBnnL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 12.82,
-   "precio_antes": 16.99,
-   "descuento": 25,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:883331155",
@@ -4254,25 +3984,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0DHCTZFK7",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "TempPro 932°F Heat Resistant BBQ Gloves, 14\" Waterproof Oven & Grill Gloves",
-   "url": "https://www.amazon.com/dp/B0DHCTZFK7",
-   "imagen": "https://m.media-amazon.com/images/I/81d-Na5LmYL._AC_UY218_.jpg",
-   "moneda": "USD",
-   "precio": 17.99,
-   "precio_antes": 23.99,
-   "descuento": 25,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:142996596",
@@ -4290,7 +4002,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:158307020",
@@ -4308,7 +4020,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:158263184",
@@ -4326,7 +4038,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152414956",
@@ -4344,7 +4056,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $460.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:142996053",
@@ -4362,7 +4074,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
+  },
+  {
+   "id": "falabella:143061717",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Funda protectora grande para barril ahumador · AHUMADORES CHAQUIRO",
+   "url": "https://www.falabella.com.co/falabella-co/product/143061715/Funda-protectora-grande-para-barril-ahumador",
+   "imagen": "https://media.falabella.com.co/falabellaCO/143061717_01/public",
+   "moneda": "COP",
+   "precio": 76000,
+   "precio_antes": 100000,
+   "descuento": 24,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T14:26:26-05:00",
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143043395",
@@ -4380,25 +4110,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "falabella:143043103",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Funda protectora pequeña para barril ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143043102/Funda-protectora-pequena-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143043103_01/public",
-   "moneda": "COP",
-   "precio": 57000,
-   "precio_antes": 75000,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143059045",
@@ -4416,7 +4128,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143058748",
@@ -4434,7 +4146,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7746383904864",
@@ -4452,7 +4164,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143033371",
@@ -4470,7 +4182,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143033108",
@@ -4488,7 +4200,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143041691",
@@ -4506,7 +4218,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143032631",
@@ -4524,7 +4236,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:143032807",
@@ -4542,7 +4254,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:10531670950167",
@@ -4560,7 +4272,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:119415412",
@@ -4578,7 +4290,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:594835",
@@ -4596,7 +4308,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152084600",
@@ -4614,79 +4326,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0018RSEMU",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Chef’sChoice 15XV EdgeSelect Professional Electric Knife Sharpener with 100-Percent Diamond Abrasives and Precision Angle Guides for Straight Edge and Serrated Knives, 3-Stage, Gray",
-   "url": "https://www.amazon.com/dp/B0018RSEMU",
-   "imagen": "https://m.media-amazon.com/images/I/716w0oICRGL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 128.99,
-   "precio_antes": 165.99,
-   "descuento": 22,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B09JNL2MWZ",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Knife Sharpener, Professional 2 Stage Electric Knife Sharpener for Quick Sharpening & Polishing, with Scissors Sharpener and Metal Dust Collection Box, Stainless Steel, Silver",
-   "url": "https://www.amazon.com/dp/B09JNL2MWZ",
-   "imagen": "https://m.media-amazon.com/images/I/61OE2cRYnKL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 27.34,
-   "precio_antes": 34.98,
-   "descuento": 22,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B01FZZUL30",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Sharp Pebble Whetstone Knife Sharpener – 1000/6000 Grit Sharpening Stone",
-   "url": "https://www.amazon.com/dp/B01FZZUL30",
-   "imagen": "https://m.media-amazon.com/images/I/81d4fFqKh4L._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 36.06,
-   "precio_antes": 45.99,
-   "descuento": 22,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B08SL1FD3P",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "AFUN Chef Aprons for Men Women with Oversized Pockets, 16-Ounce Cotton Canvas Cross Back Heavy Duty Work Apron (Black)",
-   "url": "https://www.amazon.com/dp/B08SL1FD3P",
-   "imagen": "https://m.media-amazon.com/images/I/71RNxdCW9YL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 14.21,
-   "precio_antes": 17.99,
-   "descuento": 21,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152211491",
@@ -4704,7 +4344,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $627.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:142995833",
@@ -4722,79 +4362,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B08CXQ2SLS",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Complete Knife Sharpening Stone Set – Dual Grit Whetstone 400/1000 3000/8000 Knife Sharpener with Leather Strop, Flattening Stone, Bamboo Base, 3 Non-slip Rubber Bases & Angle Guide",
-   "url": "https://www.amazon.com/dp/B08CXQ2SLS",
-   "imagen": "https://m.media-amazon.com/images/I/81zS0WPJ2EL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 28.47,
-   "precio_antes": 35.89,
-   "descuento": 21,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B07P1CFCWT",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Heat-Resistant Cooking Gloves for Indoor and Outdoor Use - Gloves for Cooking, Baking, Pot-Holding, Smoker Grill Handling, and So On – Kitchen Gloves with 896 Degree Resistance, White, 10215",
-   "url": "https://www.amazon.com/dp/B07P1CFCWT",
-   "imagen": "https://m.media-amazon.com/images/I/811EVDIBlTL._AC_UY218_.jpg",
-   "moneda": "USD",
-   "precio": 9.45,
-   "precio_antes": 11.99,
-   "descuento": 21,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0C2V59TPG",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "12 Pcs Meat Hooks, 5 Inch Butcher Hooks Stainless Steel (4mm Diameter)",
-   "url": "https://www.amazon.com/dp/B0C2V59TPG",
-   "imagen": "https://m.media-amazon.com/images/I/81LyJ9Cg60L._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 9.59,
-   "precio_antes": 11.99,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0C2K3ZHJK",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "2\" Teardrop Flanged Vent for UDS Ugly Drum Smoker Lid Exhaust",
-   "url": "https://www.amazon.com/dp/B0C2K3ZHJK",
-   "imagen": "https://m.media-amazon.com/images/I/61cjEB8SbaL._AC_UY218_.jpg",
-   "moneda": "USD",
-   "precio": 11.19,
-   "precio_antes": 13.99,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120443716",
@@ -4812,7 +4380,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $729.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:448132",
@@ -4830,7 +4398,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:647204",
@@ -4848,7 +4416,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:647203",
@@ -4866,7 +4434,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120458312",
@@ -4884,7 +4452,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $653.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152211152",
@@ -4902,7 +4470,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:123082898",
@@ -4920,7 +4488,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:150954348",
@@ -4938,7 +4506,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $646.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:135416355",
@@ -4956,7 +4524,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152211239",
@@ -4974,7 +4542,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:123076074",
@@ -4992,43 +4560,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0GXGH1PPM",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Grillbot Smart Apron with LED Light, Thermometer, Bluetooth Speaker",
-   "url": "https://www.amazon.com/dp/B0GXGH1PPM",
-   "imagen": "https://m.media-amazon.com/images/I/71doTvgnImL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 109.56,
-   "precio_antes": 136.95,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B08JYKN185",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "HORL 2 Walnut Rolling Knife Sharpener - Kitchen Knife Sharpener for Razor Sharp Edges - Diamond & Ceramic Knife Sharpening Kit - Professional Rolling Sharpener with 15° & 20° Angles - Made in Germany",
-   "url": "https://www.amazon.com/dp/B08JYKN185",
-   "imagen": "https://m.media-amazon.com/images/I/717f0RYIo2L._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 127.2,
-   "precio_antes": 159,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:123154521",
@@ -5046,7 +4578,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152075080",
@@ -5064,7 +4596,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:152075640",
@@ -5082,7 +4614,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:718440",
@@ -5100,43 +4632,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0C8HPLV9Q",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Kitchen Apron Gift for Men, BBQ Grilling Apron with 2 Pockets, Funny Birthday Christmas for Father Dda Husband Boyfriend, Water & Oil Resistant Protective Fabric, Adjustable Professional Chef Apron",
-   "url": "https://www.amazon.com/dp/B0C8HPLV9Q",
-   "imagen": "https://m.media-amazon.com/images/I/81DDhk8aweL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 7.99,
-   "precio_antes": 9.99,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B00ZORPCGG",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Oven Gloves with Fingers - 932°F Extreme Heat Proof and Cut Resistant Mitts for Kitchen, BBQ, Grill, Baking, Fire Pit - EN407 Certified with Non-Slip Silicone Grip and Cotton Lined for Comfort",
-   "url": "https://www.amazon.com/dp/B00ZORPCGG",
-   "imagen": "https://m.media-amazon.com/images/I/913KgmCPFTL._AC_UY218_.jpg",
-   "moneda": "USD",
-   "precio": 23.96,
-   "precio_antes": 29.95,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:448136",
@@ -5154,25 +4650,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0CSJTK8KL",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Rolling Knife Sharpener with Diamond & Ceramic Disc, Classic Kit",
-   "url": "https://www.amazon.com/dp/B0CSJTK8KL",
-   "imagen": "https://m.media-amazon.com/images/I/61NBaOodBaL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 31.99,
-   "precio_antes": 39.99,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:883824523",
@@ -5190,7 +4668,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:883663033",
@@ -5208,7 +4686,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:448145",
@@ -5226,7 +4704,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:448139",
@@ -5244,43 +4722,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0D2FJ7BVM",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "hedley & bennett Crossback Chef Apron, Pockets & Towel Loop, Caviar Black",
-   "url": "https://www.amazon.com/dp/B0D2FJ7BVM",
-   "imagen": "https://m.media-amazon.com/images/I/31wwu67iVjL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 68.79,
-   "precio_antes": 86,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
-  },
-  {
-   "id": "amazon:B0D2FGL4P8",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "hedley & bennett Crossback Chef Apron, Pockets & Towel Loop, Midnight Blue",
-   "url": "https://www.amazon.com/dp/B0D2FGL4P8",
-   "imagen": "https://m.media-amazon.com/images/I/61UsXqAll2L._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 68.79,
-   "precio_antes": 85.99,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Cyber",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151360036",
@@ -5298,7 +4740,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:15458442313824",
@@ -5316,7 +4758,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313051668576",
@@ -5334,7 +4776,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:8300397854999",
@@ -5352,7 +4794,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120846332",
@@ -5370,7 +4812,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $531.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:3075821",
@@ -5388,7 +4830,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:3075820",
@@ -5406,7 +4848,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:133626156",
@@ -5424,7 +4866,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:448131",
@@ -5442,7 +4884,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:448130",
@@ -5460,7 +4902,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:647205",
@@ -5478,7 +4920,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:687066",
@@ -5496,7 +4938,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:10313050620000",
@@ -5514,7 +4956,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:126930947",
@@ -5532,7 +4974,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:122276762",
@@ -5550,7 +4992,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:73611913",
@@ -5568,7 +5010,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "humo:8624796139799",
@@ -5586,7 +5028,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:120458334",
@@ -5604,7 +5046,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $721.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:687067",
@@ -5622,7 +5064,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:159961802",
@@ -5640,7 +5082,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:121682458",
@@ -5658,7 +5100,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $2.548.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "homecenter:800044",
@@ -5676,7 +5118,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:146745471",
@@ -5694,7 +5136,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498274400",
@@ -5712,7 +5154,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498405472",
@@ -5730,7 +5172,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498208864",
@@ -5748,7 +5190,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704499028064",
@@ -5766,7 +5208,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498929760",
@@ -5784,7 +5226,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498569312",
@@ -5802,7 +5244,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498733152",
@@ -5820,7 +5262,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "steakbeer:7704498110560",
@@ -5838,7 +5280,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:128899442",
@@ -5856,7 +5298,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $1.092.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:128899248",
@@ -5874,16 +5316,16 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $987.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
-   "id": "falabella:151863475",
+   "id": "falabella:151863477",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "guantes",
    "titulo": "Guante 100% Impermeable Negro Térmicos tres capas Palma antideslizante WP06 · SUOMY",
    "url": "https://www.falabella.com.co/falabella-co/product/151794247/guante-wp-06",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151863475_01/public",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151863477_01/public",
    "moneda": "COP",
    "precio": 91000,
    "precio_antes": 101000,
@@ -5891,8 +5333,8 @@
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "visto": "2026-11-29T14:26:26-05:00",
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "falabella:151446192",
@@ -5910,7 +5352,27 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
+  },
+  {
+   "id": "tg:DescuentosTech/54971",
+   "fuente": "Telegram · DescuentosTech",
+   "tipo_fuente": "telegram",
+   "producto": "barril",
+   "titulo": "BARRIL ASADOR AHUMADOR IN GRILL HASTA 15 PERSONAS MINI",
+   "url": "https://joylink.io/4sveV0V",
+   "imagen": "https://cdn1.telesco.pe/file/tQ-9MRLrj9yXtvzmyeU9lXLmS1YjAYC9lu_ylY4xQBsHRzp1n_HfSxRFjcgZ8AzJOPfYl8dWlE1ebKNVm3G78yUOjKIyLz2WZipC4Ken-EiNcuQdde5K33N0X8UYQGwUrx4pAZI-TjLbF2qxw6e8lbUp3z9vbgynjeV_OQ7-yIZ1vMH8kOnXZgTaLUIJ6RqdcZCGSwFXO8h2WvGorWdGu3OfriquMwQlgOf9pRyXka0PQk6KhLmjUrUm7Adcwgpa4emZ15nPqVNHUzpsvyV_HqOpWOPBCi-WirH4NWBJ3i8LGpZab-CIB_eokXI_PXq--GheOwEyaiEzzXQP6LoCmQ.jpg",
+   "moneda": "COP",
+   "precio": 159900,
+   "precio_antes": null,
+   "descuento": null,
+   "cupon": null,
+   "temporada": null,
+   "nota": "Publicada 2026-11-29 11:34 · Mercado Libre",
+   "link_post": "https://t.me/DescuentosTech/54971",
+   "ts": "2026-11-29T11:34:01-05:00",
+   "visto": "2026-11-29T14:26:26-05:00",
+   "actualizado": "2026-11-29T14:26:26-05:00"
   },
   {
    "id": "tg:DescuentosHome/28831",
@@ -5930,7 +5392,7 @@
    "link_post": "https://t.me/DescuentosHome/28831",
    "ts": "2026-11-24T16:18:25-05:00",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-29T09:52:38-05:00"
+   "actualizado": "2026-11-29T14:26:26-05:00"
   }
  ],
  "fuentes": {
@@ -5938,35 +5400,35 @@
    "ok": true,
    "leidos": 48,
    "ofertas": 12,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": []
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 118,
    "ofertas": 111,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": []
   },
   "Falabella": {
    "ok": true,
    "leidos": 261,
-   "ofertas": 109,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "ofertas": 110,
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": []
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
    "ofertas": 64,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": []
   },
   "Éxito": {
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": [
     "afilador de cuchillos: HTTP 403 (posible bloqueo anti-bots)",
     "guantes para asar: HTTP 403 (posible bloqueo anti-bots)",
@@ -5981,7 +5443,7 @@
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": [
     "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
@@ -5994,9 +5456,9 @@
   },
   "Amazon": {
    "ok": true,
-   "leidos": 176,
-   "ofertas": 32,
-   "fecha": "2026-11-29T09:52:38-05:00",
+   "leidos": 0,
+   "ofertas": 0,
+   "fecha": "2026-11-29T14:26:26-05:00",
    "errores": []
   }
  },
