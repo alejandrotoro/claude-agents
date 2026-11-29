@@ -1,0 +1,17 @@
+{"fecha":"2026-11-29","enviadas":[],
+"no_verificadas":[
+{"empresa":"Pixelogic Media Partners","titulo":"Backend Team Lead (Ruby on Rails)","url":"https://apply.workable.com/pixelogicmedia/jobs/view/B83AE7FBB9.md","motivo":"Colombia (Remote), contrato 1 año, enlace Apply presente y sin texto de cierre, pero publicada 2026-06-11 (>30 días) y la raíz del tablero (jobs.md) no se pudo abrir; llms.txt solo muestra conteos por categoría sin Engineering. Duplicado E9D338657A (2026-04-23)."},
+{"empresa":"Checkmate","titulo":"Senior Full Stack Engineer - Ruby on Rails & ReactJS","url":"https://jobs.workable.com/jobs/5b0c3252-3a4f-4fbc-96ca-55a2dc825d4c.md","motivo":"Workable dice '100% Remote, globally distributed', USD 180-190k, horario 9-5 ET, con enlace Apply; pero sin fecha ni país, y la copia de jobs.rubyonrails.org dice 'Remote, USA' y expiró 2026-08-22. Sin tablero raíz verificable."}],
+"cerradas_detectadas":[
+{"empresa":"StackBlitz","titulo":"Senior Software Engineer - Rails","url":"https://job-boards.greenhouse.io/stackblitz/jobs/4006004009","motivo":"La página aún muestra formulario, pero NO aparece en la raíz del tablero (job-boards.greenhouse.io/stackblitz?error=true lista solo 3 vacantes: Senior/Staff Applied AI Engineer y Staff PM). Madrona/Getro y Torre la marcan cerrada."},
+{"empresa":"Coatí","titulo":"Senior Ruby on Rails Engineer (AI Enablement)","url":"https://torre.ai/post/8W3MXoDd-coat-senior-ruby-on-rails-engineer-ai-enablement","motivo":"Torre: 'This job post is closed.'"},
+{"empresa":"HighlightTA","titulo":"Senior Ruby on Rails Engineer","url":"https://torre.ai/post/VWM73N2d-highlightta-senior-ruby-on-rails-engineer-1","motivo":"Torre: cerrada; además solo UK."},
+{"empresa":"CentralReach","titulo":"Senior Software Engineer (Ruby on Rails)","url":"https://torre.ai/post/PrlMbYlW-centralreach-sr-software-engineer-ruby-on-rails","motivo":"Torre: cerrada; además solo EE. UU."},
+{"empresa":"Arionkoder","titulo":"Senior Ruby on Rails Engineer","url":"https://builtin.com/job/senior-ruby-rails-engineer/7998225","motivo":"Built In: removida 2026-08-13."},
+{"empresa":"Rootstrap","titulo":"Sr Ruby on Rails Developer","url":"https://builtin.com/job/sr-ruby-rails-developer/7857373","motivo":"Built In: removida 2026-01-29."},
+{"empresa":"Azumo","titulo":"Ruby on Rails Engineer - Latin America - Remote","url":"https://builtin.com/job/ruby-rails-engineer-latin-america-remote/7354917","motivo":"Built In: removida 2025-10-14."},
+{"empresa":"Cognits","titulo":"Ruby on Rails Developer","url":"https://torre.ai/post/mwAZ1Rnd-cognits-an-htec-company-ruby-on-rails-developer","motivo":"Torre: cerrada y oculta por la empresa."}],
+"descartadas_relevantes":[
+{"empresa":"StackBlitz","titulo":"Staff Site Reliability Engineer","motivo":"Rol SRE (no Rails dev) y tampoco aparece en la raíz del tablero."}],
+"fuentes_revisadas":["jobs.lever.co (site:)","job-boards.greenhouse.io (site:)","jobs.ashbyhq.com (site:)","apply.workable.com (site:)","teamtailor.com (site:)","careers-page.com (site:)","We Work Remotely","jobs.gorails.com","rubyonremote.com","Himalayas","Remotive","Get on Board","Torre","Built In","jobs.rubyonrails.org","Greenhouse StackBlitz","Workable Pixelogic","Workable Checkmate","Madrona (Getro)"],
+"fuentes_fallidas":["apply.workable.com/pixelogicmedia/jobs.md (WebFetch no autorizado: no salió en WebSearch)"]}
