@@ -309,7 +309,19 @@ def texto_alerta(o: dict) -> str:
     return "\n".join(partes)
 
 
+def es_parrilla(o: dict) -> bool:
+    """Las ofertas de parrilla y barril van aparte (parrilla.py) para no repetirlas aquí."""
+    try:
+        from parrilla import clasificar
+    except Exception:
+        return False
+    return bool(clasificar(" ".join([o.get("titulo", ""), " ".join(o.get("etiquetas", []))])) or
+                clasificar((o.get("texto") or "")[:400]))
+
+
 def pasa_alerta(o: dict, reglas: dict) -> bool:
+    if reglas.get("_parrilla_aparte") and es_parrilla(o):
+        return False
     if reglas.get("solo_con_cupon", True) and not (o.get("tipo_cupon") or o.get("descuento")):
         return False
     mind = int(reglas.get("min_descuento", 0) or 0)
@@ -401,6 +413,8 @@ def main():
     cfg = leer_json(BASE / "config.json", {})
     canales = cfg.get("canales", ["DescuentosHome", "DescuentosTech"])
     reglas = cfg.get("alertas", {})
+    reglas["_parrilla_aparte"] = bool(cfg.get("parrilla", {}).get("activo") and
+                                      cfg.get("parrilla", {}).get("alertas_separadas"))
     estado = leer_json(DATA / "estado.json", {})
     ultimos = estado.setdefault("ultimo_id", {})
     ahora = datetime.now(TZ)
@@ -495,4 +509,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        # parrilla y barril: tiendas y alertas aparte (ver parrilla.py); nunca tumba lo anterior
+        try:
+            import parrilla
+            parrilla.main()
+        except Exception as e:
+            log("parrilla: error", repr(e))

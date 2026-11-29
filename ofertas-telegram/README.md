@@ -17,3 +17,16 @@ las que traen código o cupón. El tablero (página de Claude) lee estos archivo
 3. Abre tu bot en Telegram y escríbele `/start`. En la siguiente corrida queda enlazado y te manda "✅ Listo".
 
 Costo: GitHub Actions gratis (repos privados tienen 2.000 min/mes; esto usa ~750).
+
+## Parrilla y barril (aparte)
+`parrilla.py` lo llama `scraper.py` al terminar y vigila afiladores de cuchillos, guantes térmicos,
+delantales parrilleros, ganchos para barril y elementos para asar al barril:
+- **Telegram**: toma de lo que ya leyó `scraper.py` las ofertas de parrilla (y las saca de las alertas normales).
+- **Tiendas** (cada `cada_horas`): proveedores de barriles en Shopify (Humo Barriles, Steak and Beer — se pueden
+  agregar más en `config.json → parrilla.tiendas`), Falabella, Homecenter, Éxito, Mercado Libre y Amazon.
+  Cuenta como oferta cualquier cupón o descuento (≥5 % en proveedores, ≥10 % en tiendas, ≥20 % o cupón en Amazon)
+  y marca la temporada (Black Friday, Cyber, Navidad…) cuando la tienda la indica.
+- **Alertas**: por el mismo bot, en un tema "🔥 Parrilla y barril" si el chat admite temas; si no, en el chat de
+  siempre con ese encabezado. Solo lo nuevo o lo que baje más de 3 %.
+- **Datos**: `data/parrilla/actual.json` (ofertas vigentes, lo lee la pestaña del tablero) y `data/parrilla/estado.json`
+  (avisos enviados y estado de cada tienda). Las tiendas que bloqueen la lectura aparecen con su error en el tablero.
