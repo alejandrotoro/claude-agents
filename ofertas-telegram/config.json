@@ -16,5 +16,46 @@
   "palabras_excluidas": [],
   "con_foto": true,
   "max_por_corrida": 40
+ },
+ "parrilla": {
+  "activo": true,
+  "alertas": true,
+  "alertas_separadas": true,
+  "con_foto": true,
+  "max_alertas": 15,
+  "cada_horas": 2,
+  "max_minutos_tiendas": 6,
+  "dias_telegram": 7,
+  "min_descuento": 10,
+  "min_descuento_proveedor": 5,
+  "consultas": {
+   "es": [
+    "afilador de cuchillos",
+    "guantes para asar",
+    "guantes termicos parrilla",
+    "delantal parrillero",
+    "ganchos para barril",
+    "accesorios barril asador",
+    "barril asador"
+   ],
+   "en": [
+    "knife sharpener",
+    "bbq gloves heat resistant",
+    "grill apron",
+    "meat hooks smoker",
+    "barrel smoker accessories"
+   ]
+  },
+  "tiendas": [
+   {"id": "humo", "nombre": "Humo Barriles", "tipo": "shopify", "url": "https://www.humobarriles.com"},
+   {"id": "steakbeer", "nombre": "Steak and Beer", "tipo": "shopify", "url": "https://barrilessteakandbeer.com"},
+   {"id": "falabella", "nombre": "Falabella", "tipo": "falabella", "url": "https://www.falabella.com.co",
+    "busqueda": "https://www.falabella.com.co/falabella-co/search?Ntt={q}"},
+   {"id": "homecenter", "nombre": "Homecenter", "tipo": "falabella", "url": "https://www.homecenter.com.co",
+    "busqueda": "https://www.homecenter.com.co/homecenter-co/search?Ntt={q}"},
+   {"id": "exito", "nombre": "Éxito", "tipo": "vtex", "url": "https://www.exito.com"},
+   {"id": "ml", "nombre": "Mercado Libre", "tipo": "mercadolibre"},
+   {"id": "amazon", "nombre": "Amazon", "tipo": "amazon", "consultas": "en", "min_descuento": 20}
+  ]
  }
 }
