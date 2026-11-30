@@ -5,28 +5,28 @@
    "leidos": 48,
    "ofertas": 12,
    "errores": [],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "fecha": "2026-11-30T06:54:04-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 118,
    "ofertas": 111,
    "errores": [],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "fecha": "2026-11-30T06:54:04-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 260,
-   "ofertas": 110,
+   "leidos": 261,
+   "ofertas": 109,
    "errores": [],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "fecha": "2026-11-30T06:54:04-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
    "ofertas": 63,
    "errores": [],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "fecha": "2026-11-30T06:54:04-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "fecha": "2026-11-30T06:54:04-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,17 +56,23 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "fecha": "2026-11-30T06:54:04-05:00"
   },
   "Amazon": {
-   "ok": true,
+   "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "errores": [],
-   "fecha": "2026-11-29T21:03:06-05:00"
+   "errores": [
+    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
+    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
+    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
+    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
+    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
+   ],
+   "fecha": "2026-11-30T06:54:04-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-11-29T21:03:06-05:00",
+ "ultima_revision_tiendas": "2026-11-30T06:54:04-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -1742,16 +1748,21 @@
    "precio": 247900,
    "cupon": null,
    "fecha": "2026-11-29T21:03:06-05:00"
+  },
+  "falabella:151794248": {
+   "precio": 91000,
+   "cupon": null,
+   "fecha": "2026-11-30T06:54:04-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-11-29",
+  "intentado": "2026-11-30",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-11-29T21:03:06-05:00",
-  "ofertas": 298,
+  "fecha": "2026-11-30T06:54:04-05:00",
+  "ofertas": 297,
   "nuevas": 1,
   "alertas": 1,
   "tiendas_revisadas": true
