@@ -1,12 +1,13 @@
 {
- "actualizado": "2026-11-30T21:39:52-05:00",
- "hoy": "2026-11-30",
+ "actualizado": "2026-12-01T16:35:02-05:00",
+ "hoy": "2026-12-01",
  "canales": [
   "DescuentosHome",
   "DescuentosTech",
   "CuponesYDescuentosCo"
  ],
  "dias": [
+  "2026-12-01",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
@@ -21,9 +22,13 @@
   "2026-11-19"
  ],
  "resumen": {
+  "2026-12-01": {
+   "total": 130,
+   "con_cupon": 66
+  },
   "2026-11-30": {
-   "total": 151,
-   "con_cupon": 34
+   "total": 177,
+   "con_cupon": 35
   },
   "2026-11-29": {
    "total": 61,
@@ -44,10 +49,6 @@
   "2026-11-25": {
    "total": 167,
    "con_cupon": 32
-  },
-  "2026-11-24": {
-   "total": 187,
-   "con_cupon": 61
   }
  },
  "errores": []
