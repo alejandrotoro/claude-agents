@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:54:04-05:00",
+ "actualizado": "2026-11-30T21:44:13-05:00",
  "productos": {
   "afilador": "Afilador de cuchillos",
   "guantes": "Guantes térmicos",
@@ -9,22 +9,22 @@
  },
  "ofertas": [
   {
-   "id": "falabella:152857753",
+   "id": "falabella:154835770",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "AFILADOR DE CUCHILLOS ELECTRICO · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/152857752/afilador-de-cuchillos-electrico",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152857753_01/public",
+   "titulo": "Afilador de cuchillos · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/154835769/afilador-de-cuchillos",
+   "imagen": "https://media.falabella.com.co/falabellaCO/154835770_01/public",
    "moneda": "COP",
-   "precio": 25000,
-   "precio_antes": 75000,
-   "descuento": 67,
+   "precio": 37900,
+   "precio_antes": 100000,
+   "descuento": 62,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:122506237",
@@ -42,7 +42,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119411286",
@@ -60,25 +60,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
-  },
-  {
-   "id": "homecenter:594822",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Basik Mediano 40X40 Cm · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594822/public",
-   "moneda": "COP",
-   "precio": 399900,
-   "precio_antes": 989900,
-   "descuento": 60,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:128176737",
@@ -96,7 +78,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:641860",
@@ -114,7 +96,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:133407703",
@@ -132,7 +114,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:713011",
@@ -150,7 +132,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:122506452",
@@ -168,7 +150,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158636880",
@@ -186,7 +168,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:151986592",
@@ -204,7 +186,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:3048260",
@@ -222,7 +204,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119405533",
@@ -240,7 +222,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594826",
@@ -258,7 +240,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:122505408",
@@ -276,7 +258,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:140427101",
@@ -294,7 +276,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $759.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:9937712578839",
@@ -312,7 +294,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:141447306",
@@ -330,7 +312,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:141020326",
@@ -348,7 +330,25 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "homecenter:594825",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable Basik Grande 49X49 Cm · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594825/public",
+   "moneda": "COP",
+   "precio": 629900,
+   "precio_antes": 1249900,
+   "descuento": 50,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158869425",
@@ -366,7 +366,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119410981",
@@ -384,7 +384,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594821",
@@ -402,7 +402,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:176109",
@@ -420,61 +420,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
-  },
-  {
-   "id": "falabella:151515769",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "COMBO AHUMADOR MEDIANO BASIK HASTA 40 PERSONAS EN ACERO INOXIDABLE - INGRILL · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/151515768/ahumador-mediano-basik-de-25-libras-en-combo-con-accesorios-ingrill",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151515769_01/public",
-   "moneda": "COP",
-   "precio": 529900,
-   "precio_antes": 997900,
-   "descuento": 47,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
-  },
-  {
-   "id": "falabella:120766199",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador InGrill Basik Mini para 15 Personas · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/120766190/Barril-Asador-y-Ahumador-mini-basik-6-a-8-Libras.",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120766199_01/public",
-   "moneda": "COP",
-   "precio": 199900,
-   "precio_antes": 369900,
-   "descuento": 46,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $189.900",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
-  },
-  {
-   "id": "falabella:151516276",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "COMBO AHUMADOR HASTA 15 PERSONAS EN ACERO INOXIDABLE - INGRILL · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/151516275/combo-ahumador-mini-basik-8-libras-en-acero-inoxidable-ingrill",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151516276_01/public",
-   "moneda": "COP",
-   "precio": 259900,
-   "precio_antes": 476900,
-   "descuento": 46,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $256.900",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:125442232",
@@ -492,7 +438,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:154857334",
@@ -510,7 +456,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:155086158",
@@ -528,7 +474,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119256654",
@@ -546,7 +492,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705364",
@@ -564,7 +510,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152077751",
@@ -582,7 +528,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152211495",
@@ -600,25 +546,25 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
-   "id": "falabella:141130001",
+   "id": "falabella:120766199",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "AHUMADOR Y ASADOR DE BARRIL MEDIANO BASIK HASTA 40 PERSONAS - INGRILL · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/141130000/Ahumador-y-asador-de-barril-mediano-Basik-20-Libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/141130001_01/public",
+   "titulo": "Barril Asador Ahumador InGrill Basik Mini para 15 Personas · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/120766190/Barril-Asador-y-Ahumador-mini-basik-6-a-8-Libras.",
+   "imagen": "https://media.falabella.com.co/falabellaCO/120766199_01/public",
    "moneda": "COP",
-   "precio": 399900,
-   "precio_antes": 669900,
-   "descuento": 40,
+   "precio": 219900,
+   "precio_antes": 369900,
+   "descuento": 41,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $363.900",
+   "nota": "Con tarjeta CMR: $189.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:3076198",
@@ -636,7 +582,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:469989",
@@ -654,7 +600,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:156317524",
@@ -672,7 +618,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:655264",
@@ -690,7 +636,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:156317075",
@@ -708,7 +654,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "homecenter:711296",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable 430 Mini Eco 50x30 Cm Karson",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/711296/public",
+   "moneda": "COP",
+   "precio": 239900,
+   "precio_antes": 399900,
+   "descuento": 40,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:69567366",
@@ -726,7 +690,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:10406448988439",
@@ -744,7 +708,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "falabella:147783408",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Ahumador 12 Lbs 18 Personas Acero Inoxidable 65x49cm Hasta - Kit de inicio completo · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/147783407/Barril-Pequeno-de-12-Lb",
+   "imagen": "https://media.falabella.com.co/falabellaCO/147783408_01/public",
+   "moneda": "COP",
+   "precio": 499900,
+   "precio_antes": 799900,
+   "descuento": 38,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:147782969",
@@ -762,7 +744,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:655265",
@@ -780,7 +762,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "falabella:141130001",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "AHUMADOR Y ASADOR DE BARRIL MEDIANO BASIK HASTA 40 PERSONAS - INGRILL · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/141130000/Ahumador-y-asador-de-barril-mediano-Basik-20-Libras",
+   "imagen": "https://media.falabella.com.co/falabellaCO/141130001_01/public",
+   "moneda": "COP",
+   "precio": 419900,
+   "precio_antes": 669900,
+   "descuento": 37,
+   "cupon": null,
+   "temporada": "Black Friday",
+   "nota": "Con tarjeta CMR: $363.900",
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:8214431662359",
@@ -798,7 +798,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:469988",
@@ -816,7 +816,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:547012",
@@ -834,7 +834,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:147783284",
@@ -852,7 +852,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:10370772861207",
@@ -870,7 +870,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120846496",
@@ -886,9 +886,9 @@
    "descuento": 35,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $319.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:655266",
@@ -906,7 +906,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152176238",
@@ -924,7 +924,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:72947305",
@@ -942,7 +942,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:654204",
@@ -960,7 +960,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594839",
@@ -978,7 +978,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:145667077",
@@ -996,7 +996,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119722343",
@@ -1014,7 +1014,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:712327",
@@ -1032,7 +1032,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:133236560",
@@ -1050,7 +1050,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:142024518",
@@ -1068,7 +1068,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705365",
@@ -1086,7 +1086,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705273",
@@ -1104,7 +1104,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705276",
@@ -1122,7 +1122,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594829",
@@ -1140,7 +1140,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594836",
@@ -1158,7 +1158,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:312288",
@@ -1176,7 +1176,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:9872927949079",
@@ -1194,7 +1194,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152601346",
@@ -1212,7 +1212,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120845930",
@@ -1228,9 +1228,9 @@
    "descuento": 31,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $501.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152086540",
@@ -1248,7 +1248,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158775722",
@@ -1266,7 +1266,25 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "falabella:152021294",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "COMBO BARRIL AHUMADOR GRANDE BASIK 35 a 45 libras en acero inoxidable - · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/152021293/combo-barril-ahumador-grande-basik-35-a-45-libras-en-acero-inoxidable-in-grill",
+   "imagen": "https://media.falabella.com.co/falabellaCO/152021294_01/public",
+   "moneda": "COP",
+   "precio": 799900,
+   "precio_antes": 1166900,
+   "descuento": 31,
+   "cupon": null,
+   "temporada": "Black Friday",
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:141129782",
@@ -1282,9 +1300,9 @@
    "descuento": 31,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $394.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705246",
@@ -1302,7 +1320,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:151080689",
@@ -1320,7 +1338,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746382659680",
@@ -1338,7 +1356,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746377744480",
@@ -1356,7 +1374,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:141128151",
@@ -1372,9 +1390,9 @@
    "descuento": 30,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $902.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:8214429270295",
@@ -1392,7 +1410,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:10059069948183",
@@ -1410,7 +1428,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:8212667433239",
@@ -1428,7 +1446,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746379087968",
@@ -1446,7 +1464,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458491007072",
@@ -1464,7 +1482,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152211493",
@@ -1482,7 +1500,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119409002",
@@ -1500,7 +1518,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594823",
@@ -1518,7 +1536,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119405846",
@@ -1536,7 +1554,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594824",
@@ -1554,7 +1572,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152079980",
@@ -1572,7 +1590,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053306976",
@@ -1590,7 +1608,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458490876000",
@@ -1608,7 +1626,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458490941536",
@@ -1626,7 +1644,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458490810464",
@@ -1644,7 +1662,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378367072",
@@ -1662,7 +1680,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378956896",
@@ -1680,7 +1698,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378891360",
@@ -1698,7 +1716,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458490581088",
@@ -1716,7 +1734,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458490646624",
@@ -1734,7 +1752,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458490548320",
@@ -1752,7 +1770,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746375549024",
@@ -1770,7 +1788,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:9289117237527",
@@ -1788,7 +1806,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313052946528",
@@ -1806,7 +1824,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053110368",
@@ -1824,7 +1842,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313052979296",
@@ -1842,7 +1860,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053143136",
@@ -1860,7 +1878,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053241440",
@@ -1878,7 +1896,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053208672",
@@ -1896,7 +1914,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053274208",
@@ -1914,7 +1932,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053175904",
@@ -1932,7 +1950,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313053044832",
@@ -1950,7 +1968,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458488811616",
@@ -1968,7 +1986,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458488746080",
@@ -1986,7 +2004,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458488516704",
@@ -2004,7 +2022,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458488582240",
@@ -2022,7 +2040,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458488385632",
@@ -2040,7 +2058,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458487631968",
@@ -2058,7 +2076,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458484944992",
@@ -2076,7 +2094,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458486452320",
@@ -2094,7 +2112,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458483404896",
@@ -2112,7 +2130,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458482094176",
@@ -2130,7 +2148,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458481078368",
@@ -2148,7 +2166,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458475180128",
@@ -2166,7 +2184,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458474197088",
@@ -2184,7 +2202,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458472296544",
@@ -2202,7 +2220,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458465546336",
@@ -2220,7 +2238,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458463481952",
@@ -2238,7 +2256,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458462105696",
@@ -2256,7 +2274,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458460991584",
@@ -2274,7 +2292,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458455584864",
@@ -2292,7 +2310,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458460172384",
@@ -2310,7 +2328,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458454241376",
@@ -2328,7 +2346,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458452734048",
@@ -2346,7 +2364,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746384003168",
@@ -2364,7 +2382,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378661984",
@@ -2382,7 +2400,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378563680",
@@ -2400,7 +2418,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458449784928",
@@ -2418,7 +2436,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458448932960",
@@ -2436,7 +2454,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458447720544",
@@ -2454,7 +2472,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458446377056",
@@ -2472,7 +2490,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746374107232",
@@ -2490,7 +2508,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746375057504",
@@ -2508,7 +2526,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746373976160",
@@ -2526,7 +2544,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458445426784",
@@ -2544,7 +2562,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458439135328",
@@ -2562,7 +2580,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458440806496",
@@ -2580,7 +2598,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458438152288",
@@ -2598,7 +2616,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458436579424",
@@ -2616,7 +2634,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458435301472",
@@ -2634,7 +2652,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458432581728",
@@ -2652,7 +2670,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458431434848",
@@ -2670,7 +2688,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15420715991136",
@@ -2688,7 +2706,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458428289120",
@@ -2706,7 +2724,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458424979552",
@@ -2724,7 +2742,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383609952",
@@ -2742,7 +2760,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383675488",
@@ -2760,7 +2778,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383511648",
@@ -2778,7 +2796,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383347808",
@@ -2796,7 +2814,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383151200",
@@ -2814,7 +2832,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458423177312",
@@ -2832,7 +2850,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746377252960",
@@ -2850,7 +2868,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458411348064",
@@ -2868,7 +2886,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:718442",
@@ -2886,7 +2904,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378465376",
@@ -2904,7 +2922,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458409578592",
@@ -2922,7 +2940,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458408300640",
@@ -2940,7 +2958,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458405974112",
@@ -2958,7 +2976,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458404401248",
@@ -2976,7 +2994,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458401026144",
@@ -2994,7 +3012,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458397388896",
@@ -3012,7 +3030,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458396078176",
@@ -3030,7 +3048,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746378793056",
@@ -3048,7 +3066,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458394931296",
@@ -3066,7 +3084,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458391162976",
@@ -3084,7 +3102,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458388639840",
@@ -3102,7 +3120,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458388508768",
@@ -3120,7 +3138,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458388213856",
@@ -3138,7 +3156,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458297970784",
@@ -3156,7 +3174,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383806560",
@@ -3174,7 +3192,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458292564064",
@@ -3192,7 +3210,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458291875936",
@@ -3210,7 +3228,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458290729056",
@@ -3228,7 +3246,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458280243296",
@@ -3246,7 +3264,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458278015072",
@@ -3264,7 +3282,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458276868192",
@@ -3282,7 +3300,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458264776800",
@@ -3300,7 +3318,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458260451424",
@@ -3318,7 +3336,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594838",
@@ -3336,7 +3354,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:146092526",
@@ -3354,7 +3372,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120845638",
@@ -3372,7 +3390,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $577.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:151084210",
@@ -3390,7 +3408,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:718441",
@@ -3408,7 +3426,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:160022635",
@@ -3424,9 +3442,9 @@
    "descuento": 29,
    "cupon": null,
    "temporada": null,
-   "nota": "Con tarjeta CMR: $235.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:133407287",
@@ -3444,7 +3462,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:718443",
@@ -3462,7 +3480,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:3126737",
@@ -3480,7 +3498,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:146689296",
@@ -3498,7 +3516,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:146704441",
@@ -3516,7 +3534,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:151476777",
@@ -3534,7 +3552,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594828",
@@ -3552,7 +3570,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594832",
@@ -3570,7 +3588,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594834",
@@ -3588,7 +3606,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:123138345",
@@ -3606,7 +3624,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:524511",
@@ -3624,7 +3642,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:596288",
@@ -3642,7 +3660,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705277",
@@ -3660,7 +3678,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:718439",
@@ -3678,7 +3696,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152420252",
@@ -3696,25 +3714,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
-  },
-  {
-   "id": "falabella:122250235",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Asador a Carbón Ahumador Tipo Barril · TEZZIO",
-   "url": "https://www.falabella.com.co/falabella-co/product/122250234/Asador-a-Carbon-Ahumador-Tipo-Barril-Tezzio",
-   "imagen": "https://media.falabella.com.co/falabellaCO/122250235_01/public",
-   "moneda": "COP",
-   "precio": 184900,
-   "precio_antes": 249900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:703110",
@@ -3732,7 +3732,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:524508",
@@ -3750,7 +3750,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:524513",
@@ -3768,7 +3768,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:524512",
@@ -3786,7 +3786,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:524510",
@@ -3804,7 +3804,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:524509",
@@ -3822,7 +3822,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:159651580",
@@ -3840,7 +3840,7 @@
    "temporada": "Black Friday",
    "nota": "Con tarjeta CMR: $934.900",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:705252",
@@ -3858,7 +3858,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:140562768",
@@ -3876,7 +3876,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:641880",
@@ -3894,7 +3894,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158727429",
@@ -3912,7 +3912,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:883331155",
@@ -3930,7 +3930,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:142996596",
@@ -3948,7 +3948,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158307020",
@@ -3966,7 +3966,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158263184",
@@ -3984,7 +3984,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152414956",
@@ -4002,7 +4002,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:142996053",
@@ -4020,7 +4020,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143061717",
@@ -4038,7 +4038,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T14:26:26-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "falabella:143043395",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Funda protectora mediana para barril ahumador · AHUMADORES CHAQUIRO",
+   "url": "https://www.falabella.com.co/falabella-co/product/143043394/Funda-protectora-mediana-para-barril-ahumador",
+   "imagen": "https://media.falabella.com.co/falabellaCO/143043395_01/public",
+   "moneda": "COP",
+   "precio": 66500,
+   "precio_antes": 87500,
+   "descuento": 24,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143043103",
@@ -4056,7 +4074,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143059045",
@@ -4074,7 +4092,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143058748",
@@ -4092,7 +4110,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7746383904864",
@@ -4110,7 +4128,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143033371",
@@ -4128,7 +4146,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143033108",
@@ -4146,7 +4164,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143041691",
@@ -4164,7 +4182,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143032631",
@@ -4182,7 +4200,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:143032807",
@@ -4200,7 +4218,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:10531670950167",
@@ -4218,7 +4236,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:119415412",
@@ -4236,7 +4254,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:594835",
@@ -4254,7 +4272,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152084600",
@@ -4272,7 +4290,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152211491",
@@ -4290,7 +4308,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:142995833",
@@ -4308,7 +4326,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120443716",
@@ -4324,9 +4342,9 @@
    "descuento": 20,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $729.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:448132",
@@ -4344,7 +4362,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:647204",
@@ -4362,7 +4380,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:647203",
@@ -4380,7 +4398,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120458312",
@@ -4396,9 +4414,9 @@
    "descuento": 20,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $653.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152211152",
@@ -4416,7 +4434,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:123082898",
@@ -4434,7 +4452,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:150954348",
@@ -4452,7 +4470,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:135416355",
@@ -4470,7 +4488,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152211239",
@@ -4488,7 +4506,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:123076074",
@@ -4506,7 +4524,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:123154521",
@@ -4524,7 +4542,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152075080",
@@ -4542,7 +4560,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:152075640",
@@ -4560,7 +4578,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:718440",
@@ -4578,7 +4596,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:448136",
@@ -4596,7 +4614,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:883824523",
@@ -4614,7 +4632,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:883663033",
@@ -4632,7 +4650,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:448145",
@@ -4650,7 +4668,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:448139",
@@ -4668,7 +4686,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:151360036",
@@ -4686,7 +4704,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:15458442313824",
@@ -4704,7 +4722,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313051668576",
@@ -4722,7 +4740,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:8300397854999",
@@ -4740,7 +4758,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120846332",
@@ -4756,9 +4774,9 @@
    "descuento": 15,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $531.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:158308272",
@@ -4776,7 +4794,7 @@
    "temporada": null,
    "nota": "Con tarjeta CMR: $240.900",
    "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:3075821",
@@ -4794,7 +4812,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:3075820",
@@ -4812,7 +4830,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:133626156",
@@ -4830,7 +4848,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:448131",
@@ -4848,7 +4866,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:448130",
@@ -4866,7 +4884,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:647205",
@@ -4884,7 +4902,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:687066",
@@ -4902,7 +4920,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:10313050620000",
@@ -4920,7 +4938,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:126930947",
@@ -4938,7 +4956,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:122276762",
@@ -4956,7 +4974,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:73611913",
@@ -4974,7 +4992,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "humo:8624796139799",
@@ -4992,7 +5010,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:120458334",
@@ -5008,9 +5026,9 @@
    "descuento": 12,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $721.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:687067",
@@ -5028,7 +5046,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:159961802",
@@ -5046,7 +5064,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:121682458",
@@ -5064,7 +5082,7 @@
    "temporada": "Black Friday",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "homecenter:800044",
@@ -5082,7 +5100,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:146745471",
@@ -5100,7 +5118,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498274400",
@@ -5118,7 +5136,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498405472",
@@ -5136,7 +5154,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498208864",
@@ -5154,7 +5172,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704499028064",
@@ -5172,7 +5190,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498929760",
@@ -5190,7 +5208,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498569312",
@@ -5208,7 +5226,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498733152",
@@ -5226,7 +5244,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "steakbeer:7704498110560",
@@ -5244,7 +5262,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:128899442",
@@ -5260,9 +5278,9 @@
    "descuento": 10,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $1.092.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "falabella:128899248",
@@ -5278,18 +5296,18 @@
    "descuento": 10,
    "cupon": null,
    "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $987.900",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
-   "id": "falabella:151794248",
+   "id": "falabella:151863477",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "guantes",
    "titulo": "Guante 100% Impermeable Negro Térmicos tres capas Palma antideslizante WP06 · SUOMY",
    "url": "https://www.falabella.com.co/falabella-co/product/151794247/guante-wp-06",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151794248_01/public",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151863477_01/public",
    "moneda": "COP",
    "precio": 91000,
    "precio_antes": 101000,
@@ -5297,17 +5315,17 @@
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-30T06:54:04-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
-   "id": "falabella:151446192",
+   "id": "falabella:151446191",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "guantes",
    "titulo": "Guantes 100% Impermeable Negro Térmicos Tres capas palma antideslizante · GENERICO",
    "url": "https://www.falabella.com.co/falabella-co/product/151446190/guantes-100-impermeable-negro-termicos-tres-capas-palma-antideslizante",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151446192_01/public",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151446191_01/public",
    "moneda": "COP",
    "precio": 89900,
    "precio_antes": 99900,
@@ -5315,8 +5333,8 @@
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "tg:DescuentosTech/54971",
@@ -5336,7 +5354,7 @@
    "link_post": "https://t.me/DescuentosTech/54971",
    "ts": "2026-11-29T11:34:01-05:00",
    "visto": "2026-11-29T14:26:26-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
   },
   {
    "id": "tg:DescuentosHome/28831",
@@ -5356,43 +5374,63 @@
    "link_post": "https://t.me/DescuentosHome/28831",
    "ts": "2026-11-24T16:18:25-05:00",
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T06:54:04-05:00"
+   "actualizado": "2026-11-30T21:44:13-05:00"
+  },
+  {
+   "id": "tg:DescuentosHome/29315",
+   "fuente": "Telegram · DescuentosHome",
+   "tipo_fuente": "telegram",
+   "producto": "afilador",
+   "titulo": "HENKELIVING Juego 14 Piezas Acero Inoxidable Afilador Integrado",
+   "url": "https://www.facebook.com/permalink.php?id=172360569291366&story_fbid=122246327192110292",
+   "imagen": "https://cdn1.telesco.pe/file/Y8dBikV9dHHDbneJNkwSfpMGESJt1J94W0zmatlLw4PqQNDKkI67VLlJM2HRyvRNiJWztAJSYY8o6uay-Z1mebh9iDpGw1gc_UpsRH_6Q5DIUfmonw47ZpSkMsZYUgsfccaYXw1R2tqIFJmzJtGP2hpfpztq7XLbv9tPucUq3I41qL9WHPEp7L_3vmn9a8GGjf7XIiZzD86ZcXjtdneLIXFVernfJJoK_u1B3dnyCupUi2TI9E1g-CqYL4rOOolfVEQeqNO-mHIDHP3_NG52qxmeJh0Uyo3MGTEu5Hi1vjiAUAsT2xmi-rXjBlQhKs5LVT7BCB1rKL5U6sCFVhVk2g.jpg",
+   "moneda": "USD",
+   "precio": 24,
+   "precio_antes": null,
+   "descuento": null,
+   "cupon": null,
+   "temporada": null,
+   "nota": "Publicada 2026-11-30 12:47 · Amazon",
+   "link_post": "https://t.me/DescuentosHome/29315",
+   "ts": "2026-11-30T12:47:17-05:00",
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-11-30T21:44:13-05:00"
   }
  ],
  "fuentes": {
   "Humo Barriles": {
    "ok": true,
-   "leidos": 48,
+   "leidos": 47,
    "ofertas": 12,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": []
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 118,
    "ofertas": 111,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": []
   },
   "Falabella": {
    "ok": true,
-   "leidos": 261,
+   "leidos": 251,
    "ofertas": 109,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": []
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
-   "ofertas": 63,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "ofertas": 64,
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": []
   },
   "Éxito": {
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": [
     "afilador de cuchillos: HTTP 403 (posible bloqueo anti-bots)",
     "guantes para asar: HTTP 403 (posible bloqueo anti-bots)",
@@ -5407,7 +5445,7 @@
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": [
     "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
@@ -5422,7 +5460,7 @@
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-30T06:54:04-05:00",
+   "fecha": "2026-11-30T21:44:13-05:00",
    "errores": [
     "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
     "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
