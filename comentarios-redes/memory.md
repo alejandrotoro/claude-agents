@@ -48,7 +48,8 @@ Horarios de atención, cobertura y costo de domicilio, precios unitarios distint
 al paquete de empanadas congeladas, ingredientes y alérgenos, precios de combos
 navideños, precios de refrigerios empresariales, **precio de la natilla con dos
 buñuelos**, cómo quedó la receta de natilla (con coco o sin coco) después del voto
-del 15 de noviembre.
+del 15 de noviembre, **precios y tamaños de la novena** (la lista de los tres
+tamaños va por mensaje directo y el agente no la tiene).
 Si un comentario pregunta algo de esta lista: dejar `<CONFIRMAR: …>` en la propuesta
 y pedírselo a Alejo en el correo.
 
@@ -164,6 +165,8 @@ _(reglas generales que Alejo dio al responder los correos)_
   (19 oct), que dice "Aún no hay comentarios de usuarios". El filtro **"No leídos"**
   (encima de la lista) resuelve la duda en dos clics y es mucho más barato que recorrer
   la bandeja: hay que acordarse de volver a desactivarlo antes de seguir revisando.
+  (Matiz del 1 dic: un **cambio** en ese número sí vale mirarlo — pasó de 1 a 2 y el
+  segundo era real.)
 - 2026-11-22 (13:25): En Facebook, Dieta respondió a mano a **Felipe González** el sábado
   21 nov, o sea que la mano también atiende Facebook, no solo Instagram. La de **Ligia
   Fonseca** (propuesta 10) sigue sin respuesta — es la más vieja de la cola y la única
@@ -221,3 +224,14 @@ _(reglas generales que Alejo dio al responder los correos)_
   El comentario de Jackelin Garzón lleva ~71 horas sin respuesta de la página mientras
   Instagram se mantiene al día. O sea que un comentario nuevo en Facebook es el que de
   verdad se queda esperando, y conviene darle prioridad en el correo.
+- 2026-12-01 (16:27): **En Instagram también entran publicaciones nuevas a la bandeja.**
+  La lista pasó de diez a once entradas: "Comenta NOVENA y te mando la lista al privado"
+  (24 nov) apareció de golpe arriba al recibir su primer comentario. O sea que el atajo
+  de "el sánduche sigue igual" no basta ni en Instagram — hay que mirar **la entrada de
+  arriba y cuántas entradas hay**, igual que en Facebook.
+- 2026-12-01 (16:27): **Mecánica de palabra clave.** Esa publicación pide comentar
+  "NOVENA" para recibir la lista de precios por mensaje directo. El agente puede
+  proponer la respuesta **pública**, pero **no manda mensajes directos**: el envío de la
+  lista lo tiene que hacer Alejo a mano, y eso hay que decírselo explícito en el correo.
+  Además la mano tampoco atendió este en tres horas, así que el supuesto de "los del día
+  ya están respondidos" no es firme.
