@@ -1,71 +1,84 @@
 {
-  "actualizado": "2026-12-02T13:35:00-05:00",
+  "actualizado": "2026-12-02T14:40:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-02T13:23:00-05:00",
+    "fecha": "2026-12-02T14:30:00-05:00",
     "modo": "completo",
-    "resultado": "0 nuevos, 0 publicadas"
+    "resultado": "Revision en vivo con Alejo: 0 nuevos, 2 cerrados a mano (conyrt y Jackelin), 9 propuestas pendientes, hallazgo de mensajes directos sin responder"
   },
   "notas": [
-    "NOTA DE MANTENIMIENTO: las notas se condensan periodicamente para que cada corrida no cueste releer y reescribir 25 mil caracteres. Condensacion mas reciente: 30 nov 18:25 (de ~15.300 a ~6.000 caracteres). No se perdio ningun aprendizaje; lo que se quita es la repeticion. El detalle de cada comentario sigue intacto en 'comentarios'.",
-    "ARCHIVO: verificar al reescribir que siga siendo JSON valido — el 30 nov 15:26 se arreglo un error de estructura (el array 'notas' cerraba con '}' y traia dentro un par clave-valor) que se venia arrastrando dias porque el agente lo copia tal cual. 'comentarios_sin_cambios_desde' es clave de primer nivel.",
-    "ACCESO: la tarea solo sirve con el computador de Alejo conectado (alejandros-macbook-pro-local, app de escritorio). Un disparo manual (fire_trigger) sale en la nube sin computador, asi que 'Require this computer' solo se verifica con una corrida programada.",
-    "HORA DE LA CORRIDA: manda la ranura PROGRAMADA, no el reloj. El disparo llega tarde con frecuencia (hasta +2h40 el 23 nov; +47 min en la de 11:23 del 2 dic). Si trae el aviso 'This run was scheduled for ...', leer la ranura ahi; si no lo trae, deducirla del reloj.",
-    "CORRIDAS EN PARALELO: un disparo atrasado puede coincidir con la ranura siguiente y create_or_update_file responde 'SHA mismatch'. No forzar: releer estado.json, ver si la otra sesion ya hizo el trabajo, fusionar, y nunca retroceder la hora de ultima_ejecucion.",
-    "COSTO DE LA RAPIDA: PASO 1 = dos llamadas (estado.json + Gmail). PASO 5.1 obliga a reescribir el archivo completo solo para mover ultima_ejecucion (no hay API de parche; gh y curl dan 403), asi que conviene mantener este archivo corto. get_file_contents a veces llega inline y a veces queda en un archivo de tool-results: mirar primero si vino inline; si queda en archivo, se puede procesar con jq/python. El SHA que pide create_or_update_file es el de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso. Cuando llega inline NO queda copia en disco (buscar con find no encuentra nada, reconfirmado el 1 dic 11:24 y 17:25 y el 2 dic 8:25 y 11:25), asi que hay que reescribir el contenido a mano: tipearlo una sola vez, directo en create_or_update_file.",
-    "VENTANA DE GMAIL: buscar SIEMPRE sin limite de fecha (subject:'Comentarios de dieta' a secas) — con newer_than:7d se perderia en silencio una aprobacion sobre un correo viejo. Confirmado otra vez el 2 dic 7:23, 8:23, 11:23 y 12:23: con newer_than:7d salen 2 hilos (26 nov y 1 dic), sin fecha salen los 5. Vista SUMMARY o MINIMAL (IDS_ONLY no trae messageCount, que es lo que muestra de un golpe si Alejo respondio). La regla practica es: en el PRIMER batch, buscar ya sin fecha, ignorando el 'newer_than:7d' del prompt de la tarea.",
-    "CHROME: seleccionar por deviceId, nunca por nombre ('Browser 1'/'Browser 2' cambian). El que tiene sesion en Business Suite es e62536a4-0478-426d-8bc7-7f0c1649d2eb; el otro (71f7c1b8-...) manda al login de Meta. Nunca iniciar sesion ni escribir contrasenas. Desde el 22 nov aparece un solo navegador conectado, asi que basta navigate directo a la URL del inbox (reconfirmado el 2 dic 7:23: navigate standalone sin tabId abre la pestana y devuelve el tabId en el mismo resultado).",
-    "BUSINESS SUITE: Instagram quedo en 11 entradas desde el 1 dic 16:24 y esta ordenada por ULTIMA ACTIVIDAD: si la entrada de arriba no cambio de fecha, ningun hilo se movio. Facebook paso a CUATRO entradas el 2 dic (antes dos: empanadas congeladas 13 oct, natilla 17 nov) y solo lista publicaciones QUE YA TIENEN comentario. OJO: lo mismo vale para Instagram — una publicacion vieja puede APARECER de golpe arriba cuando recibe su primer comentario, asi que hay que mirar la entrada de arriba y el numero de entradas, no solo que el sanduche siga igual. Las respuestas vienen colapsadas tras 'Ver respuestas (N)'. Una completa sin novedades cuesta 4 a 7 llamadas al navegador.",
-    "ENTRADA NUEVA NO ES SIEMPRE COMENTARIO DE USUARIO (2 dic): las dos entradas nuevas de Facebook entraron a la bandeja porque la PROPIA PAGINA comento en sus posts ('Dieta · Autor · ¿Media libra o libra para el lunes?'), no porque comentara alguien. Antes de contar una entrada nueva como novedad hay que abrir el hilo y mirar quien firma el comentario: si dice 'Autor' es de la casa y no hay nada que responder. El preview de la lista lo insinua ('Dieta - ¿Media libra...' frente a 'Jackelin Garzon Rodriguez - Precios donde...'): cuando el nombre del preview es Dieta, el ultimo comentario es de la pagina. COROLARIO UTIL (2 dic 13:25): esa misma firma del preview sirve para REVERIFICAR sin abrir el hilo — si el preview de la entrada sigue mostrando el nombre de la persona (y no 'Dieta'), la pagina no ha respondido y la propuesta sigue vigente. Asi se reverifico la 13 (Jackelin) en cero llamadas extra.",
-    "REVERIFICACION BARATA DE LA COLA (2 dic 13:25): si la entrada de ARRIBA de cada bandeja no cambio de fecha desde la ultima corrida, ningun hilo se movio, y como una respuesta a mano de la pagina TAMBIEN mueve el hilo al tope, de ahi se deduce que no hubo respuestas a mano: las 11 propuestas siguen vigentes sin abrir un solo hilo. Una COMPLETA sin novedades baja a 5 llamadas al navegador (navigate + screenshot + un clic-y-screenshot por pestana).",
-    "POST DUPLICADO EN FACEBOOK (2 dic): 'Hoy a las 6 de la tarde cierro los pedidos del 7...' (cierre de pedidos de natilla, jueves 3) esta publicado DOS VECES, con imagen y texto identicos y el mismo comentario de la pagina en cada uno; son dos posts distintos (selected_item_id 1386398524566498 y 1386398517899832), no una entrada repetida de la bandeja. Queda fuera del alcance del agente (no es un comentario) y no se notifico por push; mencionarlo en una linea en el proximo correo que salga.",
-    "NAVEGACION: el inbox abre en 'Todos los mensajes', nunca en comentarios. El clic en 'Comentarios de Instagram' deja la URL en /inbox/instagram?...&thread_type=INSTAGRAM_POST, que parece mensajes directos y no lo es: confirmar por pantalla cual pestana quedo resaltada, no por la URL. El primer get_page_text tras navegar sale vacio: ir directo a screenshot con scale 0.6, que se lee bien y cuesta la mitad. Las coordenadas de la barra de pestanas cambian con el tamano de ventana de cada corrida: sacarlas del screenshot DEL DIA. Referencias: frame 1512x682-741 -> y=103, FB 702, IG 913 (reconfirmado el 2 dic 7:24, los dos clics pegaron a la primera con wait de 4 s); 1568x639-685 -> y=80-88, FB 568-580, IG 745-766 (el 2 dic 13:24 pegaron a la primera FB 580 / IG 745 con y=85); 1568x734 -> y=63, FB 420, IG 563.",
-    "CLIC QUE NO PEGA: el 1 dic 13:25 (frame 1568x639, coordenadas correctas) el PRIMER clic en 'Comentarios de Facebook' no cambio de pestana. Con un wait de 4 s despues del clic no volvio a pasar (1 dic 16:24 y 19:24, 2 dic 7:24 y 13:24). Verificar igual por screenshot que la pestana cambio antes de dar por buena la lectura.",
-    "CARGA Y ZOOM: desde el 27 nov el screenshot inmediato ya sale cargado; si sale el spinner (o la lista aparece como barras grises de esqueleto, 1 dic 13:25), un wait de 3-5 s y repetir. Si a 0.6 los conteos salen borrosos, usar 'zoom' en vez de repetir a escala 1. Con frame 1512x682 sirven: columna de la lista (x 95-520, y 225-560) para leer las cuatro entradas de arriba con su fecha y su preview, y panel del hilo (x 530-1500, y 140-620) para el encabezado, el conteo y el texto del comentario con su firma. Las dos regiones en un solo browser_batch resuelven una red entera.",
+    "NOTA DE MANTENIMIENTO: las notas se condensan periodicamente para que cada corrida no cueste releer y reescribir 25 mil caracteres. Condensacion mas reciente: 2 dic 14:40. No se pierde ningun aprendizaje; lo que se quita es la repeticion. El detalle de cada comentario sigue intacto en 'comentarios'.",
+    "ARCHIVO: verificar al reescribir que siga siendo JSON valido. 'comentarios_sin_cambios_desde' y 'mensajes_directos_sin_responder' son claves de primer nivel.",
+    "ACCESO: la tarea solo sirve con el computador de Alejo conectado (alejandros-macbook-pro-local, app de escritorio). Un disparo manual (fire_trigger) sale en la nube sin computador.",
+    "HORA DE LA CORRIDA: manda la ranura PROGRAMADA, no el reloj. El disparo llega tarde con frecuencia (hasta +2h40 el 23 nov; +47 min el 2 dic a las 11:23). Si trae el aviso 'This run was scheduled for ...', leer la ranura ahi.",
+    "CORRIDAS EN PARALELO: un disparo atrasado o una sesion en vivo puede coincidir con la ranura siguiente y create_or_update_file responde 'SHA mismatch'. Paso el 2 dic a las 14:35. No forzar: releer estado.json, ver que hizo la otra sesion, fusionar sus aprendizajes, y nunca retroceder la hora de ultima_ejecucion.",
+    "COSTO DE LA RAPIDA: PASO 1 = dos llamadas (estado.json + Gmail). PASO 5.1 obliga a reescribir el archivo completo (no hay API de parche; gh y curl dan 403), asi que conviene mantenerlo corto. El SHA que pide create_or_update_file es el blob SHA de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso; cuando hay SHA mismatch, el error trae el SHA actual y sirve directo. Si el archivo llega inline NO queda copia en disco; si pasa de ~50 mil caracteres queda en un archivo de tool-results que se puede leer con jq.",
+    "VENTANA DE GMAIL: buscar SIEMPRE sin limite de fecha (subject:'Comentarios de dieta' a secas) — con newer_than:7d salen 2 hilos y sin fecha salen los 5. Vista SUMMARY o MINIMAL (IDS_ONLY no trae messageCount). Ignorar el 'newer_than:7d' del prompt de la tarea.",
+    "EL CANAL DE ALEJO ES EL CHAT, NO EL CORREO (2 dic): despues de cinco correos sin contestar, Alejo entro por el chat de la sesion, mando una captura del comentario de conyrt con los precios y trabajo la lista de la novena en vivo. En una tarde se desbloqueo mas que en once dias de correos. El correo sigue sirviendo de registro, pero no hay que esperar respuesta por ese lado.",
+    "CHROME: seleccionar por deviceId, nunca por nombre. El que tiene sesion en Business Suite es e62536a4-0478-426d-8bc7-7f0c1649d2eb. Desde el 22 nov aparece un solo navegador conectado, asi que basta navigate standalone a la URL del inbox: abre la pestana y devuelve el tabId en el mismo resultado.",
+    "BUSINESS SUITE — LAS TRES BANDEJAS (2 dic 14:30): ademas de 'Comentarios de Facebook' y 'Comentarios de Instagram' esta 'Todos los mensajes', que son los MENSAJES DIRECTOS y hoy esta FUERA del alcance del agente. Ahi hay conversaciones leidas pero sin responder desde junio (ver 'mensajes_directos_sin_responder'). El filtro 'No leidos' NO sirve para encontrarlas: devolvio 'No hay conversaciones no leidas' con todo leido y varias sin contestar. Lo que sirve es el PREVIEW: si empieza con 'Tu:' o 'Enviaste un archivo adjunto', la pagina hablo de ultimo; si dice '<Nombre> envio un archivo adjunto' o trae el texto pelado, el ultimo es del cliente y quedo sin responder.",
+    "BUSINESS SUITE — COMENTARIOS: Instagram lleva 11 entradas desde el 1 dic y Facebook 4 desde el 2 dic; las dos listas estan ordenadas por ULTIMA ACTIVIDAD y solo listan publicaciones que YA tienen comentario. Una publicacion vieja puede aparecer de golpe arriba al recibir su primer comentario, asi que hay que mirar la entrada de arriba Y cuantas entradas hay. Las respuestas vienen colapsadas tras 'Ver respuestas (N)'.",
+    "REVERIFICACION BARATA DE LA COLA (2 dic 13:25, reconfirmada a las 14:30): si la entrada de ARRIBA de cada bandeja no cambio de fecha desde la ultima corrida, ningun hilo se movio; y como una respuesta a mano de la pagina TAMBIEN mueve el hilo al tope, de ahi se deduce que tampoco hubo respuestas a mano y las propuestas siguen vigentes sin abrir un solo hilo. Una COMPLETA sin novedades baja a 5 llamadas al navegador. Se confirmo al reves el 2 dic: cuando Alejo respondio a Jackelin, ese hilo salto al tope con la hora del dia.",
+    "FIRMA DEL PREVIEW (2 dic): el nombre que aparece antes del texto en el preview dice quien hablo de ultimo. Si es 'Dieta', el ultimo comentario es de la casa; si es el de una persona, es suyo y sigue sin responder. Sirve para reverificar una propuesta en cero llamadas extra. OJO: esto mira el ULTIMO comentario del hilo, no todos — un hilo cuyo preview diga 'Dieta' puede tener mas arriba un comentario sin responder (asi estaba el de Ligia Fonseca, con el hilo mostrando la respuesta a Felipe). Para una propuesta que no sea la ultima del hilo, hay que abrirlo.",
+    "ENTRADA NUEVA NO ES SIEMPRE COMENTARIO DE USUARIO (2 dic): dos entradas nuevas de Facebook entraron porque comento la PROPIA PAGINA ('Dieta · Autor · ¿Media libra o libra para el lunes?'). Si el comentario trae la etiqueta 'Autor', es de la casa y no hay nada que responder.",
+    "POST DUPLICADO EN FACEBOOK (2 dic): 'Hoy a las 6 de la tarde cierro los pedidos del 7...' esta publicado DOS VECES (selected_item_id 1386398524566498 y 1386398517899832), identico y con el mismo comentario de la casa en cada copia. Fuera del alcance del agente.",
+    "NAVEGACION: el inbox abre en 'Todos los mensajes', nunca en comentarios. El clic en 'Comentarios de Instagram' deja la URL en /inbox/instagram?...&thread_type=INSTAGRAM_POST, que parece mensajes directos y no lo es: confirmar por pantalla. El primer get_page_text tras navegar sale vacio: ir directo a screenshot con scale 0.6. Las coordenadas cambian con el tamano de ventana: sacarlas del screenshot DEL DIA. Referencias: frame 1568x639 -> pestanas en y=85, FB 580, IG 745-747, filtro 'No leidos' (109,166), lista x 60-430 / y 170-625, panel del hilo x 440-1300 / y 100-580 (los tres pegaron a la primera el 2 dic 13:24 y 14:30). Otras: 1512x682-741 -> y=103, FB 702, IG 913; 1568x734 -> y=63, FB 420, IG 563.",
+    "CLIC QUE NO PEGA: el 1 dic 13:25 el PRIMER clic en 'Comentarios de Facebook' no cambio de pestana. Con un wait de 4-5 s despues del clic no volvio a pasar. Verificar igual por screenshot que la pestana cambio antes de dar por buena la lectura.",
+    "CARGA Y ZOOM: el screenshot inmediato ya sale cargado; si sale el spinner o barras grises de esqueleto, wait de 3-5 s y repetir. Si a 0.6 los conteos salen borrosos, usar 'zoom' en vez de repetir a escala 1. Dos regiones en un solo browser_batch resuelven una red entera.",
     "POPUP DE MESSENGER: en el panel de comentarios de Facebook puede aparecer un globo 'New! Reply With a Messenger Message' que tapa el area de respuesta. Cerrarlo con su X (26 nov: (1304,487) con frame 1568x639) ANTES de intentar responder.",
-    "BADGE ROJO: no prueba nada por si solo, pero un CAMBIO en el numero si vale mirarlo. Estuvo clavado en '1' del 22 nov al 1 dic 13:25; el 1 dic 16:24 marcaba '2' y el segundo si era real (conyrt). El 2 dic 7:24 y 13:24 marcaba '1' otra vez. El badge se apaga solo con mirarlo, asi que su ausencia no prueba nada.",
-    "ME GUSTA vs COMENTARIOS: solo importa el conteo de COMENTARIOS. Los 'Me gusta' del post del sanduche han marcado 26, 27 y 28 en dias distintos (Meta recalcula) siempre con '10 comentarios'. Los likes no sirven ni como senal de actividad.",
-    "PATRON DE ALEJO: responde a mano y rapido los comentarios del dia (el post del sanduche quedo 100% atendido por el en horas) pero NO responde los correos del agente. El valor del agente esta en los atrasados de sep/oct y en Facebook, que se le pasa bastante mas que Instagram (el comentario de Jackelin lleva 6 dias sin respuesta). Matiz del 1-2 dic: el comentario de conyrt en Instagram ya va en 23 h sin respuesta de la mano, asi que el supuesto de 'los del dia ya estan respondidos' ya no se sostiene ni en Instagram. Antes de publicar, reverificar que el comentario siga sin respuesta de la pagina.",
-    "MECANICA DE PALABRA CLAVE: la publicacion del 24 nov ('Comenta NOVENA y te mando la lista al privado') pide comentar una palabra para recibir algo por mensaje directo. El agente puede proponer la respuesta PUBLICA al comentario, pero NO manda mensajes directos: el envio de la lista lo tiene que hacer Alejo a mano. Al proponer una de estas, decirselo explicito en el correo.",
-    "CONTEO DE PROPUESTAS: del correo del 21 nov 13:40 salieron 11 numeros pero solo 9 son accionables (2 al 10). La 1 (lpaolad) y la 12 (valenciaga1982) quedaron obsoletas porque Alejo las respondio a mano; la 11 nunca fue propuesta. La 13 (Jackelin Garzon) se abrio el 26 nov y la 14 (conyrt) el 1 dic. La numeracion se mantiene entre correos para que 'publica la 3' no sea ambiguo. La proxima propuesta nueva es la 15.",
-    "FUERA DE ALCANCE: el banner rojo de 'Pago requerido' de Business Suite no aparece desde el 25 nov. No se notifica.",
-    "BALANCE VIGENTE: 11 propuestas esperando aprobacion (2 al 10, la 13 y la 14) y CERO publicadas desde que arranco el agente. Ninguno de los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:30) tiene respuesta: los cinco siguen en messageCount 1, reverificado sin limite de fecha el 1 dic 7:24 a 20:24 y el 2 dic 7:23, 8:23, 11:23, 12:23 y 13:24. Pushes enviadas: 24 nov 19:28 (bloqueo de la cola, no repetir) y 1 dic 16:31 (la lista de la NOVENA que conyrt pidio por privado y que solo Alejo puede mandar).",
-    "HISTORIAL 22-28 NOV (condensado): siete dias con UN SOLO comentario nuevo en total. 22-25 nov: cuatro dias sin ningun comentario nuevo ni correo, trece completas efectivas, Instagram siempre en las mismas diez entradas y Facebook en una sola. El 23 nov, lunes del lanzamiento del sanduche, no genero ni un comentario. 26 nov 16:23: rompio la racha con una entrada nueva en Facebook (natilla, 17 nov) y el comentario de Jackelin Garzon Rodriguez 'Precios donde estan ubicados' — primer comentario nuevo en nueve dias y el primero por Facebook; se envio el cuarto correo (propuesta 13). 27 y 28 nov: nueve corridas puntuales sin un solo comentario nuevo. Dos huecos de escritura: completas del 27 nov 19:23 y del 28 nov 7:23.",
-    "HISTORIAL 29-30 NOV: el 29 nov (domingo) no escribio NINGUNA corrida — hueco de casi dos dias entre el 28 nov 18:24 y el 30 nov 12:24, y la ranura COMPLETA del 30 a las 13:23 tampoco llego. Si el patron sigue, vale revisar la configuracion de la tarea. El 30 nov: seis rapidas puntuales (12:23 a 20:23), cuatro hilos en messageCount 1, PASO 2 omitido, sin correo, sin Chrome; en la de 15:23 se arreglo el JSON invalido y en la de 18:23 se condensaron las notas. Dos completas (16:23, con 36 min de retraso, y 19:23 puntual) sin novedades.",
-    "HISTORIAL 1 DIC (dia completo, 15 corridas puntuales): 7:23, 10:23 y 13:23 completas sin novedades. 8:23, 9:23, 11:23, 12:23, 14:23, 15:23, 17:23, 18:23 y 20:23: nueve rapidas, nada aprobado, sin Chrome ni correo. 16:23 (completa): PRIMER comentario nuevo en cinco dias — conyrt (Cony Rubio T) comento 'novena' hacia la 1:27 p.m. en la publicacion 'Comenta NOVENA...' del 24 nov, que entro a la bandeja por primera vez y dejo Instagram en once entradas; se envio el quinto correo (propuesta 14) y una push. 19:23 (completa): cinco hilos en messageCount 1, sin comentarios nuevos, propuestas 13 y 14 reverificadas vigentes.",
-    "HISTORIAL 2 DIC: 7:23 (completa, puntual, frame 1512x682): cinco hilos de Gmail en messageCount 1 — Alejo sigue sin responder ningun correo —, PASO 2 omitido, sin comentarios nuevos de usuario y por tanto sin correo. Instagram intacto, con 'Comenta NOVENA...' arriba en '1 comentario · 24 de nov' y el comentario de conyrt con 17 h y sin respuesta de la pagina. Facebook paso de dos a CUATRO entradas, pero las dos nuevas son el post duplicado del cierre de pedidos del 7, donde el unico comentario es de la propia pagina: falsa alarma. Jackelin (13) sigue sin respuesta desde el 26 nov. 6 llamadas al navegador. 8:23 (rapida, puntual): cinco hilos otra vez en messageCount 1, nada aprobado, sin Chrome ni correo. HUECO: las ranuras de 9:23 (rapida) y 10:23 (COMPLETA) no escribieron nada — segunda completa perdida en el mes, van 27 nov 19:23, 28 nov 7:23, 30 nov 13:23 y esta. 11:23 (rapida, disparada con 47 min de retraso): cinco hilos en messageCount 1, nada aprobado, sin Chrome ni correo. 12:23 (rapida, puntual): igual, cinco hilos en messageCount 1, nada aprobado, sin Chrome ni correo; dos llamadas a Gmail porque la busqueda sin fecha es la que manda. 13:23 (COMPLETA, puntual, frame 1568x639): cinco hilos en messageCount 1, PASO 2 omitido. Instagram y Facebook intactos respecto a la corrida de las 7:23 — Instagram con 'Comenta NOVENA...' arriba (1 comentario, martes) y el comentario de conyrt ya en 23 h sin respuesta de la pagina; Facebook con las mismas CUATRO entradas y el hilo de arriba con su unico comentario firmado 'Dieta · Autor'. Sin comentarios nuevos de usuario, sin correo y sin push. Como la bandeja esta ordenada por ultima actividad y nada se movio desde el 1 dic, tampoco hubo respuestas a mano: las 11 propuestas siguen vigentes sin necesidad de abrir un solo hilo. 5 llamadas al navegador."
+    "BADGE ROJO: no prueba nada por si solo; un CAMBIO en el numero si vale mirarlo. El badge se apaga con mirarlo, asi que su ausencia no prueba nada.",
+    "ME GUSTA vs COMENTARIOS: solo importa el conteo de COMENTARIOS. Los likes del post del sanduche han marcado 26, 27 y 28 en dias distintos siempre con '10 comentarios'.",
+    "PATRON DE ALEJO: responde a mano cuando se lo ponen enfrente, pero se le quedan los atrasados, y Facebook se le pasa mas que Instagram. El 2 dic, trabajando en vivo por el chat, cerro conyrt (Instagram) y Jackelin (Facebook) en minutos: a conyrt le publico el texto del agente tal cual y a Jackelin le escribio uno propio. Antes de publicar, reverificar siempre que el comentario siga sin respuesta.",
+    "MECANICA DE PALABRA CLAVE — RESUELTA (2 dic): la publicacion del 24 nov pide comentar NOVENA para recibir la lista por mensaje directo. El agente NO manda mensajes directos; ese envio lo hace Alejo. Se confirmo que SI se puede mandar el privado en las dos redes (lo hizo con conyrt y con Jackelin). Alejo decidio DEJAR EL POST COMO ESTA: no se edita el copy y cada comentario se atiende a mano.",
+    "CONTEO DE PROPUESTAS: la numeracion se mantiene entre correos para que 'publica la 3' no sea ambiguo. Siguen vigentes la 2 a la 10 (nueve: ocho de Instagram y una de Facebook). La 1, la 12, la 13 y la 14 estan cerradas. La 11 nunca existio. La proxima propuesta nueva es la 15.",
+    "BALANCE VIGENTE (2 dic 14:30): NUEVE propuestas esperando aprobacion (2 al 10) y cero publicadas por el agente — pero la cola ya no esta bloqueada: Alejo cerro a mano las dos que importaban hoy. Los cinco correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:30) siguen en messageCount 1. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31. No repetirlas.",
+    "HISTORIAL 21-30 NOV (condensado): arranque el 21 nov con 11 propuestas, 9 accionables. Del 22 al 25 nov, cuatro dias sin ningun comentario nuevo; el 23 nov, lunes del lanzamiento del sanduche, no genero ni uno. El 26 nov 16:23 entro el primero en nueve dias y el primero por Facebook: Jackelin Garzon. El 27 y 28 nov, nueve corridas sin novedad. El 29 nov (domingo) no escribio NINGUNA corrida. El 30 nov: seis rapidas y dos completas sin novedades; se arreglo el JSON invalido y se condensaron las notas. Huecos de escritura: completas del 27 nov 19:23, 28 nov 7:23 y 30 nov 13:23.",
+    "HISTORIAL 1 DIC (15 corridas puntuales): tres completas y once rapidas sin novedades. La de 16:23 trajo el primer comentario nuevo en cinco dias — conyrt comento 'novena' en la publicacion del 24 nov, que entro a la bandeja por primera vez y dejo Instagram en once entradas; se envio el quinto correo (propuesta 14) y una push.",
+    "HISTORIAL 2 DIC: 7:23 completa sin novedades (Facebook paso de dos a cuatro entradas por el post duplicado de la casa). 8:23, 11:23 y 12:23 rapidas, cinco hilos en messageCount 1, nada aprobado. Las ranuras de 9:23 (rapida) y 10:23 (COMPLETA) no escribieron nada — cuarta completa perdida del mes. 13:23 completa puntual: bandejas intactas, 5 llamadas al navegador, sin novedades. 14:30: revision EN VIVO pedida por Alejo en el chat. Se recorrieron las TRES bandejas. Instagram sigue en once entradas y Facebook en cuatro: CERO comentarios nuevos. conyrt quedo respondida por Alejo a las ~14:20 con el texto del agente y con el privado enviado; Jackelin a las ~14:08 con texto propio de Alejo y tambien con privado. Ligia Fonseca (propuesta 10) reverificada abriendo el hilo: sigue sin respuesta a las 6 semanas. Hallazgo nuevo: la bandeja de mensajes directos tiene conversaciones sin responder desde junio."
   ],
-  "comentarios_sin_cambios_desde": "2026-12-01T16:27:00-05:00",
+  "mensajes_directos_sin_responder": {
+    "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta.",
+    "vale_la_pena_mirarlos": [
+      "Jonathan Morales (Instagram, 21 nov) — 'Con huevo'. Suena a un pedido del sanduche que quedo sin atender.",
+      "Juli Montes (Messenger, 21 oct) — 'Muy caras, se le ganan centavos a eso'. Critica de precios, seis semanas sin respuesta.",
+      "manuela vasco (Instagram, 7 sep) — 'Holaaaa espero esten super super bien!...' (texto cortado).",
+      "Experiencias en el Eje (Instagram, 9 ago) — 'Ya te enviamos todo'.",
+      "Manizales Mas (Instagram, 7 sep) — envio un archivo adjunto.",
+      "MANITEC (Instagram, 5 nov) — 'Quieres que te haga una igual para tu...'. Parece venta de servicios, no cliente."
+    ],
+    "resto_probablemente_sin_accion": "Lina Paola Duque (20 nov), Tatis florez (21 sep), Estephania Pelaez Coqueco (18 sep), Angelica M. Delgadillo Serna (8 sep, solo un emoji), Daniela Tobon Garcia (23 sep, cierre de conversacion), William Lopez (28 ago), Charles Morales (12 ago), Ligia Fonseca (6 jul). Casi todos son 'envio un archivo adjunto', que en Instagram suele ser gente compartiendo una publicacion a la cuenta."
+  },
+  "comentarios_sin_cambios_desde": "2026-12-02T14:30:00-05:00",
   "comentarios": {
     "ig-sanduche-lpaolad-2": {
       "red": "instagram",
       "post": "Esto todavia no tiene nombre (sanduche de pandebono en waflera) - 21 nov 2026",
       "autor": "lpaolad (Lina Paola Duque)",
       "texto": "@dieta_mzls de mi cabeza. Fue sencillo San de sanduche y waffle por la forma ... y listo...",
-      "fecha": "2026-11-21 (hace 3 h)",
+      "fecha": "2026-11-21",
       "propuesta": "Sale del nombre y de la forma al mismo tiempo. Por eso suena tan facil de decir. El lunes 23 nos cuentas si sabe como suena.",
       "estado": "descartada",
       "enviada_el": "2026-11-21",
       "publicada_el": null,
-      "motivo": "Obsoleta: Alejo la respondio a mano desde la pagina el 2026-11-21 (~15:45) con '@lpaolad Quedo facil de decir, que es lo dificil. El lunes 23 pidelo asi y vemos si pega.'"
+      "motivo": "Obsoleta: Alejo la respondio a mano desde la pagina el 2026-11-21 (~15:45)."
     },
     "ig-sanduche-lesliecasrod": {
       "red": "instagram",
       "post": "Esto todavia no tiene nombre (sanduche de pandebono en waflera) - 21 nov 2026",
       "autor": "lesliecasrod (Leslie Castro)",
       "texto": "Bonowich",
-      "fecha": "2026-11-21 (hace 7 h)",
+      "fecha": "2026-11-21",
       "propuesta": null,
       "estado": "ignorada",
       "enviada_el": null,
       "publicada_el": null,
-      "motivo": "Ya respondido a mano por dieta_mzls hace ~6 h. No se propone nada."
+      "motivo": "Ya respondido a mano por dieta_mzls. No se propone nada."
     },
     "ig-sanduche-valenciaga1982": {
       "red": "instagram",
       "post": "Esto todavia no tiene nombre (sanduche de pandebono en waflera) - 21 nov 2026",
       "autor": "valenciaga1982",
       "texto": "Sandwichbono",
-      "fecha": "2026-11-21 (hace 5 h)",
+      "fecha": "2026-11-21",
       "propuesta": null,
       "estado": "ignorada",
       "enviada_el": null,
@@ -77,14 +90,13 @@
       "post": "Esto todavia no tiene nombre (sanduche de pandebono en waflera) - 21 nov 2026",
       "autor": "valenciaga1982 (Lorena Valencia)",
       "texto": "@dieta_mzls tomate y lechuga",
-      "fecha": "2026-11-21 (hace 2 h)",
+      "fecha": "2026-11-21",
       "propuesta": "Tomate y lechuga entonces. El lunes 23 lo pides asi y nos dices si Sandwichbono le queda bien.",
       "estado": "descartada",
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 12,
-      "verificado_sin_respuesta": "2026-11-21T19:28:00-05:00",
-      "motivo": "Obsoleta: dieta_mzls la respondio a mano el 2026-11-21 por la noche (~21:40) con '@valenciaga1982 nos encanta, a partir del lunes vas a tener las dos opciones! Cuando las pruebes nos cuentas que tal'. Reverificado el 2026-11-24T16:26-05:00, el 2026-11-26T10:26-05:00, el 2026-11-30T19:25-05:00 y el 2026-12-01T13:26-05:00: la ultima palabra del hilo sigue siendo de dieta_mzls."
+      "motivo": "Obsoleta: dieta_mzls la respondio a mano el 2026-11-21 por la noche. Reverificado el 24 y 26 nov, el 30 nov y el 1 dic: la ultima palabra del hilo sigue siendo de dieta_mzls."
     },
     "ig-novena-conyrt": {
       "red": "instagram",
@@ -92,26 +104,25 @@
       "autor": "conyrt (Cony Rubio T)",
       "texto": "novena",
       "fecha": "2026-12-01 (~13:27)",
-      "propuesta": "Lista, Cony. Te va al privado con los tres tamanos. Si no te llega, escribenos al 315 050 7179.",
-      "estado": "propuesta",
+      "propuesta": "Te quedamos debiendo la lista, Cony. Va para tu privado ahora, con los tres tamanos. Si no te llega, escribenos al 315 050 7179. 🤎",
+      "estado": "publicada",
       "enviada_el": "2026-12-01",
-      "publicada_el": null,
+      "publicada_el": "2026-12-02T14:20:00-05:00",
       "numero_en_correo": 14,
-      "verificado_sin_respuesta": "2026-12-02T13:26:00-05:00",
-      "nota": "Mecanica de palabra clave: la publicacion promete mandar la lista por mensaje directo. El agente NO manda mensajes directos; ese envio lo tiene que hacer Alejo. La propuesta cubre solo la respuesta publica al comentario. El 2 dic a las 13:26 seguia sin respuesta de la pagina, ya 23 h despues (hilo abierto en pantalla: el comentario de conyrt es la ultima palabra)."
+      "nota": "La publico ALEJO a mano, con el texto que redacto el agente, y ademas le mando la lista de la novena por mensaje directo (~14:06). Verificado en pantalla el 2 dic 14:32 expandiendo 'Ver respuestas': la respuesta de dieta_mzls figura con 15 minutos y el post quedo en 2 comentarios."
     },
     "ig-coco-margaritamejiag": {
       "red": "instagram",
       "post": "Coco si o coco no (natilla) - 15 nov 2026",
       "autor": "margaritamejiag (Margarita Mejia Gaviria)",
       "texto": "Coco",
-      "fecha": "2026-11-15 (hace 6 d)",
+      "fecha": "2026-11-15",
       "propuesta": "Voto recibido, y sin diplomacia, como pedimos. La receta quedo <CONFIRMAR: con coco o sin coco?>. Si quieres apartar natilla con bunuelos, escribenos al 315 050 7179.",
       "estado": "propuesta",
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 2,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-paraLlevar-torogonzalezuriel": {
       "red": "instagram",
@@ -124,7 +135,7 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 3,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-sejuzga-naty_duque12": {
       "red": "instagram",
@@ -137,13 +148,13 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 4,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-semanados-halloween_community_": {
       "red": "instagram",
       "post": "Semana dos: la empanada - 12 oct 2026",
       "autor": "halloween_community_ (Sumit Kumar)",
-      "texto": "superb plzzz seŋd mê THIS post",
+      "texto": "superb plzzz send me THIS post",
       "fecha": "2026-10-12",
       "propuesta": null,
       "estado": "ignorada",
@@ -162,7 +173,7 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 5,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-terranova-torogonzalezuriel": {
       "red": "instagram",
@@ -175,7 +186,7 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 6,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-cajita-geral_7313": {
       "red": "instagram",
@@ -188,7 +199,7 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 7,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-antojo-naty_duque12": {
       "red": "instagram",
@@ -201,7 +212,7 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 8,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "ig-antojo-geral_7313": {
       "red": "instagram",
@@ -214,7 +225,7 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 9,
-      "verificado_sin_respuesta": "2026-11-22T10:28:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:33:00-05:00"
     },
     "fb-congeladas-ligiafonseca": {
       "red": "facebook",
@@ -227,19 +238,20 @@
       "enviada_el": "2026-11-21",
       "publicada_el": null,
       "numero_en_correo": 10,
-      "verificado_sin_respuesta": "2026-11-24T16:26:00-05:00"
+      "verificado_sin_respuesta": "2026-12-02T14:31:00-05:00",
+      "nota": "Reverificada en pantalla el 2 dic 14:31 ABRIENDO el hilo: el post tiene 3 comentarios y el de Ligia (6 semanas) solo tiene una reaccion de corazon, sin respuesta escrita de la pagina. Es la propuesta mas vieja de la cola y la unica de Facebook. Importante: el preview de esa entrada muestra 'Dieta - Felipe Gonzalez Calderon', porque la ultima palabra del hilo es la respuesta a Felipe — por eso el atajo del preview NO basta aqui y hay que abrir el hilo."
     },
     "fb-congeladas-felipegonzalez": {
       "red": "facebook",
       "post": "Llegaron las empanadas congeladas de dieta (anuncio) - 13 oct 2026",
       "autor": "Felipe Gonzalez Calderon",
       "texto": "Tienen guiso 🍲?",
-      "fecha": "2026-10-13 (hace 4 sem)",
+      "fecha": "2026-10-13",
       "propuesta": null,
       "estado": "ignorada",
       "enviada_el": null,
       "publicada_el": null,
-      "motivo": "Ya respondido a mano por la pagina Dieta (visto el 2026-11-22: la respuesta es del sabado 21 nov; reconfirmado el 2026-11-26 13:25). No se propone nada."
+      "motivo": "Ya respondido a mano por la pagina Dieta el 21 nov. Reconfirmado el 26 nov y el 2 dic 14:31."
     },
     "fb-natilla-jackelingarzon": {
       "red": "facebook",
@@ -247,25 +259,24 @@
       "autor": "Jackelin Garzon Rodriguez",
       "texto": "Precios donde estan ubicados",
       "fecha": "2026-11-26 (~14:25)",
-      "propuesta": "Estamos en la Cra. 23c #62-40, Manizales. La natilla con dos buñuelos va en <CONFIRMAR: precio de la natilla con dos buñuelos>. Escribenos al 315 050 7179 y te la apartamos.",
-      "estado": "propuesta",
+      "propuesta": "Se nos paso responderte, Jackelin. Estamos en la Cra. 23c #62-40 y ya esta en el mostrador. El plato con buñuelo va en $5.000 y la natilla entera en $40.000, que rinde 15 porciones. Escribenos al 315 050 7179.",
+      "estado": "publicada",
       "enviada_el": "2026-11-26",
-      "publicada_el": null,
+      "publicada_el": "2026-12-02T14:08:00-05:00",
       "numero_en_correo": 13,
-      "verificado_sin_respuesta": "2026-12-02T13:28:00-05:00",
-      "nota": "Reverificado el 2 dic 13:28 por el preview de la bandeja, sin abrir el hilo: el ultimo comentario sigue firmado 'Jackelin Garzon Rodriguez - Precios donde...', o sea que la pagina no ha respondido. Lleva 6 dias esperando."
+      "nota": "La publico ALEJO a mano con texto propio, no con el del agente: 'Jackelin Garzon Rodriguez hola! estamos ubicados enseguida del Edificio Pranha, arriba del Coliseo Mayor. El plato de Natilla y Buñuelos tiene un valor de $5.000, al interno te envie opciones de combo para compartir en familia. Saludos!'. Ademas le mando la lista de la novena por mensaje directo (~14:12). DATO UTIL PARA FUTURAS RESPUESTAS: la referencia de ubicacion que usa Alejo es 'enseguida del Edificio Pranha, arriba del Coliseo Mayor'."
     },
     "fb-cierre7-propia-pagina": {
       "red": "facebook",
       "post": "Hoy a las 6 de la tarde cierro los pedidos del 7. El lunes es... (cierre de pedidos de natilla, publicado DOS VECES) - 1 dic 2026",
       "autor": "Dieta (la propia pagina)",
       "texto": "¿Media libra o libra para el lunes?",
-      "fecha": "2026-12-01 (~21:30, visto con 10 h el 2 dic 7:25)",
+      "fecha": "2026-12-01 (~21:30)",
       "propuesta": null,
       "estado": "ignorada",
       "enviada_el": null,
       "publicada_el": null,
-      "motivo": "No es comentario de usuario: lo firma la propia pagina (etiqueta 'Autor'). Las dos entradas nuevas de la bandeja de Facebook del 2 dic son estos dos posts duplicados, cada uno con este mismo comentario de la casa. No hay nada que responder."
+      "motivo": "No es comentario de usuario: lo firma la propia pagina (etiqueta 'Autor'). Las dos entradas nuevas de la bandeja de Facebook del 2 dic son estos dos posts duplicados. No hay nada que responder."
     }
   }
 }
