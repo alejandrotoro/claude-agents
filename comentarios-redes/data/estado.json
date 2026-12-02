@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-02T16:35:00-05:00",
+  "actualizado": "2026-12-02T17:30:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-02T16:23:00-05:00",
-    "modo": "completo",
-    "resultado": "Sin novedades (0 nuevos, 0 publicadas)"
+    "fecha": "2026-12-02T17:23:00-05:00",
+    "modo": "rapido",
+    "resultado": "Sin novedades"
   },
   "notas": [
     "NOTA DE MANTENIMIENTO: las notas se condensan periodicamente para que cada corrida no cueste releer y reescribir 25 mil caracteres. Condensacion mas reciente: 2 dic 14:40. No se pierde ningun aprendizaje; lo que se quita es la repeticion. El detalle de cada comentario sigue intacto en 'comentarios'.",
@@ -34,7 +34,7 @@
     "HISTORIAL 21-30 NOV (condensado): arranque el 21 nov con 11 propuestas, 9 accionables. Del 22 al 25 nov, cuatro dias sin ningun comentario nuevo; el 23 nov, lunes del lanzamiento del sanduche, no genero ni uno. El 26 nov 16:23 entro el primero en nueve dias y el primero por Facebook: Jackelin Garzon. El 27 y 28 nov, nueve corridas sin novedad. El 29 nov (domingo) no escribio NINGUNA corrida. El 30 nov: seis rapidas y dos completas sin novedades; se arreglo el JSON invalido y se condensaron las notas. Huecos de escritura: completas del 27 nov 19:23, 28 nov 7:23 y 30 nov 13:23.",
     "HISTORIAL 1 DIC (15 corridas puntuales): tres completas y once rapidas sin novedades. La de 16:23 trajo el primer comentario nuevo en cinco dias — conyrt comento 'novena' en la publicacion del 24 nov, que entro a la bandeja por primera vez y dejo Instagram en once entradas; se envio el quinto correo (propuesta 14) y una push.",
     "HISTORIAL 2 DIC: 7:23 completa sin novedades (Facebook paso de dos a cuatro entradas por el post duplicado de la casa). 8:23, 11:23 y 12:23 rapidas, cinco hilos en messageCount 1, nada aprobado. Las ranuras de 9:23 (rapida) y 10:23 (COMPLETA) no escribieron nada — cuarta completa perdida del mes. 13:23 completa puntual: bandejas intactas, 5 llamadas al navegador, sin novedades. 14:30: revision EN VIVO pedida por Alejo en el chat. Se recorrieron las TRES bandejas. Instagram sigue en once entradas y Facebook en cuatro: CERO comentarios nuevos. conyrt quedo respondida por Alejo a las ~14:20 con el texto del agente y con el privado enviado; Jackelin a las ~14:08 con texto propio de Alejo y tambien con privado. Ligia Fonseca (propuesta 10) reverificada abriendo el hilo: sigue sin respuesta a las 6 semanas. Hallazgo nuevo: la bandeja de mensajes directos tiene conversaciones sin responder desde junio.",
-    "HISTORIAL 2 DIC (cont.): 16:23 COMPLETA puntual. Cinco hilos de Gmail en messageCount 1, nada aprobado. Instagram sigue en once entradas con la de arriba en 'martes' (conyrt) y Facebook en cuatro, las cuatro con 'Dieta' de ultimo: CERO comentarios nuevos, no se envio correo. Se expandio el hilo de conyrt y se confirmo que Alejo publico ahi el texto del agente tal cual a las ~14:20 — de ahi salio la correccion a la reverificacion barata."
+    "HISTORIAL 2 DIC (cont.): 16:23 COMPLETA puntual. Cinco hilos de Gmail en messageCount 1, nada aprobado. Instagram sigue en once entradas con la de arriba en 'martes' (conyrt) y Facebook en cuatro, las cuatro con 'Dieta' de ultimo: CERO comentarios nuevos, no se envio correo. Se expandio el hilo de conyrt y se confirmo que Alejo publico ahi el texto del agente tal cual a las ~14:20 — de ahi salio la correccion a la reverificacion barata. 17:23 RAPIDA puntual: cinco hilos de Gmail en messageCount 1, nada aprobado, no se abrio Chrome."
   ],
   "mensajes_directos_sin_responder": {
     "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta.",
