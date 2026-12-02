@@ -204,10 +204,11 @@ _(reglas generales que Alejo dio al responder los correos)_
   "successfully downloaded text file (SHA: …)"). `create_or_update_file` solo acepta el
   **blob SHA**; con el del commit responde "SHA mismatch / stale".
 - 2026-11-26 (16:30): **La bandeja de Facebook solo lista publicaciones que ya tienen
-  comentario**, así que una entrada nueva en esa lista es por sí sola señal de comentario
-  nuevo. Así apareció el post de natilla (17 nov), que llevaba nueve días sin figurar.
+  comentario**, así que una entrada nueva en esa lista es señal de actividad nueva.
+  Así apareció el post de natilla (17 nov), que llevaba nueve días sin figurar.
   Corolario: en Facebook no basta con mirar que el hilo de siempre no haya cambiado —
-  hay que mirar **cuántas entradas** tiene la lista.
+  hay que mirar **cuántas entradas** tiene la lista. (Matiz importante del 2 dic, más
+  abajo: actividad nueva no es lo mismo que comentario de usuario.)
 - 2026-11-26 (16:30): Primer comentario nuevo en nueve días y el primero que entra por
   **Facebook**: Jackelin Garzón, "Precios donde están ubicados". Pregunta de compra
   clásica (precio + ubicación) sobre la natilla. **Falta confirmar el precio de la
@@ -235,3 +236,15 @@ _(reglas generales que Alejo dio al responder los correos)_
   lista lo tiene que hacer Alejo a mano, y eso hay que decírselo explícito en el correo.
   Además la mano tampoco atendió este en tres horas, así que el supuesto de "los del día
   ya están respondidos" no es firme.
+- 2026-12-02 (07:30): **Una entrada nueva en la bandeja no es siempre un comentario de
+  usuario.** Facebook pasó de dos a cuatro entradas y las dos nuevas entraron porque
+  comentó **la propia página** ("Dieta · Autor · ¿Media libra o libra para el lunes?").
+  Antes de contar una entrada nueva como novedad hay que abrir el hilo y mirar quién
+  firma: si trae la etiqueta **"Autor"**, es de la casa y no hay nada que responder. El
+  preview de la lista ya lo insinúa — cuando el nombre que aparece antes del texto es
+  "Dieta", el último comentario es de la página; cuando es el de una persona, es suyo.
+- 2026-12-02 (07:30): El post del cierre de pedidos del 7 ("Hoy a las 6 de la tarde
+  cierro los pedidos del 7…") está publicado **dos veces** en Facebook, idéntico y con
+  el mismo comentario de la casa en cada copia. Son dos posts distintos, no una entrada
+  repetida de la bandeja. Queda fuera del alcance del agente: no se notificó por push,
+  se menciona en una línea en el próximo correo que salga.
