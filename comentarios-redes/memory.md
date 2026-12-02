@@ -43,13 +43,47 @@ Publicar de más es el peor error; esperar una corrida más no le cuesta nada a 
 - Paquete x10 en **$24.000** — sale a **$2.400** cada una.
 - Se pueden hacer **en air fryer o en aceite**.
 
+### Natilla y buñuelos — precios confirmados por Alejo el 2 dic 2026
+- **Natilla completa: $40.000.** Se prepara con una libra y 1,5 litros de leche y
+  **rinde 15 porciones** (≈ $2.667 por porción). Subió de $30.000 a $40.000 ese día.
+- Se vende en tres presentaciones: **¼, media y completa**.
+- **Plato de natilla con buñuelo: $5.000** en mostrador.
+  (Hay un escalón de **$4.500 "después de 15"** que Alejo mencionó pero **no aclaró**:
+  no se sabe si es a partir de 15 platos en un pedido o después del 15 de diciembre.
+  Mientras no lo aclare, **no se menciona ese precio en ninguna respuesta**.)
+- **Buñuelo pequeño: $1.500** · **Buñuelo grande: $2.500** ·
+  **Buñuelo relleno de natilla: $3.200** (es lo más caro del portafolio y el
+  diferenciador de la temporada).
+
+### Los tres tamaños de la novena — estructura aprobada el 2 dic 2026
+Alejo aprobó la estructura y el contenido de los tres combos. Los precios de abajo
+salen de sumar la carta y descontar, con el descuento creciendo con el tamaño.
+
+| Combo | Para | Lleva | A la carta | Precio | Ahorro |
+|---|---|---|---|---|---|
+| Novena de a Dos | 2-3 | ¼ de natilla (4 porciones) + 4 buñuelos pequeños | $18.000 | **$16.900** | 6% |
+| Novena en Familia | 5-6 | Media natilla (7-8 porciones) + 12 buñuelos pequeños | $40.000 | **$35.900** | 10% |
+| La Novena Completa | 10-12 | 1 natilla completa (15 porciones) + 24 buñuelos pequeños + 6 rellenos de natilla | $95.200 | **$84.900** | 11% |
+
+- Los buñuelos de los combos son **pequeños**. Subir a grandes cuesta **$1.000 más
+  por buñuelo**.
+- **Pendiente de visto bueno de Alejo:** el precio de las fracciones de natilla,
+  propuesto por el agente en **¼ a $12.000** y **media a $22.000** (no a la mitad
+  exacta, para que la porción baje de $3.000 a $2.900 a $2.667 según crece el tamaño
+  y comprar entero siempre premie). De esos dos números cuelgan los precios de
+  los dos combos pequeños.
+- Los precios de la propuesta costeada de octubre (`Combos-Navidad-2026.md`:
+  $19.900 / $52.900 / $139.000) quedaron **obsoletos**: estaban calculados sobre un
+  supuesto de natilla a $30.000 y 5-6 porciones por libra. No usarlos.
+
 ### Datos SIN confirmar (no inventar)
 Horarios de atención, cobertura y costo de domicilio, precios unitarios distintos
-al paquete de empanadas congeladas, ingredientes y alérgenos, precios de combos
-navideños, precios de refrigerios empresariales, **precio de la natilla con dos
-buñuelos**, cómo quedó la receta de natilla (con coco o sin coco) después del voto
-del 15 de noviembre, **precios y tamaños de la novena** (la lista de los tres
-tamaños va por mensaje directo y el agente no la tiene).
+al paquete de empanadas congeladas, ingredientes y alérgenos, precios de refrigerios
+empresariales, **precio de la natilla con dos buñuelos** (el plato de mostrador es con
+UN buñuelo a $5.000; el post de Facebook del 17 nov ofrece "natilla con dos buñuelos"
+y ese precio sigue sin confirmar), cómo quedó la receta de natilla (con coco o sin
+coco) después del voto del 15 de noviembre, el escalón de **$4.500 "después de 15"**,
+y el precio de **¼ y media natilla**.
 Si un comentario pregunta algo de esta lista: dejar `<CONFIRMAR: …>` en la propuesta
 y pedírselo a Alejo en el correo.
 
@@ -79,7 +113,11 @@ y pedírselo a Alejo en el correo.
 ## Decisiones
 _(de Alejo; mandan sobre todo lo demás)_
 
-- (vacío)
+- **2026-12-02: la natilla completa sube de $30.000 a $40.000.** Rinde 15 porciones.
+- **2026-12-02: se venden ¼, media y natilla completa.** Las tres presentaciones existen.
+- **2026-12-02: aprobada la estructura de los tres combos de novena** (Novena de a Dos,
+  Novena en Familia, La Novena Completa), con los contenidos y precios de la tabla de
+  arriba, y con los **buñuelos rellenos de natilla incluidos en la grande**.
 
 ---
 
@@ -248,3 +286,12 @@ _(reglas generales que Alejo dio al responder los correos)_
   el mismo comentario de la casa en cada copia. Son dos posts distintos, no una entrada
   repetida de la bandeja. Queda fuera del alcance del agente: no se notificó por push,
   se menciona en una línea en el próximo correo que salga.
+- 2026-12-02 (12:40): **Alejo apareció por el chat, no por el correo.** Pasó una captura
+  del comentario de conyrt y los precios de natilla y buñuelos, y pidió armar la lista
+  de la novena ahí mismo. O sea: el canal que sí usa es el chat de la sesión, no la
+  respuesta al correo. Vale la pena seguir mandando el correo (es el registro), pero el
+  desbloqueo real llega por este lado.
+- 2026-12-02 (12:40): **La lista de la novena ya existe** (ver "Datos confirmados"), así
+  que las respuestas que pregunten por precios de novena ya no van con `<CONFIRMAR>`.
+  Quedan pendientes solo el precio de **¼ y media natilla** (propuestos, sin visto bueno),
+  el de la **natilla con dos buñuelos** del post de Facebook, y el escalón de **$4.500**.
