@@ -21,6 +21,7 @@ Publicar de más es el peor error; esperar una corrida más no le cuesta nada a 
 ### Contacto
 - WhatsApp **315 050 7179** — ÚNICO número de dieta.
 - Dirección: **Cra. 23c #62-40, Manizales**.
+  Referencia que usa Alejo: *"enseguida del Edificio Pranha, arriba del Coliseo Mayor"*.
 - Alejo tiene otros dos números que son suyos, para pedidos de **Terranova**.
   NUNCA mencionarlos ni mezclarlos con dieta., aunque aparezcan en algún lado.
 
@@ -191,6 +192,8 @@ _(reglas generales que Alejo dio al responder los correos)_
   la entrada de arriba no tiene la fecha de hoy, ningún hilo se movió desde la corrida
   anterior y no hay comentarios nuevos ni respuestas a mano nuevas. Un `get_page_text`
   de la pestaña de Instagram basta para verlo.
+  **(Matizado el 2 dic 16:23: en Instagram esto NO vale para respuestas a mano. Ver
+  abajo.)**
 - 2026-11-22 (10:30): El encabezado de cada publicación trae "N comentarios". Si ese
   número no cambió desde la última corrida que ya verificó el hilo completo, no hace
   falta volver a expandir los "Ver respuestas (N)" colapsados. Sirve para no repetir
@@ -299,3 +302,14 @@ _(reglas generales que Alejo dio al responder los correos)_
   otros al sistema. **No guardar como confirmado un precio que el agente propuso**, por
   mucho que Alejo haya dicho que le suena: solo cuenta el número que él ya cargó o
   escribió él mismo.
+- 2026-12-02 (16:23): **CORRECCIÓN al atajo del 22 nov: la bandeja de Instagram NO se
+  mueve cuando responde la página.** El hilo de conyrt seguía fechado "martes" con una
+  respuesta de dieta_mzls de hacía dos horas; en Facebook sí sube al tope (pasó con
+  Jackelin a las 14:08). O sea que mirar la entrada de arriba y el número de entradas
+  sigue sirviendo para detectar **comentarios nuevos** en las dos redes, pero en
+  Instagram **no** prueba que las propuestas pendientes sigan vigentes: hay que abrir el
+  hilo antes de publicar cualquiera de las ocho de esa red.
+- 2026-12-02 (16:23): Con la bandeja ya cargada, un `get_page_text` de Instagram devuelve
+  la lista entera con fechas y con quién comentó de último — más barato que varios `zoom`.
+  Caben 9 de las 11 entradas en pantalla: hay que hacer un scroll en la columna izquierda
+  para contarlas bien.
