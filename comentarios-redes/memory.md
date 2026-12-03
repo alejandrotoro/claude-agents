@@ -49,9 +49,11 @@ Publicar de más es el peor error; esperar una corrida más no le cuesta nada a 
   **rinde 15 porciones** (≈ $2.667 por porción). Subió de $30.000 a $40.000 ese día.
 - Se vende en tres presentaciones: **¼, media y completa**.
 - **Plato de natilla con buñuelo: $5.000** en mostrador.
-  (Hay un escalón de **$4.500 "después de 15"** que Alejo mencionó pero **no aclaró**:
-  no se sabe si es a partir de 15 platos en un pedido o después del 15 de diciembre.
-  Mientras no lo aclare, **no se menciona ese precio en ninguna respuesta**.)
+- **El plato con DOS buñuelos también va en $5.000**, y **desde 15 unidades queda a
+  $4.500 cada uno** (o sea 15 platos salen en $67.500 y 18 en $81.000).
+  Confirmado el 3 dic 2026: lo escribió el propio Alejo en un mensaje directo a una
+  clienta. Queda resuelto el escalón de "$4.500 después de 15": es **por cantidad en el
+  pedido**, no por fecha.
 - **Buñuelo pequeño: $1.500** · **Buñuelo grande: $2.500** ·
   **Buñuelo relleno de natilla: $3.200** (es lo más caro del portafolio y el
   diferenciador de la temporada).
@@ -80,11 +82,9 @@ con márgenes del 62% al 72%.
 ### Datos SIN confirmar (no inventar)
 Horarios de atención, cobertura y costo de domicilio, precios unitarios distintos
 al paquete de empanadas congeladas, ingredientes y alérgenos, precios de refrigerios
-empresariales, **precio de la natilla con dos buñuelos** (el plato de mostrador es con
-UN buñuelo a $5.000; el post de Facebook del 17 nov ofrece "natilla con dos buñuelos"
-y ese precio sigue sin confirmar), cómo quedó la receta de natilla (con coco o sin
-coco) después del voto del 15 de noviembre, el escalón de **$4.500 "después de 15"**,
-y el precio de **¼ y media natilla sueltas** (solo existen dentro de los combos).
+empresariales, cómo quedó la receta de natilla (con coco o sin coco) después del voto
+del 15 de noviembre, y el precio de **¼ y media natilla sueltas** (solo existen dentro
+de los combos).
 Si un comentario pregunta algo de esta lista: dejar `<CONFIRMAR: …>` en la propuesta
 y pedírselo a Alejo en el correo.
 
@@ -120,6 +120,8 @@ _(de Alejo; mandan sobre todo lo demás)_
   contenidos y precios de la tabla de arriba ($18.000 / $40.000 / $95.200), con los
   **buñuelos rellenos de natilla incluidos en la grande**. Esos precios mandan sobre
   cualquier cálculo anterior del agente.
+- **2026-12-03: el plato de natilla con dos buñuelos vale $5.000 y desde 15 unidades
+  queda en $4.500.** Lo escribió él mismo cotizándole 18 platos a una clienta.
 
 ---
 
@@ -253,8 +255,7 @@ _(reglas generales que Alejo dio al responder los correos)_
   abajo: actividad nueva no es lo mismo que comentario de usuario.)
 - 2026-11-26 (16:30): Primer comentario nuevo en nueve días y el primero que entra por
   **Facebook**: Jackelin Garzón, "Precios donde están ubicados". Pregunta de compra
-  clásica (precio + ubicación) sobre la natilla. **Falta confirmar el precio de la
-  natilla con dos buñuelos**: quedó en `<CONFIRMAR: …>` y pedido en el correo.
+  clásica (precio + ubicación) sobre la natilla.
 - 2026-11-26 (16:30): En el panel de comentarios de Facebook puede salir un globo
   **"New! Reply With a Messenger Message"** que tapa el botón Responder. Se cierra con
   su X antes de intentar publicar nada.
@@ -288,8 +289,7 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-02 (07:30): El post del cierre de pedidos del 7 ("Hoy a las 6 de la tarde
   cierro los pedidos del 7…") está publicado **dos veces** en Facebook, idéntico y con
   el mismo comentario de la casa en cada copia. Son dos posts distintos, no una entrada
-  repetida de la bandeja. Queda fuera del alcance del agente: no se notificó por push,
-  se menciona en una línea en el próximo correo que salga.
+  repetida de la bandeja. Queda fuera del alcance del agente.
 - 2026-12-02 (12:40): **Alejo apareció por el chat, no por el correo.** Pasó una captura
   del comentario de conyrt y los precios de natilla y buñuelos, y pidió armar la lista
   de la novena ahí mismo. O sea: el canal que sí usa es el chat de la sesión, no la
@@ -313,3 +313,13 @@ _(reglas generales que Alejo dio al responder los correos)_
   la lista entera con fechas y con quién comentó de último — más barato que varios `zoom`.
   Caben 9 de las 11 entradas en pantalla: hay que hacer un scroll en la columna izquierda
   para contarlas bien.
+- 2026-12-03 (10:23): **La bandeja de mensajes directos, que es la que abre por defecto,
+  es una fuente de datos confirmados.** El screenshot de entrada mostró a Alejo
+  cotizándole 18 platos a Valentina Angel con la frase exacta "el plato de natilla y 2
+  buñuelos tiene un valor de 5.000, a partir de 15 unidades se los podemos dejar a
+  4.500". Eso cerró de una los dos datos que llevaban semanas en `<CONFIRMAR>`. Vale la
+  pena leer ese primer screenshot antes de pasar a comentarios, aunque los DM sigan
+  fuera del alcance del agente.
+- 2026-12-03 (10:23): Doce días seguidos con las mismas nueve propuestas sin aprobar y
+  los cinco correos sin abrir. Cuando algo se desbloquea, se desbloquea por el chat o
+  porque Alejo lo atiende él mismo a mano, nunca por el correo.
