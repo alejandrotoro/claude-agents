@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-03T13:23:00-05:00",
+  "actualizado": "2026-12-03T14:23:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-03T13:23:00-05:00",
-    "modo": "completo",
+    "fecha": "2026-12-03T14:23:00-05:00",
+    "modo": "rapido",
     "resultado": "Sin novedades"
   },
   "notas": [
     "LAS NOTAS DE METODO SE MUDARON (3 dic 13:23) a 'comentarios-redes/data/notas.md'. Estan todas, con la misma numeracion (1 a 27): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Se hizo porque cada corrida tenia que reescribir 28 mil caracteres de JSON solo para cambiar la hora: este archivo es el estado vivo y notas.md solo se reescribe cuando hay algo nuevo que anotar.",
     "ARCHIVO: verificar al reescribir que siga siendo JSON valido. 'comentarios_sin_cambios_desde' y 'mensajes_directos_sin_responder' son claves de primer nivel. El SHA que pide create_or_update_file es el blob SHA de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso.",
-    "BALANCE (3 dic 13:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los cinco correos siguen en messageCount 1. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas."
+    "BALANCE (3 dic 14:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los dos correos que quedan dentro de la ventana de 7d (26 nov y 1 dic) siguen en messageCount 1; los tres mas viejos ya cayeron fuera de 'newer_than:7d'. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas."
   ],
   "mensajes_directos_sin_responder": {
     "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. Al 3 dic 10:23 la bandeja se ve mucho mas atendida: Diego, Valentina Angel y Tatis florez ya tienen respuesta de la pagina.",
