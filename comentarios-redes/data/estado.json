@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-04T10:23:00-05:00",
+  "actualizado": "2026-12-04T11:23:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-04T10:23:00-05:00",
-    "modo": "completo",
+    "fecha": "2026-12-04T11:23:00-05:00",
+    "modo": "rapido",
     "resultado": "Sin novedades"
   },
   "notas": [
     "LAS NOTAS DE METODO ESTAN EN 'comentarios-redes/data/notas.md' (numeradas 1 a 27): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Este archivo es solo el estado vivo.",
     "ARCHIVO: verificar al reescribir que siga siendo JSON valido. 'comentarios_sin_cambios_desde' y 'mensajes_directos_sin_responder' son claves de primer nivel. El SHA que pide create_or_update_file es el blob SHA de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso.",
-    "BALANCE (4 dic 10:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen en messageCount 1, o sea sin una sola respuesta de Alejo en mas de dos semanas. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
+    "BALANCE (4 dic 11:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen sin una sola respuesta de Alejo en mas de dos semanas. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
     "COORDENADAS: frame 1568x639 -> pestanas en y=85, FB x=575, IG x=745 (4 dic 08:15). Frame 1499x812 -> pestanas en y=101, FB x=695, IG x=890 (4 dic 10:23; el primer clic de IG a x=878 tambien habria servido, se uso 890). Sacarlas siempre del screenshot del dia.",
     "OJO (4 dic): la ranura de las 7:23 disparo a las 8:15 (+52 min) y corrio COMPLETA; la de las 8:23 llego puntual ocho minutos despues y corrio RAPIDA. O sea que el retraso ya se comio casi toda la ventana entre las dos: la rapida de las 8 no aporto nada porque la completa acababa de revisar. La de las 9:23 tambien llego puntual y tampoco aporto nada (cero aprobadas en Gmail): costo dos llamadas, sin abrir Chrome. Si el patron se repite, no es un error del agente, pero conviene saberlo al leer el historial.",
-    "PATRON DE LAS RAPIDAS (4 dic 09:23): mientras Alejo no responda ningun correo, TODA corrida rapida termina en 'Sin novedades' tras leer estado.json y Gmail. Es el comportamiento correcto y barato; no hay que forzar nada mas.",
+    "PATRON DE LAS RAPIDAS (4 dic 09:23, reconfirmado 11:23): mientras Alejo no responda ningun correo, TODA corrida rapida termina en 'Sin novedades' tras leer estado.json y Gmail. Es el comportamiento correcto y barato; no hay que forzar nada mas. La rapida del 4 dic 11:23 llego puntual y costo dos llamadas (Gmail + estado), sin abrir Chrome ni mandar correo. TRUCO DE COSTO: en rapida basta 'subject:\"Comentarios de dieta\" newer_than:7d' con view SUMMARY o MINIMAL y mirar messageCount; si todos van en 1, no hace falta ningun get_thread.",
     "COMPLETA DEL 4 DIC 10:23: puntual. Cinco hilos de Gmail, todos en messageCount 1 (cero aprobadas). Las dos bandejas identicas a las de las 08:15: Facebook en dos entradas (natilla 17 nov con la pagina de ultimo; empanadas congeladas 21 nov con el preview 'Dieta - Felipe Gonzalez Calderon'), Instagram con la de NOVENA arriba fechada 'Mar' y 'Cony Rubio T commented', en 2 comentarios. Cero comentarios nuevos, cero correo. Costo: cinco llamadas al navegador, sin abrir ningun hilo."
   ],
   "mensajes_directos_sin_responder": {
