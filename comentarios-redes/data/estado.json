@@ -1,16 +1,17 @@
 {
-  "actualizado": "2026-12-04T08:23:00-05:00",
+  "actualizado": "2026-12-04T09:23:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-04T08:23:00-05:00",
+    "fecha": "2026-12-04T09:23:00-05:00",
     "modo": "rapido",
     "resultado": "Sin novedades"
   },
   "notas": [
     "LAS NOTAS DE METODO ESTAN EN 'comentarios-redes/data/notas.md' (numeradas 1 a 27): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Este archivo es solo el estado vivo.",
     "ARCHIVO: verificar al reescribir que siga siendo JSON valido. 'comentarios_sin_cambios_desde' y 'mensajes_directos_sin_responder' son claves de primer nivel. El SHA que pide create_or_update_file es el blob SHA de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso.",
-    "BALANCE (4 dic 08:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen en messageCount 1, o sea sin una sola respuesta de Alejo en catorce dias. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
+    "BALANCE (4 dic 09:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen en messageCount 1, o sea sin una sola respuesta de Alejo en mas de dos semanas. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
     "COORDENADAS (4 dic 08:15): frame 1568x639 -> pestanas en y=85, 'Comentarios de Facebook' x=575, 'Comentarios de Instagram' x=745. Pegaron las dos a la primera.",
-    "OJO (4 dic): la ranura de las 7:23 disparo a las 8:15 (+52 min) y corrio COMPLETA; la de las 8:23 llego puntual ocho minutos despues y corrio RAPIDA. O sea que el retraso ya se comio casi toda la ventana entre las dos: la rapida de las 8 no aporto nada porque la completa acababa de revisar. Si el patron se repite, no es un error del agente, pero conviene saberlo al leer el historial."
+    "OJO (4 dic): la ranura de las 7:23 disparo a las 8:15 (+52 min) y corrio COMPLETA; la de las 8:23 llego puntual ocho minutos despues y corrio RAPIDA. O sea que el retraso ya se comio casi toda la ventana entre las dos: la rapida de las 8 no aporto nada porque la completa acababa de revisar. La de las 9:23 tambien llego puntual y tampoco aporto nada (cero aprobadas en Gmail): costo dos llamadas, sin abrir Chrome. Si el patron se repite, no es un error del agente, pero conviene saberlo al leer el historial.",
+    "PATRON DE LAS RAPIDAS (4 dic 09:23): mientras Alejo no responda ningun correo, TODA corrida rapida termina en 'Sin novedades' tras leer estado.json y Gmail. Es el comportamiento correcto y barato; no hay que forzar nada mas."
   ],
   "mensajes_directos_sin_responder": {
     "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. El 4 dic 08:15 la bandeja mostraba arriba a Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel y manuela vasco, todos fechados 'Jue' (3 dic) y sin 'Tu:' en el preview: o sea que el jueves por la tarde entro movimiento nuevo de DM que quedo sin responder. Sigue fuera de alcance.",
