@@ -54,9 +54,10 @@ el blob SHA se saca barato con `get_file_contents` sobre el DIRECTORIO
 
 ## 7. Ventana de Gmail
 Buscar SIEMPRE sin límite de fecha (`subject:"Comentarios de dieta"` a secas) — con
-`newer_than:7d` salen 2 hilos y sin fecha salen los 5. Vista SUMMARY o MINIMAL (IDS_ONLY no
-trae `messageCount`). Ignorar el `newer_than:7d` del prompt de la tarea. Reconfirmado el
-2 dic 20:23 y el 3 dic 10:23, 12:23 y 13:23.
+`newer_than:7d` salen 1 o 2 hilos y sin fecha salen los 5. Vista SUMMARY o MINIMAL
+(IDS_ONLY no trae `messageCount`). Ignorar el `newer_than:7d` del prompt de la tarea.
+Reconfirmado el 2 dic 20:23 y el 3 dic 10:23, 12:23, 13:23 y 19:23 (ese día la ventana de
+7 días ya solo devolvía el correo del 1 dic).
 
 ## 8. El canal de Alejo es el chat, no el correo (2 dic)
 Después de cinco correos sin contestar, Alejo entró por el chat de la sesión, mandó una
@@ -69,6 +70,7 @@ Seleccionar por deviceId, nunca por nombre. El que tiene sesión en Business Sui
 `e62536a4-0478-426d-8bc7-7f0c1649d2eb`. Desde el 22 nov aparece un solo navegador conectado
 (el 3 dic 13:23 salía como "Browser 1" con `inUse: true`), así que basta `navigate`
 standalone a la URL del inbox: abre la pestaña y devuelve el `tabId` en el mismo resultado.
+Confirmado otra vez el 3 dic 19:23: sin `list_connected_browsers` ni `select_browser`.
 
 ## 10. Business Suite — las tres bandejas (2 dic 14:30)
 Además de "Comentarios de Facebook" y "Comentarios de Instagram" está "Todos los mensajes",
@@ -85,7 +87,7 @@ comentarios.
 ## 11. Business Suite — comentarios
 Instagram lleva 11 entradas desde el 1 dic; Facebook subió a 4 el 2 dic y el 3 dic a las
 7:24 había BAJADO a 2 (se cayeron las dos copias del post de cierre del 7, seguramente
-movidas a "listo"), y siguió en 2 a las 13:23. O sea que el número de entradas NO es
+movidas a "listo"), y siguió en 2 todo el día. O sea que el número de entradas NO es
 monótono: una entrada puede desaparecer de la lista. Para detectar novedad vale el conjunto
 "fecha de la entrada de arriba + quién firma el último comentario", no el conteo a secas.
 Las dos listas están ordenadas por ÚLTIMA ACTIVIDAD y solo listan publicaciones que YA
@@ -126,16 +128,17 @@ El inbox abre en "Todos los mensajes", nunca en comentarios. El clic en "Comenta
 Instagram" deja la URL en `/inbox/instagram?…&thread_type=INSTAGRAM_POST`, que parece
 mensajes directos y no lo es: confirmar por pantalla. El primer `get_page_text` tras navegar
 sale vacío: ir directo a `screenshot` con `scale` 0.6. Las coordenadas cambian con el tamaño
-de ventana: sacarlas del screenshot DEL DÍA. Referencias: frame 1568x639 → pestañas en y=85,
-FB 580, IG 738-747, filtro "No leídos" (109,166), lista x 60-430 / y 170-625, panel del hilo
-x 440-1300 / y 100-580. Otras: **1512x753 → y=104, FB 762, IG 967 (pegaron a la primera el
-3 dic 13:23)**; 1512x751 → y=103, FB 712, IG 913; 1512x682-741 → y=103, FB 702, IG 913;
-1568x734 → y=63, FB 420, IG 563.
+de ventana: sacarlas del screenshot DEL DÍA. Referencias: **1568x686 → y=85, FB 575, IG 742
+(pegaron a la primera el 3 dic 19:23)**; 1512x753 → y=104, FB 762, IG 967 (pegaron a la
+primera el 3 dic 13:23); 1568x639 → y=85, FB 580, IG 738-747, filtro "No leídos" (109,166),
+lista x 60-430 / y 170-625, panel del hilo x 440-1300 / y 100-580; 1512x751 → y=103, FB 712,
+IG 913; 1512x682-741 → y=103, FB 702, IG 913; 1568x734 → y=63, FB 420, IG 563.
 
 ## 17. Clic que no pega
 El 1 dic 13:25 el PRIMER clic en "Comentarios de Facebook" no cambió de pestaña. Con un wait
 de 4-5 s después del clic no volvió a pasar. Verificar igual por screenshot que la pestaña
-cambió antes de dar por buena la lectura.
+cambió antes de dar por buena la lectura. (El 3 dic 19:23 los dos clics pegaron de una sin
+wait: el screenshot inmediato ya mostró la pestaña correcta cargada.)
 
 ## 18. Carga y zoom
 El screenshot inmediato ya sale cargado; si sale el spinner o barras grises de esqueleto,
@@ -159,7 +162,8 @@ sin que hubiera ningún comentario nuevo; el 3 dic 13:23 marcaba "1" en Instagra
 
 ## 21. Me gusta vs comentarios
 Solo importa el conteo de COMENTARIOS. Los likes del post del sánduche han marcado 26, 27 y
-28 en días distintos siempre con "10 comentarios".
+28 en días distintos siempre con "10 comentarios". Lo mismo con el post de la NOVENA: el
+3 dic 19:23 marcaba "1 mil me gusta" (es promocionado) y seguía en 2 comentarios.
 
 ## 22. Patrón de Alejo
 Responde a mano cuando se lo ponen enfrente, pero se le quedan los atrasados, y Facebook se
@@ -179,10 +183,11 @@ La numeración se mantiene entre correos para que "publica la 3" no sea ambiguo.
 vigentes la 2 a la 10 (nueve: ocho de Instagram y una de Facebook). La 1, la 12, la 13 y la
 14 están cerradas. La 11 nunca existió. La próxima propuesta nueva es la 15.
 
-## 25. Balance vigente (3 dic 13:23)
+## 25. Balance vigente (3 dic 19:23, cierre del día)
 NUEVE propuestas esperando aprobación (2 al 10) y cero publicadas por el agente. Los cinco
-correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:30) siguen en `messageCount` 1.
-Pushes enviadas: 24 nov 19:28 y 1 dic 16:31. No repetirlas.
+correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen en `messageCount` 1:
+trece días sin una sola respuesta de Alejo por correo. Pushes enviadas: 24 nov 19:28 y 1 dic
+16:31. No repetirlas.
 
 ## 26. Historial noviembre (condensado)
 Arranque el 21 nov con 11 propuestas, 9 accionables. Del 22 al 25 nov, cuatro días sin ningún
@@ -192,7 +197,7 @@ nov, nueve corridas sin novedad. El 29 nov (domingo) no escribió NINGUNA corrid
 seis rápidas y dos completas sin novedades; se arregló el JSON inválido y se condensaron las
 notas. Huecos de escritura: completas del 27 nov 19:23, 28 nov 7:23 y 30 nov 13:23.
 
-## 27. Historial diciembre (condensado al 3 dic 13:23)
+## 27. Historial diciembre (condensado al 3 dic 19:23)
 **1 DIC** — 15 corridas puntuales, tres completas y once rápidas sin novedades; la de 16:23
 trajo el primer comentario nuevo en cinco días (conyrt comentó "novena" en la publicación del
 24 nov, que entró a la bandeja por primera vez y dejó Instagram en once entradas), se envió
@@ -207,17 +212,16 @@ aparecieron los mensajes directos sin responder desde junio; de ahí salieron la
 la reverificación barata y los precios de la novena. Cierre del día: nueve propuestas
 esperando.
 
-**3 DIC** — 7:23 COMPLETA puntual (corrió 7:24): cinco hilos de Gmail en `messageCount` 1,
-Instagram en once entradas con conyrt arriba fechada "martes", Facebook BAJÓ de cuatro a dos
-entradas con "Dieta" de último en las dos; cero comentarios nuevos, sin correo, siete
-llamadas al navegador; entró un DM de "Diego" a las 6:40 am sin responder. 10:23 COMPLETA
-puntual: bandejas idénticas; HALLAZGO: en el screenshot inicial de "Todos los mensajes" se
-leyó un DM donde ALEJO MISMO le escribe a Valentina Angel "el plato de natilla y 2 buñuelos
-tiene un valor de 5.000, a partir de 15 unidades se los podemos dejar a 4.500", lo que cerró
-los dos datos que estaban en `<CONFIRMAR>`; pasado a `memory.md`. 11:23 RÁPIDA no escribió
-(hueco). 12:23 RÁPIDA puntual y la más barata registrada: cinco hilos en `messageCount` 1,
-nada aprobado, se cortó ahí sin abrir el navegador — tres llamadas. 13:23 COMPLETA puntual
-(corrió 13:24): cinco hilos en `messageCount` 1, Instagram en once entradas con conyrt arriba
-en "martes", Facebook en dos entradas con la última palabra de la página en ambas (la de
-Jackelin fechada "Mié" por la respuesta de Alejo del 2 dic); cero comentarios nuevos, sin
-correo, seis llamadas al navegador. En esa corrida se separó este archivo de `estado.json`.
+**3 DIC** — Cuatro COMPLETAS (7:23, 10:23, 13:23, 19:23) y las rápidas de 12:23 y 18:53;
+huecos en 11:23 y 17:23. **Cero comentarios nuevos en todo el día en las dos redes** y cero
+correos enviados: las bandejas se quedaron idénticas desde las 7:24 (Instagram en once
+entradas con conyrt arriba fechada "martes"; Facebook en dos entradas con la página hablando
+de último en ambas). Lo que sí dio el día fueron dos cosas que no vinieron de los comentarios:
+(1) a las 10:23, en el screenshot inicial de "Todos los mensajes", se leyó un DM donde ALEJO
+MISMO le escribe a Valentina Angel "el plato de natilla y 2 buñuelos tiene un valor de 5.000,
+a partir de 15 unidades se los podemos dejar a 4.500", lo que cerró los dos datos que llevaban
+semanas en `<CONFIRMAR>` (pasado a `memory.md`); y (2) a las 13:23 se separó este archivo de
+`estado.json`, que bajó de 28 mil a 16 mil caracteres. La corrida de 12:23 fue la más barata
+registrada: tres llamadas, sin abrir el navegador. La de 19:23 cerró el día en seis llamadas
+al navegador. En la bandeja de DM entró a las 7:05 pm "Nico Martín | Estratega de Contenido",
+que vende asesorías de marca personal: no es cliente y no se responde.
