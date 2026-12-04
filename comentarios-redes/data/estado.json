@@ -1,22 +1,25 @@
 {
-  "actualizado": "2026-12-03T19:23:00-05:00",
+  "actualizado": "2026-12-04T08:15:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-03T19:23:00-05:00",
+    "fecha": "2026-12-04T08:15:00-05:00",
     "modo": "completo",
-    "resultado": "0 nuevos, 0 publicadas"
+    "resultado": "Sin novedades"
   },
   "notas": [
-    "LAS NOTAS DE METODO SE MUDARON (3 dic 13:23) a 'comentarios-redes/data/notas.md'. Estan todas, con la misma numeracion (1 a 27): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Se hizo porque cada corrida tenia que reescribir 28 mil caracteres de JSON solo para cambiar la hora: este archivo es el estado vivo y notas.md solo se reescribe cuando hay algo nuevo que anotar.",
+    "LAS NOTAS DE METODO ESTAN EN 'comentarios-redes/data/notas.md' (numeradas 1 a 27): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Este archivo es solo el estado vivo.",
     "ARCHIVO: verificar al reescribir que siga siendo JSON valido. 'comentarios_sin_cambios_desde' y 'mensajes_directos_sin_responder' son claves de primer nivel. El SHA que pide create_or_update_file es el blob SHA de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso.",
-    "BALANCE (3 dic 19:23): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen en messageCount 1, o sea sin una sola respuesta de Alejo en trece dias. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
-    "COORDENADAS (3 dic 19:23): frame 1568x686 -> pestanas en y=85, 'Comentarios de Facebook' x=575, 'Comentarios de Instagram' x=742. Pegaron las dos a la primera.",
-    "OJO (3 dic): la corrida de las 17:23 no quedo registrada (el salto fue de 14:23 a 18:53, y esa rapida disparo 30 min tarde). La completa de las 19:23 si corrio puntual. Si se repite el hueco, revisar el scheduler."
+    "BALANCE (4 dic 08:15): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen en messageCount 1, o sea sin una sola respuesta de Alejo en catorce dias. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
+    "COORDENADAS (4 dic 08:15): frame 1568x639 -> pestanas en y=85, 'Comentarios de Facebook' x=575, 'Comentarios de Instagram' x=745. Pegaron las dos a la primera.",
+    "OJO (4 dic): la ranura de las 7:23 disparo a las 8:15 (+52 min). Se corrio igual en MODO COMPLETO porque manda la ranura programada, no el reloj (notas.md #4). Si el retraso se vuelve regular, la completa de las 7 se come la rapida de las 8."
   ],
   "mensajes_directos_sin_responder": {
-    "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. Al 3 dic 10:23 la bandeja se ve mucho mas atendida: Diego, Valentina Angel y Tatis florez ya tienen respuesta de la pagina.",
+    "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. El 4 dic 08:15 la bandeja mostraba arriba a Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel y manuela vasco, todos fechados 'Jue' (3 dic) y sin 'Tu:' en el preview: o sea que el jueves por la tarde entro movimiento nuevo de DM que quedo sin responder. Sigue fuera de alcance.",
     "vale_la_pena_mirarlos": [
-      "Nico Martin | Estratega de Contenido (Instagram, 3 dic 7:05 pm, arriba de la bandeja) — 'Nico envio un archivo adjunto'. El perfil vende asesorias de marca personal ('te ayudo a vender mas', '$100k en 7 meses'). Es venta de servicios, no cliente: no responder.",
-      "manuela vasco (Instagram, 7 sep; el 3 dic 9:44 am aparece con 'Tengo estas 2 promociones' sin respuesta) — parece oferta de servicios mas que cliente.",
+      "Nico Martin | Estratega de Contenido (Instagram, 3 dic) — 'Nico envio un archivo adjunto'. El perfil vende asesorias de marca personal ('te ayudo a vender mas', '$100k en 7 meses'). Es venta de servicios, no cliente: no responder.",
+      "Lina Paola Duque (Instagram, 3 dic) — 'Lina envio un archivo adjunto'.",
+      "Tatis florez (Instagram, 3 dic) — 'Entiendo, pero tambien quisiera proponerte...'. El 3 dic 10:23 figuraba como respondida y el 4 dic vuelve a aparecer sin 'Tu:': volvio a escribir.",
+      "Valentina Angel (Instagram, 3 dic) — 'Le gusto un mensaje'. Es la clienta de los 18 platos de natilla; un 'me gusta' no pide respuesta.",
+      "manuela vasco (Instagram, 3 dic) — 'Tengo estas 2 promociones'. Parece oferta de servicios mas que cliente.",
       "Jonathan Morales (Instagram, 21 nov) — 'Con huevo'. Suena a un pedido del sanduche que quedo sin atender.",
       "Juli Montes (Messenger, 21 oct) — 'Muy caras, se le ganan centavos a eso'. Critica de precios, seis semanas sin respuesta.",
       "Experiencias en el Eje (Instagram, 9 ago) — 'Ya te enviamos todo'.",
@@ -24,11 +27,10 @@
       "MANITEC (Instagram, 5 nov) — 'Quieres que te haga una igual para tu...'. Parece venta de servicios, no cliente."
     ],
     "resueltos": [
-      "Diego (Instagram, 3 dic 6:40 am) — 'Cual es el precio? Manejan domicilio?'. Al 3 dic 10:23 el preview dice 'Tu: Dime para donde seria y te verifico el...': respondido por la pagina.",
-      "Valentina Angel (Instagram, 3 dic 10:19 am) — pidio 18 platos de natilla con dos bunuelos para una actividad de diciembre. Alejo le cotizo $81.000 y quedo esperando barrio y fecha para el domicilio.",
-      "Tatis florez (3 dic 11:21 am) — 'Entiendo, pero tambien quisiera proponerte...'. Con respuesta de la pagina."
+      "Diego (Instagram, 3 dic 6:40 am) — 'Cual es el precio? Manejan domicilio?'. El 4 dic el preview sigue en 'Tu: Dime para donde seria y te verifico el...': respondido por la pagina.",
+      "Valentina Angel (3 dic 10:19 am) — pidio 18 platos de natilla con dos bunuelos para una actividad de diciembre. Alejo le cotizo $81.000 y quedo esperando barrio y fecha para el domicilio."
     ],
-    "resto_probablemente_sin_accion": "Lina Paola Duque (20 nov; el 3 dic 12:22 pm aparece de nuevo con un archivo adjunto), Estephania Pelaez Coqueco (18 sep), Angelica M. Delgadillo Serna (8 sep, solo un emoji), Daniela Tobon Garcia (23 sep, cierre de conversacion), William Lopez (28 ago), Charles Morales (12 ago), Ligia Fonseca (6 jul). Casi todos son 'envio un archivo adjunto', que en Instagram suele ser gente compartiendo una publicacion a la cuenta."
+    "resto_probablemente_sin_accion": "Estephania Pelaez Coqueco (18 sep), Angelica M. Delgadillo Serna (8 sep, solo un emoji), Daniela Tobon Garcia (23 sep, cierre de conversacion), William Lopez (28 ago), Charles Morales (12 ago), Ligia Fonseca (6 jul). Casi todos son 'envio un archivo adjunto', que en Instagram suele ser gente compartiendo una publicacion a la cuenta."
   },
   "comentarios_sin_cambios_desde": "2026-12-03T07:24:00-05:00",
   "comentarios": {
@@ -92,7 +94,7 @@
       "enviada_el": "2026-12-01",
       "publicada_el": "2026-12-02T14:20:00-05:00",
       "numero_en_correo": 14,
-      "nota": "La publico ALEJO a mano, con el texto que redacto el agente TAL CUAL, y ademas le mando la lista de la novena por mensaje directo (~14:06). Reconfirmado el 3 dic 7:24, 10:23, 13:24 y 19:23: el post sigue en 2 comentarios y el hilo de conyrt mantiene su 'Ver respuestas (1)'."
+      "nota": "La publico ALEJO a mano, con el texto que redacto el agente TAL CUAL, y ademas le mando la lista de la novena por mensaje directo (~14:06). Reconfirmado el 3 dic (7:24, 10:23, 13:24, 19:23) y el 4 dic 08:15: el post sigue en 2 comentarios y el hilo de conyrt mantiene su 'Ver respuestas (1)'."
     },
     "ig-coco-margaritamejiag": {
       "red": "instagram",
@@ -222,7 +224,7 @@
       "publicada_el": null,
       "numero_en_correo": 10,
       "verificado_sin_respuesta": "2026-12-02T14:31:00-05:00",
-      "nota": "Reverificada en pantalla el 2 dic 14:31 ABRIENDO el hilo: el post tiene 3 comentarios y el de Ligia (6 semanas) solo tiene una reaccion de corazon, sin respuesta escrita de la pagina. Es la propuesta mas vieja de la cola y la unica de Facebook. Importante: el preview de esa entrada muestra 'Dieta - Felipe Gonzalez Calderon', porque la ultima palabra del hilo es la respuesta a Felipe — por eso el atajo del preview NO basta aqui y hay que abrir el hilo. El 3 dic 7:24, 10:23, 13:24 y 19:23 la entrada seguia con la misma fecha (21 nov) y el mismo preview."
+      "nota": "Reverificada en pantalla el 2 dic 14:31 ABRIENDO el hilo: el post tiene 3 comentarios y el de Ligia (6 semanas) solo tiene una reaccion de corazon, sin respuesta escrita de la pagina. Es la propuesta mas vieja de la cola y la unica de Facebook. Importante: el preview de esa entrada muestra 'Dieta - Felipe Gonzalez Calderon', porque la ultima palabra del hilo es la respuesta a Felipe — por eso el atajo del preview NO basta aqui y hay que abrir el hilo. El 3 dic (7:24, 10:23, 13:24, 19:23) y el 4 dic 08:15 la entrada seguia con la misma fecha (21 nov) y el mismo preview."
     },
     "fb-congeladas-felipegonzalez": {
       "red": "facebook",
@@ -247,7 +249,7 @@
       "enviada_el": "2026-11-26",
       "publicada_el": "2026-12-02T14:08:00-05:00",
       "numero_en_correo": 13,
-      "nota": "La publico ALEJO a mano con texto propio, no con el del agente: 'Jackelin Garzon Rodriguez hola! estamos ubicados enseguida del Edificio Pranha, arriba del Coliseo Mayor. El plato de Natilla y Buñuelos tiene un valor de $5.000, al interno te envie opciones de combo para compartir en familia. Saludos!'. Ademas le mando la lista de la novena por mensaje directo (~14:12). DATO UTIL PARA FUTURAS RESPUESTAS: la referencia de ubicacion que usa Alejo es 'enseguida del Edificio Pranha, arriba del Coliseo Mayor'. El 3 dic 13:24 y 19:23 el hilo sigue en 2 comentarios con la respuesta de Alejo de ultimo."
+      "nota": "La publico ALEJO a mano con texto propio, no con el del agente: 'Jackelin Garzon Rodriguez hola! estamos ubicados enseguida del Edificio Pranha, arriba del Coliseo Mayor. El plato de Natilla y Buñuelos tiene un valor de $5.000, al interno te envie opciones de combo para compartir en familia. Saludos!'. Ademas le mando la lista de la novena por mensaje directo (~14:12). DATO UTIL PARA FUTURAS RESPUESTAS: la referencia de ubicacion que usa Alejo es 'enseguida del Edificio Pranha, arriba del Coliseo Mayor'. El 3 dic (13:24, 19:23) y el 4 dic 08:15 el hilo sigue en 2 comentarios con la respuesta de Alejo de ultimo."
     },
     "fb-cierre7-propia-pagina": {
       "red": "facebook",
@@ -259,7 +261,7 @@
       "estado": "ignorada",
       "enviada_el": null,
       "publicada_el": null,
-      "motivo": "No es comentario de usuario: lo firma la propia pagina (etiqueta 'Autor'). Las dos entradas nuevas de la bandeja de Facebook del 2 dic son estos dos posts duplicados. No hay nada que responder. El 3 dic 7:24 las dos entradas ya NO figuran en la bandeja de Facebook (quedo en dos), probablemente movidas a 'listo'."
+      "motivo": "No es comentario de usuario: lo firma la propia pagina (etiqueta 'Autor'). Las dos entradas nuevas de la bandeja de Facebook del 2 dic son estos dos posts duplicados. No hay nada que responder. Desde el 3 dic 7:24 las dos entradas ya NO figuran en la bandeja de Facebook (quedo en dos), probablemente movidas a 'listo'. Sigue asi el 4 dic 08:15."
     }
   }
 }
