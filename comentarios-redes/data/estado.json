@@ -1,24 +1,24 @@
 {
-  "actualizado": "2026-12-06T07:40:00-05:00",
+  "actualizado": "2026-12-06T10:40:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-06T07:40:00-05:00",
+    "fecha": "2026-12-06T10:40:00-05:00",
     "modo": "completo",
     "resultado": "Sin novedades"
   },
   "notas": [
     "LAS NOTAS DE METODO ESTAN EN 'comentarios-redes/data/notas.md' (numeradas 1 a 27): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Este archivo es solo el estado vivo.",
     "ARCHIVO: verificar al reescribir que siga siendo JSON valido. 'comentarios_sin_cambios_desde' y 'mensajes_directos_sin_responder' son claves de primer nivel. El SHA que pide create_or_update_file es el blob SHA de la linea 'successfully downloaded text file (SHA: ...)', NO el de la URI del recurso.",
-    "BALANCE (6 dic 07:40): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen sin una sola respuesta de Alejo: quince dias. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
-    "VENTANA DE GMAIL (confirmado otra vez el 6 dic 07:30): la busqueda SIN limite de fecha devuelve los CINCO hilos, todos en messageCount 1; con 'newer_than:7d' solo sale el del 1 dic. Se busca siempre sin limite de fecha (nota 7), ignorando el newer_than:7d del prompt de la tarea. El hilo del 1 dic sale de la ventana de 7 dias el 8 dic; con la busqueda sin fecha eso da igual.",
-    "COORDENADAS: frame 1512x738 -> pestanas en y=103, FB x=708, IG x=915. Confirmado el 4 dic (16:23 y 19:23) y otra vez el 6 dic 07:30: los dos clics pegaron a la primera en las tres corridas. Otros frames en notas.md nota 16. Sacarlas siempre del screenshot del dia.",
+    "BALANCE (6 dic 10:40): NUEVE propuestas esperando aprobacion (numeros 2 al 10) y cero publicadas por el agente. Los CINCO correos (21 nov 10:23, 13:40 y 19:30; 26 nov 16:30; 1 dic 16:23) siguen sin una sola respuesta de Alejo: quince dias. La proxima propuesta nueva es la 15. Pushes enviadas: 24 nov 19:28 y 1 dic 16:31; no repetirlas.",
+    "VENTANA DE GMAIL (confirmado otra vez el 6 dic 10:25): la busqueda SIN limite de fecha devuelve los CINCO hilos, todos en messageCount 1; con 'newer_than:7d' solo sale el del 1 dic. Se busca siempre sin limite de fecha (nota 7), ignorando el newer_than:7d del prompt de la tarea. El hilo del 1 dic sale de la ventana de 7 dias el 8 dic; con la busqueda sin fecha eso da igual.",
+    "COORDENADAS: frame 1512x738 -> pestanas en y=103, FB x=708, IG x=915. Confirmado el 4 dic (16:23 y 19:23) y otra vez el 6 dic (07:30 y 10:25): los dos clics pegaron a la primera en las cuatro corridas. Otros frames en notas.md nota 16. Sacarlas siempre del screenshot del dia.",
     "HUECO DEL SABADO 5 DIC — RESUELTO el 6 dic 07:30. Ninguna ranura del sabado dejo registro aqui (ni las cinco completas), y la completa del domingo confirmo en pantalla que NO se perdio nada: las dos bandejas estan identicas a como quedaron el viernes 4 dic 19:23, igual que la de mensajes directos. O sea que el sabado no entro ni un comentario nuevo; el hueco fue de registro, no de contenido. Leccion: un dia sin escrituras no obliga a nada extraordinario, basta con que la siguiente completa compare contra el ultimo estado verificado en pantalla.",
-    "OJO (4 dic): la ranura de las 7:23 disparo a las 8:15 (+52 min) y corrio COMPLETA; la de las 8:23 llego puntual ocho minutos despues y corrio RAPIDA, sin aportar nada porque la completa acababa de revisar. Los disparos tardios se repitieron el 5 dic (la de 20:23 llego a las 23:58). La del 6 dic 7:23 si llego puntual. El MODO lo decide la ranura programada, no la hora real del disparo.",
+    "OJO (4 dic): la ranura de las 7:23 disparo a las 8:15 (+52 min) y corrio COMPLETA; la de las 8:23 llego puntual ocho minutos despues y corrio RAPIDA, sin aportar nada porque la completa acababa de revisar. Los disparos tardios se repitieron el 5 dic (la de 20:23 llego a las 23:58). Las dos completas del 6 dic (7:23 y 10:23) llegaron puntuales. El MODO lo decide la ranura programada, no la hora real del disparo.",
     "PATRON DE LAS RAPIDAS (4 dic 09:23, reconfirmado 11:23, 14:23, 15:23, 17:23, 18:23 y 20:23, y otra vez el 5 dic 20:23): mientras Alejo no responda ningun correo, TODA corrida rapida termina en 'Sin novedades' tras leer estado.json y Gmail. Es el comportamiento correcto y barato; no hay que forzar nada mas. TRUCO DE COSTO: en rapida basta la busqueda de Gmail con view SUMMARY o MINIMAL y mirar messageCount; si todos van en 1, no hace falta ningun get_thread.",
-    "ESTADO VERIFICADO EN PANTALLA (6 dic 07:30, identico al del 4 dic 19:23). Facebook en DOS entradas: natilla 17 nov (2 comentarios, preview 'Dieta - Jackelin Garzon Rodriguez hola!', fechado 'Mie') y empanadas congeladas (preview 'Dieta - Felipe Gonzalez Calderon | Son...', 21 de nov). Instagram con NOVENA arriba fechada 'Mar', 'Cony Rubio T commented', 2 comentarios; debajo sanduche (21 nov), coco (18 nov), sale del aceite (28 oct), se juzga (20 oct), semana tres (19 oct). Bandeja de DM igual: Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel, manuela vasco y Diego, todos fechados 'Jue'. Contra esto compara la proxima completa.",
-    "ATAJO BARATO CONFIRMADO (4 dic 19:23, repetido el 6 dic 07:30): la completa cuesta CUATRO llamadas al navegador (navegar + screenshot de entrada + un clic por pestana con su screenshot) y cero hilos abiertos. No hace falta el scroll para contar las once entradas de Instagram: la bandeja se ordena por ultima actividad, asi que una publicacion nueva o un comentario nuevo SIEMPRE entra arriba; si la entrada de arriba no cambio, no hay nada nuevo mas abajo. El scroll solo hace falta si cambia la de arriba o si hay que publicar algo."
+    "ESTADO VERIFICADO EN PANTALLA (6 dic 10:25, identico al del 6 dic 07:30 y al del 4 dic 19:23; van once dias sin un comentario nuevo en ninguna red). Facebook en DOS entradas: natilla 17 nov (preview 'Dieta - Jackelin Garzon Rodriguez hola!', fechado 'Mie') y empanadas congeladas (preview 'Dieta - Felipe Gonzalez Calderon | Son...', 21 de nov). Instagram con NOVENA arriba fechada 'Mar', 'Cony Rubio T commented', 2 comentarios; debajo sanduche (21 nov), coco (18 nov), sale del aceite (28 oct), se juzga (20 oct), semana tres (19 oct). Bandeja de DM igual: Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel, manuela vasco y Diego, todos fechados 'Jue'. Contra esto compara la proxima completa.",
+    "ATAJO BARATO CONFIRMADO (4 dic 19:23, repetido el 6 dic 07:30 y 10:25): la completa cuesta CUATRO llamadas al navegador (navegar + screenshot de entrada + un clic por pestana con su screenshot) y cero hilos abiertos. No hace falta el scroll para contar las once entradas de Instagram: la bandeja se ordena por ultima actividad, asi que una publicacion nueva o un comentario nuevo SIEMPRE entra arriba; si la entrada de arriba no cambio, no hay nada nuevo mas abajo. El scroll solo hace falta si cambia la de arriba o si hay que publicar algo."
   ],
   "mensajes_directos_sin_responder": {
-    "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. El 6 dic 07:30 la bandeja seguia exactamente igual que el 4 dic: Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel y manuela vasco arriba, todos fechados 'Jue' (3 dic) y sin 'Tu:' en el preview; Diego sigue con 'Tu:'. O sea que el movimiento de DM del jueves por la tarde lleva el viernes, el sabado y la manana del domingo sin respuesta (mas de 80 horas). Sigue fuera de alcance.",
+    "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. El 6 dic 10:25 la bandeja seguia exactamente igual que el 4 dic: Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel y manuela vasco arriba, todos fechados 'Jue' (3 dic) y sin 'Tu:' en el preview; Diego sigue con 'Tu:'. O sea que el movimiento de DM del jueves por la tarde lleva el viernes, el sabado y el domingo hasta el mediodia sin respuesta (mas de 90 horas). Sigue fuera de alcance.",
     "vale_la_pena_mirarlos": [
       "Nico Martin | Estratega de Contenido (Instagram, 3 dic) — 'Nico envio un archivo adjunto'. El perfil vende asesorias de marca personal ('te ayudo a vender mas', '$350k en 7 meses'). Es venta de servicios, no cliente: no responder.",
       "Lina Paola Duque (Instagram, 3 dic) — 'Lina envio un archivo adjunto'.",
@@ -32,7 +32,7 @@
       "MANITEC (Instagram, 5 nov) — 'Quieres que te haga una igual para tu...'. Parece venta de servicios, no cliente."
     ],
     "resueltos": [
-      "Diego (Instagram, 3 dic 6:40 am) — 'Cual es el precio? Manejan domicilio?'. El 6 dic 07:30 el preview sigue en 'Tu: Dime para donde seria y te verifico el...': respondido por la pagina.",
+      "Diego (Instagram, 3 dic 6:40 am) — 'Cual es el precio? Manejan domicilio?'. El 6 dic 10:25 el preview sigue en 'Tu: Dime para donde seria y te verifico el...': respondido por la pagina.",
       "Valentina Angel (3 dic 10:19 am) — pidio 18 platos de natilla con dos bunuelos para una actividad de diciembre. Alejo le cotizo $81.000 y quedo esperando barrio y fecha para el domicilio."
     ],
     "resto_probablemente_sin_accion": "Estephania Pelaez Coqueco (18 sep), Angelica M. Delgadillo Serna (8 sep, solo un emoji), Daniela Tobon Garcia (23 sep, cierre de conversacion), William Lopez (28 ago), Charles Morales (12 ago), Ligia Fonseca (6 jul). Casi todos son 'envio un archivo adjunto', que en Instagram suele ser gente compartiendo una publicacion a la cuenta."
@@ -99,7 +99,7 @@
       "enviada_el": "2026-12-01",
       "publicada_el": "2026-12-02T14:20:00-05:00",
       "numero_en_correo": 14,
-      "nota": "La publico ALEJO a mano, con el texto que redacto el agente TAL CUAL, y ademas le mando la lista de la novena por mensaje directo (~14:06). Reconfirmado el 3 dic, el 4 dic (08:15, 10:23, 16:23, 19:23) y el 6 dic 07:30: el post sigue en 2 comentarios y la entrada sigue arriba de la bandeja de Instagram fechada 'Mar'."
+      "nota": "La publico ALEJO a mano, con el texto que redacto el agente TAL CUAL, y ademas le mando la lista de la novena por mensaje directo (~14:06). Reconfirmado el 3 dic, el 4 dic (08:15, 10:23, 16:23, 19:23) y el 6 dic (07:30 y 10:25): el post sigue en 2 comentarios y la entrada sigue arriba de la bandeja de Instagram fechada 'Mar'."
     },
     "ig-coco-margaritamejiag": {
       "red": "instagram",
@@ -229,7 +229,7 @@
       "publicada_el": null,
       "numero_en_correo": 10,
       "verificado_sin_respuesta": "2026-12-02T14:31:00-05:00",
-      "nota": "Reverificada en pantalla el 2 dic 14:31 ABRIENDO el hilo: el post tiene 3 comentarios y el de Ligia (6 semanas) solo tiene una reaccion de corazon, sin respuesta escrita de la pagina. Es la propuesta mas vieja de la cola y la unica de Facebook. Importante: el preview de esa entrada muestra 'Dieta - Felipe Gonzalez Calderon', porque la ultima palabra del hilo es la respuesta a Felipe — por eso el atajo del preview NO basta aqui y hay que abrir el hilo. El 3 dic, el 4 dic y el 6 dic 07:30 la entrada seguia con la misma fecha (21 nov) y el mismo preview."
+      "nota": "Reverificada en pantalla el 2 dic 14:31 ABRIENDO el hilo: el post tiene 3 comentarios y el de Ligia (6 semanas) solo tiene una reaccion de corazon, sin respuesta escrita de la pagina. Es la propuesta mas vieja de la cola y la unica de Facebook. Importante: el preview de esa entrada muestra 'Dieta - Felipe Gonzalez Calderon', porque la ultima palabra del hilo es la respuesta a Felipe — por eso el atajo del preview NO basta aqui y hay que abrir el hilo. El 3 dic, el 4 dic y el 6 dic (07:30 y 10:25) la entrada seguia con la misma fecha (21 nov) y el mismo preview."
     },
     "fb-congeladas-felipegonzalez": {
       "red": "facebook",
@@ -254,7 +254,7 @@
       "enviada_el": "2026-11-26",
       "publicada_el": "2026-12-02T14:08:00-05:00",
       "numero_en_correo": 13,
-      "nota": "La publico ALEJO a mano con texto propio, no con el del agente: 'Jackelin Garzon Rodriguez hola! estamos ubicados enseguida del Edificio Pranha, arriba del Coliseo Mayor. El plato de Natilla y Bunuelos tiene un valor de $5.000, al interno te envie opciones de combo para compartir en familia. Saludos!'. Ademas le mando la lista de la novena por mensaje directo (~14:12). DATO UTIL PARA FUTURAS RESPUESTAS: la referencia de ubicacion que usa Alejo es 'enseguida del Edificio Pranha, arriba del Coliseo Mayor'. El 3 dic, el 4 dic y el 6 dic 07:30 el hilo sigue en 2 comentarios con la respuesta de Alejo de ultimo."
+      "nota": "La publico ALEJO a mano con texto propio, no con el del agente: 'Jackelin Garzon Rodriguez hola! estamos ubicados enseguida del Edificio Pranha, arriba del Coliseo Mayor. El plato de Natilla y Bunuelos tiene un valor de $5.000, al interno te envie opciones de combo para compartir en familia. Saludos!'. Ademas le mando la lista de la novena por mensaje directo (~14:12). DATO UTIL PARA FUTURAS RESPUESTAS: la referencia de ubicacion que usa Alejo es 'enseguida del Edificio Pranha, arriba del Coliseo Mayor'. El 3 dic, el 4 dic y el 6 dic (07:30 y 10:25) el hilo sigue en 2 comentarios con la respuesta de Alejo de ultimo."
     },
     "fb-cierre7-propia-pagina": {
       "red": "facebook",
@@ -266,7 +266,7 @@
       "estado": "ignorada",
       "enviada_el": null,
       "publicada_el": null,
-      "motivo": "No es comentario de usuario: lo firma la propia pagina (etiqueta 'Autor'). Las dos entradas nuevas de la bandeja de Facebook del 2 dic son estos dos posts duplicados. No hay nada que responder. Desde el 3 dic 7:24 las dos entradas ya NO figuran en la bandeja de Facebook (quedo en dos), probablemente movidas a 'listo'. Sigue asi el 6 dic 07:30."
+      "motivo": "No es comentario de usuario: lo firma la propia pagina (etiqueta 'Autor'). Las dos entradas nuevas de la bandeja de Facebook del 2 dic son estos dos posts duplicados. No hay nada que responder. Desde el 3 dic 7:24 las dos entradas ya NO figuran en la bandeja de Facebook (quedo en dos), probablemente movidas a 'listo'. Sigue asi el 6 dic 10:25."
     }
   }
 }
