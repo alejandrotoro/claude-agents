@@ -323,3 +323,14 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-03 (10:23): Doce días seguidos con las mismas nueve propuestas sin aprobar y
   los cinco correos sin abrir. Cuando algo se desbloquea, se desbloquea por el chat o
   porque Alejo lo atiende él mismo a mano, nunca por el correo.
+- 2026-12-07 (13:25): **Una bandeja de comentarios vacía puede ser un fallo temporal de
+  Meta, y se cura sola.** A las 10:35 las dos vistas decían "No hay comentarios"; a las
+  13:25 reaparecieron completas e idénticas a las 07:30, sin que se perdiera un solo
+  comentario. La señal que ya apuntaba a eso: los mensajes directos cargaban bien, o sea
+  que la sesión y el activo estaban sanos. **Regla nueva: ante bandejas vacías, anotar y
+  esperar a verlo en DOS completas seguidas antes de mandar correo o push a Alejo.** La
+  push y el correo del 7 dic 10:45 fueron falsa alarma.
+- 2026-12-07 (13:25): El **día de velitas no trajo un solo comentario** en ninguna red,
+  pese al post de cierre de pedidos de natilla para ese día. El movimiento de temporada
+  entra por mensaje directo y WhatsApp, no por comentarios: para medir la campaña de
+  novena, la bandeja de comentarios es el sitio equivocado.
