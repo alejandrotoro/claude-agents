@@ -334,3 +334,11 @@ _(reglas generales que Alejo dio al responder los correos)_
   pese al post de cierre de pedidos de natilla para ese día. El movimiento de temporada
   entra por mensaje directo y WhatsApp, no por comentarios: para medir la campaña de
   novena, la bandeja de comentarios es el sitio equivocado.
+- 2026-12-08 (08:00): **Un disparo tardío no cambia el modo: manda la ranura programada.**
+  La corrida de las 7:23 llegó a las 8:00, que es hora de rápida. Si el modo se decidiera
+  por el reloj del disparo se perdería la completa de la mañana entera y la siguiente
+  revisión real sería hasta las 10:23. Se corre como completa y se anota el desfase.
+- 2026-12-08 (08:00): El formato de fecha de la bandeja **cambia solo** al pasar la
+  semana: la entrada de NOVENA pasó de "Mar" a "1 de diciembre" sin que nadie comentara.
+  Un cambio de formato no es actividad nueva — lo que vale comparar es el autor del
+  último comentario y el orden de las entradas, no cómo está escrita la fecha.
