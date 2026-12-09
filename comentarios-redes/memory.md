@@ -342,3 +342,18 @@ _(reglas generales que Alejo dio al responder los correos)_
   semana: la entrada de NOVENA pasó de "Mar" a "1 de diciembre" sin que nadie comentara.
   Un cambio de formato no es actividad nueva — lo que vale comparar es el autor del
   último comentario y el orden de las entradas, no cómo está escrita la fecha.
+  (Reconfirmado el 9 dic 13:30, ahora en **Facebook**: la entrada de natilla pasó de
+  "Mié" a "2 de dic" sin que nadie comentara. Pasa en las dos redes.)
+- 2026-12-09 (13:30): **Chrome se puede caer del todo y volver solo.** El 8 dic a las
+  10:23 `list_connected_browsers` devolvió **lista vacía `[]`** — no un cuelgue de
+  pestaña, sino cero navegadores conectados a la cuenta. Entre 27 y 51 horas después, en
+  esta corrida, estaba arriba otra vez: un solo navegador, el de siempre (deviceId
+  `e62536a4-…`, hoy "Browser 1"), extensión 1.0.109, y Business Suite entró directo sin
+  pedir login. **Regla: una caída de Chrome NO necesita aviso a Alejo si no hay
+  respuestas aprobadas esperando publicación.** Se anota en estado.json y se espera; se
+  cura sola, igual que el fallo de Meta del 7 dic. Avisar solo si hay aprobadas
+  bloqueadas, que es lo que dice el prompt.
+- 2026-12-09 (13:30): Van **dieciséis días** sin un comentario nuevo en ninguna de las
+  dos redes (el último fue el de conyrt, el 1 dic). La bandeja lleva idéntica desde el
+  4 dic. En plena temporada de novena eso confirma lo del 7 dic: la conversación de
+  diciembre no pasa por los comentarios, pasa por los mensajes directos y WhatsApp.
