@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-09T09:00:00-05:00",
- "ultima_ejecucion": "2026-12-09",
+ "actualizado": "2026-12-10T09:00:00-05:00",
+ "ultima_ejecucion": "2026-12-10",
  "base": "317 locales al 2026-11-09, publicados con la página (seed.json)",
  "archivos": [
   "dias/2026-11-10.json",
@@ -31,6 +31,7 @@
   "dias/2026-12-06.json",
   "dias/2026-12-07.json",
   "dias/2026-12-08.json",
-  "dias/2026-12-09.json"
+  "dias/2026-12-09.json",
+  "dias/2026-12-10.json"
  ]
 }
