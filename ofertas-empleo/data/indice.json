@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-12T08:30:00-05:00",
- "ultima_ejecucion": {"fecha": "2026-12-12", "resultado": "Sin nuevas"},
+ "actualizado": "2026-12-13T07:45:00-05:00",
+ "ultima_ejecucion": {"fecha": "2026-12-13", "resultado": "Sin nuevas"},
  "ofertas": {
   "jobgether|technical-lead-ruby-on-rails-ai-native": {"empresa":"Jobgether","titulo":"Technical Lead (Ruby on Rails, AI-Native)","url":"https://jobs.lever.co/jobgether/3af3bbb2-3646-4a73-9d9f-bf2c0b8fb89f","primera_vez":"2026-11-20","ultima_vez":"2026-12-06","fit":84,"enviada":true,"estado":"abierta"},
   "amplemarket|tech-lead": {"empresa":"Amplemarket","titulo":"Tech Lead","url":"https://job-boards.greenhouse.io/amplemarket/jobs/4782681101","primera_vez":"2026-11-20","ultima_vez":"2026-11-20","fit":78,"enviada":true,"estado":"abierta"},
@@ -260,6 +260,10 @@
   "epam|senior-ruby-on-rails-developer": {"empresa":"EPAM","titulo":"Senior Ruby on Rails Developer","url":"https://careers.epam.com/en/vacancy/senior-ruby-on-rails-developer-bltd0bd94908d585f75","primera_vez":"2026-12-12","ultima_vez":"2026-12-12","fit":0,"enviada":false,"estado":"no-verificada"},
   "areo|engineering-manager-ruby-on-rails": {"empresa":"AREO","titulo":"Engineering Manager (Ruby on Rails)","url":"https://hnhiring.com/december-2026","primera_vez":"2026-12-12","ultima_vez":"2026-12-12","fit":0,"enviada":false,"estado":"descartada"},
   "relevant-healthcare|lead-engineer": {"empresa":"Relevant Healthcare","titulo":"Lead Engineer","url":"https://relevant.healthcare/jobs/","primera_vez":"2026-12-12","ultima_vez":"2026-12-12","fit":0,"enviada":false,"estado":"descartada"},
-  "heysupport|software-engineer-platform": {"empresa":"HeySupport","titulo":"Software Engineer, Platform","url":"https://hnhiring.com/december-2026","primera_vez":"2026-12-12","ultima_vez":"2026-12-12","fit":0,"enviada":false,"estado":"descartada"}
+  "heysupport|software-engineer-platform": {"empresa":"HeySupport","titulo":"Software Engineer, Platform","url":"https://hnhiring.com/december-2026","primera_vez":"2026-12-12","ultima_vez":"2026-12-12","fit":0,"enviada":false,"estado":"descartada"},
+  "jobgether|ruby-on-rails-senior-developer": {"empresa":"Jobgether","titulo":"Ruby on Rails Senior Developer","url":"https://jobs.lever.co/jobgether/66de3200-a718-4af5-983b-ffcc29d4d8a0","primera_vez":"2026-12-13","ultima_vez":"2026-12-13","fit":0,"enviada":false,"estado":"no-verificada"},
+  "jobgether|senior-developer": {"empresa":"Jobgether","titulo":"Senior Developer","url":"https://jobs.lever.co/jobgether/78bf38e0-9fa9-4dc8-88a4-0eb68843cee8","primera_vez":"2026-12-13","ultima_vez":"2026-12-13","fit":0,"enviada":false,"estado":"no-verificada"},
+  "seamless-ai|technical-support-specialist-remote-us": {"empresa":"Seamless.AI","titulo":"Technical Support Specialist - Remote US","url":"https://job-boards.greenhouse.io/seamlessai/jobs/5428742004","primera_vez":"2026-12-13","ultima_vez":"2026-12-13","fit":0,"enviada":false,"estado":"descartada"},
+  "strider|senior-full-stack-engineer-rails-react-js": {"empresa":"Strider","titulo":"Senior Full-stack Engineer - Rails, React.js","url":"https://www.onstrider.com/jobs/senior-full-stack-engineer-rails-react.js","primera_vez":"2026-12-13","ultima_vez":"2026-12-13","fit":0,"enviada":false,"estado":"cerrada"}
  }
 }
