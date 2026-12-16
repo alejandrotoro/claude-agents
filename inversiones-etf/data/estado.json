@@ -1,16 +1,36 @@
 {
-  "actualizado": "2026-12-15T23:30:00-05:00",
-  "ultima_ejecucion": null,
+  "actualizado": "2026-12-16T18:55:00-05:00",
+  "ultima_ejecucion": {"fecha": "2026-12-16T18:55:00-05:00", "modo": "DIARIO", "resultado": "alerta enviada: SMH +5,5 % en el día (regla 1)"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
     "precio_referencia": {"CSPX.L": 753.20, "SMH": 417.75, "VGIT": 57.83},
     "fecha_referencia": "2026-12-15",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15}
+    "pesos_estimados": {"CSPX.L": 0.6953, "SMH": 0.1551, "VGIT": 0.1496}
   },
-  "precios": {},
-  "umbrales_cruzados": {},
-  "alertas_enviadas": [],
-  "noticias_vistas": [],
+  "precios": {
+    "CSPX.L": {"fecha": "2026-12-16", "cierre": 748.54, "nota": "aprox. 15:10 UTC (cierre LSE no confirmado); apertura 749.62; cierre 15-dic 751.85; cierre 11-dic 769.57", "var_dia_pct": -0.44, "var_semana_pct": -2.7, "max_52s": 888.76, "dist_max_52s_pct": -15.8},
+    "SMH": {"fecha": "2026-12-16", "cierre": 432.28, "nota": "estimado de +5,54 % sobre 409.58 (Futu/Benzinga)", "var_dia_pct": 5.54, "var_semana_pct": null, "max_52s": 671.83, "dist_max_52s_pct": -35.7},
+    "VGIT": {"fecha": "2026-12-16", "cierre": 57.72, "nota": "aprox. intradía 57.68-57.77 (cierre no confirmado); cierre 15-dic 57.83", "var_dia_pct": -0.2, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.0}
+  },
+  "umbrales_cruzados": {
+    "CSPX.L": ["-10"],
+    "SMH": ["-10", "-20", "-30"],
+    "VGIT": []
+  },
+  "alertas_enviadas": [
+    {"fecha": "2026-12-16", "tipo": "regla1_movimiento_fuerte", "ticker": "SMH", "detalle": "+5,5 % en el día (409.58 -> ~432.28); rebote de semis, SOX +5,99 %"},
+    {"fecha": "2026-12-16", "tipo": "linea_base_umbrales", "ticker": "SMH,CSPX.L", "detalle": "primera corrida: SMH ya estaba < -30 % del máximo 52s y CSPX.L < -10 %; registrados como línea base, no como alerta nueva"}
+  ],
+  "noticias_vistas": [
+    "ap|wall street rallies to its best day in weeks as ai chip stocks lead the way",
+    "benzinga|chip stocks add 530 billion as micron jumps on apple deal",
+    "ap|nvidia leads wall street higher a day after the dow lost all of its gain for 2026",
+    "fool|stock market today dec 16 nvidia rises after beijing readout on expanded chip exports",
+    "reuters|wall st inches up in choppy trade as ai rebound wobbles fed hike bets linger",
+    "cnbc|fed raises rates signals two more hikes coming in 2027",
+    "stockanalysis|anthropic falls ahead of lockup expiry",
+    "cryptobriefing|anthropic shares slip about 3 in after-hours trading"
+  ],
   "respuestas_procesadas": []
 }
