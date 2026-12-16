@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:44:13-05:00",
+ "actualizado": "2026-12-16T01:46:28-05:00",
  "productos": {
   "afilador": "Afilador de cuchillos",
   "guantes": "Guantes térmicos",
@@ -8,6 +8,96 @@
   "barril": "Barril y accesorios"
  },
  "ofertas": [
+  {
+   "id": "falabella:152857753",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "AFILADOR DE CUCHILLOS ELECTRICO · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/152857752/afilador-de-cuchillos-electrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/152857753_01/public",
+   "moneda": "COP",
+   "precio": 25000,
+   "precio_antes": 75000,
+   "descuento": 67,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:153859661",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Electrico Cocina · CHINA",
+   "url": "https://www.falabella.com.co/falabella-co/product/153859660/afilador-de-cuchillos-electrico-cocina",
+   "imagen": "https://media.falabella.com.co/falabellaCO/153859661_01/public",
+   "moneda": "COP",
+   "precio": 12490,
+   "precio_antes": 33900,
+   "descuento": 63,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:153814676",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Electrico Cocina · CHINA",
+   "url": "https://www.falabella.com.co/falabella-co/product/153814675/afilador-de-cuchillos-electrico-cocina",
+   "imagen": "https://media.falabella.com.co/falabellaCO/153814676_01/public",
+   "moneda": "COP",
+   "precio": 12490,
+   "precio_antes": 33900,
+   "descuento": 63,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:126259085",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador de cuchillos acero mango antideslizante pro · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/126259084/Afilador-de-cuchillos-acero-mango-antideslizante-pro",
+   "imagen": "https://media.falabella.com.co/falabellaCO/126259085_01/public",
+   "moneda": "COP",
+   "precio": 17930,
+   "precio_antes": 48930,
+   "descuento": 63,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "amazon:B0GKDDJ65N",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "delantal",
+   "titulo": "Funny Aprons for Men, Fathers Day Apron Gift for Dad, Birthday Gift for Dad Husband, Mens Grilling Cooking Apron",
+   "url": "https://www.amazon.com/dp/B0GKDDJ65N",
+   "imagen": "https://m.media-amazon.com/images/I/71LvbkpEQmL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 3.74,
+   "precio_antes": 9.99,
+   "descuento": 63,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
   {
    "id": "falabella:154835770",
    "fuente": "Falabella",
@@ -21,46 +111,28 @@
    "precio_antes": 100000,
    "descuento": 62,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:122506237",
+   "id": "falabella:154857614",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "2 Afiladores de cuchillos, tijeras o herramientas en Tungsteno · CHEF MASTER",
-   "url": "https://www.falabella.com.co/falabella-co/product/122506236/2-Afiladores-de-cuchillos,-tijeras-o-herramientas-en-Tungsteno",
-   "imagen": "https://media.falabella.com.co/falabellaCO/122506237_01/public",
+   "titulo": "Afilador De Cuchillos Pro Multifuncional Mango Ergonómico · TECNOHOGAR JS",
+   "url": "https://www.falabella.com.co/falabella-co/product/154857613/afilador-de-cuchillos-pro-multifuncional-mango-ergonomico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/154857614_01/public",
    "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 199900,
+   "precio": 19900,
+   "precio_antes": 49900,
    "descuento": 60,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:119411286",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Basik Mediano 40X40 Cm · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/119411282/barril-asador-acero-inoxidable-basik-mediano-40x40-cm",
-   "imagen": "https://media.falabella.com.co/sodimacCO/594822_01/public",
-   "moneda": "COP",
-   "precio": 399900,
-   "precio_antes": 989900,
-   "descuento": 60,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:128176737",
@@ -71,14 +143,14 @@
    "url": "https://www.falabella.com.co/falabella-co/product/128176643/barril-asador-acero-inoxidable-mini-basik-56x30-cm-capacidad-de-4-a-6-lbs",
    "imagen": "https://media.falabella.com.co/sodimacCO/641860_01/public",
    "moneda": "COP",
-   "precio": 209900,
+   "precio": 229900,
    "precio_antes": 529900,
-   "descuento": 60,
+   "descuento": 57,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "homecenter:641860",
@@ -89,68 +161,50 @@
    "url": "",
    "imagen": "https://media.falabella.com/sodimacCO/641860/public",
    "moneda": "COP",
-   "precio": 209900,
+   "precio": 229900,
    "precio_antes": 529900,
-   "descuento": 60,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:133407703",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Mediano 69X42.5 Cm Combo · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/133407702/barril-asador-acero-inoxidable-mediano-69x42-5-cm-combo",
-   "imagen": "https://media.falabella.com.co/sodimacCO/713011_01/public",
-   "moneda": "COP",
-   "precio": 599900,
-   "precio_antes": 1379900,
    "descuento": 57,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:713011",
-   "fuente": "Homecenter",
+   "id": "amazon:B079J4KT8H",
+   "fuente": "Amazon",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Mediano 69X42.5 Cm Combo · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/713011/public",
-   "moneda": "COP",
-   "precio": 599900,
-   "precio_antes": 1379900,
+   "producto": "delantal",
+   "titulo": "Kaluns Grilling Accessories, Gifts for Men Christmas Grilling Gifts for Dad, Heavy Duty Stainless Steel BBQ Grill Tools Set for Outdoor Grill with Aluminum Case and Apron, Birthday Gifts for Men",
+   "url": "https://www.amazon.com/dp/B079J4KT8H",
+   "imagen": "https://m.media-amazon.com/images/I/81i+4JZR+dL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 25.64,
+   "precio_antes": 59.99,
    "descuento": 57,
    "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:122506452",
+   "id": "falabella:157489450",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "4 Afiladores de cuchillos, tijeras o herramientas en Tungsteno · CHEF MASTER",
-   "url": "https://www.falabella.com.co/falabella-co/product/122506450/4-Afiladores-de-cuchillos,-tijeras-o-herramientas-en-Tungsteno",
-   "imagen": "https://media.falabella.com.co/falabellaCO/122506452_01/public",
+   "titulo": "Afilador De Cuchillos Ergonómico 3 Etapas · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/157489447/afilador-de-cuchillos-ergonomico-3-etapas",
+   "imagen": "https://media.falabella.com.co/falabellaCO/157489450_01/public",
    "moneda": "COP",
-   "precio": 157900,
-   "precio_antes": 353900,
+   "precio": 13000,
+   "precio_antes": 28900,
    "descuento": 55,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:158636880",
@@ -165,100 +219,64 @@
    "precio_antes": 95000,
    "descuento": 55,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:151986592",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador de cuchillos · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/151986591/afilador-de-cuchillos",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151986592_01/public",
-   "moneda": "COP",
-   "precio": 11000,
-   "precio_antes": 24000,
-   "descuento": 54,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:3048260",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 430 44x55x55 cm Mini Power · Karson",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/3048260/public",
-   "moneda": "COP",
-   "precio": 209900,
-   "precio_antes": 459900,
-   "descuento": 54,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:119405533",
+   "id": "falabella:133407703",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Con Bandejas Laterales 72x34 cm · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/119405529/barril-asador-acero-inoxidable-con-bandejas-laterales-72x34-cm",
-   "imagen": "https://media.falabella.com.co/sodimacCO/594826_01/public",
+   "titulo": "Barril Asador Acero Inoxidable Mediano 69X42.5 Cm Combo · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/133407702/barril-asador-acero-inoxidable-mediano-69x42-5-cm-combo",
+   "imagen": "https://media.falabella.com.co/sodimacCO/713011_01/public",
    "moneda": "COP",
-   "precio": 629900,
-   "precio_antes": 1349900,
+   "precio": 649900,
+   "precio_antes": 1379900,
    "descuento": 53,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:594826",
+   "id": "homecenter:713011",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Con Bandejas Laterales 72x34 cm · In Grill",
+   "titulo": "Barril Asador Acero Inoxidable Mediano 69X42.5 Cm Combo · In Grill",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594826/public",
+   "imagen": "https://media.falabella.com/sodimacCO/713011/public",
    "moneda": "COP",
-   "precio": 629900,
-   "precio_antes": 1349900,
+   "precio": 649900,
+   "precio_antes": 1379900,
    "descuento": 53,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:122505408",
+   "id": "falabella:130769983",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "Afilador de cuchillos tijeras o herramientas en Tungsteno · CHEF MASTER",
-   "url": "https://www.falabella.com.co/falabella-co/product/122505406/Afilador-de-cuchillos-tijeras-o-herramientas-en-Tungsteno",
-   "imagen": "https://media.falabella.com.co/falabellaCO/122505408_01/public",
+   "titulo": "AFILADOR DE CUCHILLOS CY -803 · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/130769982/AFILADOR-DE-CUCHILLOS-CY-803",
+   "imagen": "https://media.falabella.com.co/falabellaCO/130769983_01/public",
    "moneda": "COP",
-   "precio": 52900,
-   "precio_antes": 109900,
+   "precio": 24000,
+   "precio_antes": 50000,
    "descuento": 52,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:140427101",
@@ -273,10 +291,10 @@
    "precio_antes": 1656400,
    "descuento": 52,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $759.900",
+   "temporada": null,
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:9937712578839",
@@ -294,7 +312,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "amazon:B079WWFZY6",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "4-in-1 Kitchen Knife Accessories: 3-Stage Knife Sharpener Helps Repair, Restore, Polish Blades and Cut-Resistant Glove (Black)",
+   "url": "https://www.amazon.com/dp/B079WWFZY6",
+   "imagen": "https://m.media-amazon.com/images/I/81Zk39cqnvL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 14.99,
+   "precio_antes": 30,
+   "descuento": 50,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:141447306",
@@ -309,10 +345,10 @@
    "precio_antes": 35800,
    "descuento": 50,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:141020326",
@@ -327,100 +363,82 @@
    "precio_antes": 67800,
    "descuento": 50,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594825",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Basik Grande 49X49 Cm · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594825/public",
-   "moneda": "COP",
-   "precio": 629900,
-   "precio_antes": 1249900,
-   "descuento": 50,
-   "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:158869425",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes Pelapapas Y Verduras Texturizados Cocina · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/158869424/guantes-pelapapas-y-verduras-texturizados-cocina",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158869425_01/public",
-   "moneda": "COP",
-   "precio": 33900,
-   "precio_antes": 67800,
-   "descuento": 50,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:119410981",
+   "id": "falabella:119411286",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Basik Pequeño · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/119410979/barril-asador-acero-inoxidable-basik-pequeno",
-   "imagen": "https://media.falabella.com.co/sodimacCO/594821_01/public",
+   "titulo": "Barril Asador Acero Inoxidable Basik Mediano 40X40 Cm · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119411282/barril-asador-acero-inoxidable-basik-mediano-40x40-cm",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594822_01/public",
    "moneda": "COP",
-   "precio": 419900,
-   "precio_antes": 824900,
+   "precio": 499900,
+   "precio_antes": 989900,
    "descuento": 49,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:594821",
+   "id": "homecenter:594822",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Basik Pequeño · In Grill",
+   "titulo": "Barril Asador Acero Inoxidable Basik Mediano 40X40 Cm · In Grill",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594821/public",
+   "imagen": "https://media.falabella.com/sodimacCO/594822/public",
    "moneda": "COP",
-   "precio": 419900,
-   "precio_antes": 824900,
+   "precio": 499900,
+   "precio_antes": 989900,
    "descuento": 49,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:176109",
-   "fuente": "Homecenter",
+   "id": "falabella:158400514",
+   "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "Afilador de Cuchillos 4 x 9 x 14 cm Gris Imusa",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/176109/public",
+   "titulo": "Afilador de cuchillos electrico(ELECT) · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/158400513/afilador-de-cuchillos-electrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/158400514_01/public",
    "moneda": "COP",
-   "precio": 6900,
-   "precio_antes": 12900,
+   "precio": 31000,
+   "precio_antes": 58000,
    "descuento": 47,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594832",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Accesorio Rack Multiusos X 3 Para Barril · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594832/public",
+   "moneda": "COP",
+   "precio": 59900,
+   "precio_antes": 109900,
+   "descuento": 45,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:125442232",
@@ -435,10 +453,10 @@
    "precio_antes": 72990,
    "descuento": 45,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:154857334",
@@ -453,28 +471,46 @@
    "precio_antes": 54990,
    "descuento": 45,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:155086158",
+   "id": "falabella:119410981",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador De Utensilios Para Cocina Manual · TECNOHOGAR JS",
-   "url": "https://www.falabella.com.co/falabella-co/product/155086157/afilador-de-utensilios-para-cocina-manual",
-   "imagen": "https://media.falabella.com.co/falabellaCO/155086158_01/public",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable Basik Pequeño · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119410979/barril-asador-acero-inoxidable-basik-pequeno",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594821_01/public",
    "moneda": "COP",
-   "precio": 44990,
-   "precio_antes": 81990,
+   "precio": 449900,
+   "precio_antes": 824900,
    "descuento": 45,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594821",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable Basik Pequeño · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594821/public",
+   "moneda": "COP",
+   "precio": 449900,
+   "precio_antes": 824900,
+   "descuento": 45,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:119256654",
@@ -489,100 +525,118 @@
    "precio_antes": 81990,
    "descuento": 45,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:705364",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
+   "id": "humo:15628394463511",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Parrilla En Cruz Para Barril Olympus Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705364/public",
+   "titulo": "Nueva Grasa de cerdo premium Humo Grasas Classic Natural, 370 ml",
+   "url": "https://www.humobarriles.com/products/nueva-grasa-de-cerdo-premium-humo-grasas-classic-370-ml",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/Portada_Humo_Grasas_Classic_con_chicharr_n.png?v=1796856217",
    "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 144900,
-   "descuento": 45,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152077751",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador Jumbo de 60 Libras Hasta 95 Personas · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152077750/barril-grande-de-60-libras-humo-barriles-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152077751_01/public",
-   "moneda": "COP",
-   "precio": 879900,
-   "precio_antes": 1569900,
-   "descuento": 44,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152211495",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador Jumbo 60 Lb 95 Personas INOX. 110x65cm + Carbón Premium 2Kg · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152211494/barril-jumbo-60-lb-carbon-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152211495_01/public",
-   "moneda": "COP",
-   "precio": 929900,
-   "precio_antes": 1619800,
+   "precio": 26900,
+   "precio_antes": 46900,
    "descuento": 43,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:120766199",
+   "id": "falabella:151986592",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador InGrill Basik Mini para 15 Personas · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/120766190/Barril-Asador-y-Ahumador-mini-basik-6-a-8-Libras.",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120766199_01/public",
+   "producto": "afilador",
+   "titulo": "Afilador de cuchillos · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/151986591/afilador-de-cuchillos",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151986592_01/public",
    "moneda": "COP",
-   "precio": 219900,
-   "precio_antes": 369900,
-   "descuento": 41,
+   "precio": 14000,
+   "precio_antes": 24000,
+   "descuento": 42,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $189.900",
+   "temporada": "Navidad",
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:3076198",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador 12\" Estriado Tramontina Profesional en Acero Carbono y Mango de Polipropileno Amarillo con Protección Antimicrobiana",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/3076198/public",
+   "id": "humo:15628586385687",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Grasa de res premium Humo Grasas Beef, 370 ml",
+   "url": "https://www.humobarriles.com/products/grasa-de-res-premium-humo-grasas-beef-370-ml",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/Portada_Humo_Grasas_Beef_grasa_de_res_premium_de_370_ml.png?v=1796857304",
    "moneda": "COP",
-   "precio": 119900,
-   "precio_antes": 199900,
-   "descuento": 40,
+   "precio": 27900,
+   "precio_antes": 47900,
+   "descuento": 42,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594825",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable Basik Grande 49X49 Cm · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594825/public",
+   "moneda": "COP",
+   "precio": 734900,
+   "precio_antes": 1249900,
+   "descuento": 41,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "amazon:B0BZ84MYP4",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "delantal",
+   "titulo": "Canvas Aprons for Men Women, Heavy Duty BBQ Apron with Pockets",
+   "url": "https://www.amazon.com/dp/B0BZ84MYP4",
+   "imagen": "https://m.media-amazon.com/images/I/71J942YDRoL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 13.49,
+   "precio_antes": 22.99,
+   "descuento": 41,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "humo:15628416483607",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Grasa de cerdo ahumada Humo Grasas Smoked, 370 ml",
+   "url": "https://www.humobarriles.com/products/grasa-de-cerdo-ahumada-humo-grasas-smoked-370-ml",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/Portada_Humo_Grasas_Smoked_con_panceta_dorada.png?v=1796856391",
+   "moneda": "COP",
+   "precio": 28900,
+   "precio_antes": 48900,
+   "descuento": 41,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "homecenter:469989",
@@ -600,7 +654,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:156317524",
@@ -615,46 +669,10 @@
    "precio_antes": 50000,
    "descuento": 40,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:655264",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador de Cuchillos/Tijeras/Herramientas en Tungsteno · Chef Master",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/655264/public",
-   "moneda": "COP",
-   "precio": 59900,
-   "precio_antes": 99900,
-   "descuento": 40,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:156317075",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador de cuchillos electrico · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/156317074/afilador-de-cuchillos-electrico",
-   "imagen": "https://media.falabella.com.co/falabellaCO/156317075_01/public",
-   "moneda": "COP",
-   "precio": 29900,
-   "precio_antes": 50000,
-   "descuento": 40,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "homecenter:711296",
@@ -672,25 +690,97 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:69567366",
+   "id": "falabella:133236439",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable 430 Mini Eco 50x30 Cm · KARSON",
+   "url": "https://www.falabella.com.co/falabella-co/product/133236438/barril-asador-acero-inoxidable-430-mini-eco-50x30-cm-karson",
+   "imagen": "https://media.falabella.com.co/sodimacCO/711296_09/public",
+   "moneda": "COP",
+   "precio": 239900,
+   "precio_antes": 399900,
+   "descuento": 40,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:152211495",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Ahumador Jumbo 60 Lb 95 Personas INOX. 110x65cm + Carbón Premium 2Kg · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/152211494/barril-jumbo-60-lb-carbon-humo-barriles",
+   "imagen": "https://media.falabella.com.co/falabellaCO/152211495_01/public",
+   "moneda": "COP",
+   "precio": 979900,
+   "precio_antes": 1619800,
+   "descuento": 40,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:152077751",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Ahumador Jumbo de 60 Libras Hasta 95 Personas · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/152077750/barril-grande-de-60-libras-humo-barriles-humo-barriles",
+   "imagen": "https://media.falabella.com.co/falabellaCO/152077751_01/public",
+   "moneda": "COP",
+   "precio": 939900,
+   "precio_antes": 1569900,
+   "descuento": 40,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:718442",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Rack Para Pescado Barril Asador Ahumador · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/718442/public",
+   "moneda": "COP",
+   "precio": 59900,
+   "precio_antes": 99900,
+   "descuento": 40,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:156317075",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "Afilador · TRAMONTINA",
-   "url": "https://www.falabella.com.co/falabella-co/product/69567366/Afilador-Tramontina",
-   "imagen": "https://media.falabella.com.co/falabellaCO/69567366_1/public",
+   "titulo": "Afilador de cuchillos electrico · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/156317074/afilador-de-cuchillos-electrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/156317075_01/public",
    "moneda": "COP",
-   "precio": 195990,
-   "precio_antes": 319990,
+   "precio": 39900,
+   "precio_antes": 65000,
    "descuento": 39,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:10406448988439",
@@ -708,151 +798,169 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:147783408",
+   "id": "falabella:119415412",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador 12 Lbs 18 Personas Acero Inoxidable 65x49cm Hasta - Kit de inicio completo · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/147783407/Barril-Pequeno-de-12-Lb",
-   "imagen": "https://media.falabella.com.co/falabellaCO/147783408_01/public",
+   "producto": "ganchos",
+   "titulo": "Accesorio Gancho Espina De Pescado Para Barril · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119415410/Accesorio-Gancho-Espina-De-Pescado-Para-Barril",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594835_01/public",
    "moneda": "COP",
-   "precio": 499900,
-   "precio_antes": 799900,
+   "precio": 27900,
+   "precio_antes": 44900,
    "descuento": 38,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:147782969",
-   "fuente": "Falabella",
+   "id": "homecenter:594835",
+   "fuente": "Homecenter",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador Mediano 28 Lbs Hasta 40 Personas Acero Inoxidable – · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/147782967/Barril-Mediano-de-28-Libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/147782969_01/public",
+   "producto": "ganchos",
+   "titulo": "Accesorio Gancho Espina De Pescado Para Barril · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594835/public",
    "moneda": "COP",
-   "precio": 589900,
-   "precio_antes": 956600,
+   "precio": 27900,
+   "precio_antes": 44900,
    "descuento": 38,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:655265",
+   "id": "homecenter:594834",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "2 Afiladores de Cuchillos/Tijeras/Herramientas en Tungsteno · Chef Master",
+   "producto": "barril",
+   "titulo": "Accesorio Rack Multiusos X 4 Para Barril · In Grill",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/655265/public",
+   "imagen": "https://media.falabella.com/sodimacCO/594834/public",
    "moneda": "COP",
-   "precio": 94900,
-   "precio_antes": 149900,
+   "precio": 79900,
+   "precio_antes": 129900,
+   "descuento": 38,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "amazon:B08FWNCNH9",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Longzon 5-in-1 Kitchen Knife Accessories 4 Stage Knife Sharpener & Cut-Resistant Glove, Quickly Sharpens Restores Dull Blades, Stocking Stuffers for Kitchen Home Manual Use,Fits Most Knives & Scissors",
+   "url": "https://www.amazon.com/dp/B08FWNCNH9",
+   "imagen": "https://m.media-amazon.com/images/I/71Iw87jBnnL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 9.99,
+   "precio_antes": 15.99,
+   "descuento": 38,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594829",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Accesorio Canastilla De Verduras Para Barril · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594829/public",
+   "moneda": "COP",
+   "precio": 59900,
+   "precio_antes": 94900,
    "descuento": 37,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:141130001",
+   "id": "homecenter:594836",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Accesorio Rack De Pollo Para Asador De Barril · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594836/public",
+   "moneda": "COP",
+   "precio": 59900,
+   "precio_antes": 94900,
+   "descuento": 37,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:119405846",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "AHUMADOR Y ASADOR DE BARRIL MEDIANO BASIK HASTA 40 PERSONAS - INGRILL · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/141130000/Ahumador-y-asador-de-barril-mediano-Basik-20-Libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/141130001_01/public",
+   "titulo": "Barril Asador Acero Inoxidable 40x50 cm Con Bandejas Laterales · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119405845/barril-asador-acero-inoxidable-40x50-cm-con-bandejas-laterales",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594824_01/public",
    "moneda": "COP",
-   "precio": 419900,
-   "precio_antes": 669900,
+   "precio": 1199900,
+   "precio_antes": 1889900,
    "descuento": 37,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $363.900",
+   "temporada": null,
+   "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "humo:8214431662359",
-   "fuente": "Humo Barriles",
-   "tipo_fuente": "proveedor",
+   "id": "homecenter:594824",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Accesorio Choricera — Pequeña",
-   "url": "https://www.humobarriles.com/products/accesorio-choricera-grande",
-   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/CHORICERAPEQ_a537157f-cf1a-4a5c-8aa5-43414633cc49.webp?v=1783393586",
+   "titulo": "Barril Asador Acero Inoxidable 40x50 cm Con Bandejas Laterales · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594824/public",
    "moneda": "COP",
-   "precio": 49900,
-   "precio_antes": 78900,
+   "precio": 1199900,
+   "precio_antes": 1889900,
    "descuento": 37,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:469988",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador cuchillos profesional seguro practico · Chef Master",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/469988/public",
-   "moneda": "COP",
-   "precio": 44900,
-   "precio_antes": 69900,
-   "descuento": 36,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:547012",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador prof cuchillos+exprimidor naran/limon · Chef Master",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/547012/public",
-   "moneda": "COP",
-   "precio": 89900,
-   "precio_antes": 139900,
-   "descuento": 36,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:147783284",
+   "id": "falabella:145385660",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador Grande 38Lbs Hasta 65 personas Acero Inoxidable 70x45cm – · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/147783283/Barril-Grande-de-38-Libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/147783284_01/public",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Tijeras Destornilladores Electrico Portátil · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/145385659/Afilador-De-Cuchillos-Tijeras-Destornilladores-Electrico-Portatil",
+   "imagen": "https://media.falabella.com.co/falabellaCO/145385660_01/public",
    "moneda": "COP",
-   "precio": 699900,
-   "precio_antes": 1089900,
+   "precio": 18990,
+   "precio_antes": 29900,
    "descuento": 36,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:10370772861207",
@@ -870,43 +978,61 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:120846496",
+   "id": "falabella:144946471",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Asador Tipo Barril Mini INOX (50cm X 30 cm) incluye accesorios · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/120846492/Asador-Tipo-Barril-Mini-INOX-(50cm-X-30-cm)-incluye-accesorios",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120846496_01/public",
+   "titulo": "Asador Barril Ahumador Deuba Smoker Portatil Color Negro · INNOVA",
+   "url": "https://www.falabella.com.co/falabella-co/product/144946470/Asador-Barril-Ahumador-Deuba-Smoker-Portatil-Color-Negro",
+   "imagen": "https://media.falabella.com.co/falabellaCO/144946471_01/public",
    "moneda": "COP",
-   "precio": 335900,
-   "precio_antes": 519900,
+   "precio": 239900,
+   "precio_antes": 370900,
    "descuento": 35,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "temporada": "Navidad",
+   "nota": "Con tarjeta CMR: $215.900",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:655266",
-   "fuente": "Homecenter",
+   "id": "falabella:151234856",
+   "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "4 Afiladores de Cuchillos/Tijeras/Herramientas en Tungsteno · Chef Master",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/655266/public",
+   "producto": "barril",
+   "titulo": "Barril Asador Ahumador Parilla Brasero 80cm Portátil 3 En 1 · TECNOHOGAR JS",
+   "url": "https://www.falabella.com.co/falabella-co/product/151234855/barril-asador-ahumador-parilla-brasero-80cm-portatil-3-en-1",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151234856_01/public",
    "moneda": "COP",
-   "precio": 194900,
-   "precio_antes": 294900,
-   "descuento": 34,
+   "precio": 333200,
+   "precio_antes": 512615,
+   "descuento": 35,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "amazon:B0HHLRBTKN",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Rolling Knife Sharpener, Knife Sharpener with Diamond & Ceramic Sharpening Discs, 15° & 20° Magnetic Angle Guides for Kitchen, Chef, Pocket & Hard Steel Knives",
+   "url": "https://www.amazon.com/dp/B0HHLRBTKN",
+   "imagen": "https://m.media-amazon.com/images/I/61dev7fDSfL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 39.99,
+   "precio_antes": 61.89,
+   "descuento": 35,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:152176238",
@@ -921,64 +1047,46 @@
    "precio_antes": 76000,
    "descuento": 34,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:72947305",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador Multiuso · TRAMONTINA",
-   "url": "https://www.falabella.com.co/falabella-co/product/72947305/Afilador-Multiuso-Tramontina",
-   "imagen": "https://media.falabella.com.co/falabellaCO/72947305_1/public",
-   "moneda": "COP",
-   "precio": 109990,
-   "precio_antes": 166990,
-   "descuento": 34,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:654204",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes Para Asado Tramontina",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/654204/public",
-   "moneda": "COP",
-   "precio": 329900,
-   "precio_antes": 499900,
-   "descuento": 34,
-   "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:594839",
+   "id": "amazon:B079V77CFL",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "ganchos",
+   "titulo": "Pit Barrel Cooker Stainless Steel Turkey Hook Hanger | Smoker and BBQ Accessory for Turkeys, Chickens, Ducks, Geese, and Other Poultry",
+   "url": "https://www.amazon.com/dp/B079V77CFL",
+   "imagen": "https://m.media-amazon.com/images/I/51AP-ClQ28L._AC_UY218_.jpg",
+   "moneda": "USD",
+   "precio": 17.25,
+   "precio_antes": 25.99,
+   "descuento": 34,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:3076198",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio Kit Pinchos X 4 Para Asador De Barril · In Grill",
+   "producto": "afilador",
+   "titulo": "Afilador 12\" Estriado Tramontina Profesional en Acero Carbono y Mango de Polipropileno Amarillo con Protección Antimicrobiana",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594839/public",
+   "imagen": "https://media.falabella.com/sodimacCO/3076198/public",
    "moneda": "COP",
-   "precio": 19900,
-   "precio_antes": 29900,
+   "precio": 134900,
+   "precio_antes": 199900,
    "descuento": 33,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:145667077",
@@ -993,10 +1101,10 @@
    "precio_antes": 59990,
    "descuento": 33,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:119722343",
@@ -1011,10 +1119,46 @@
    "precio_antes": 59900,
    "descuento": 33,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:145882867",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Swifty Sharp Eléctrico Inalámbrico · SKY",
+   "url": "https://www.falabella.com.co/falabella-co/product/145882866/Afilador-De-Cuchillos-Swifty-Sharp-Electrico-Inalambrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/145882867_01/public",
+   "moneda": "COP",
+   "precio": 19900,
+   "precio_antes": 29900,
+   "descuento": 33,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:145877451",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Swifty Sharp Eléctrico Inalámbrico · SKY",
+   "url": "https://www.falabella.com.co/falabella-co/product/145877450/Afilador-De-Cuchillos-Swifty-Sharp-Electrico-Inalambrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/145877451_01/public",
+   "moneda": "COP",
+   "precio": 19900,
+   "precio_antes": 29900,
+   "descuento": 33,
+   "cupon": null,
+   "temporada": "Navidad",
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "homecenter:712327",
@@ -1032,7 +1176,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:133236560",
@@ -1050,133 +1194,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:142024518",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Mini Barril Ahumador Asador 8 Lbs Hasta 12 Personas Acero Inoxidable Apartamentero – · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/142024517/Barril-Super-Mini-8-Libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/142024518_01/public",
-   "moneda": "COP",
-   "precio": 399900,
-   "precio_antes": 599900,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:705365",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Parrilla En Cruz Para Barril Marte Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705365/public",
-   "moneda": "COP",
-   "precio": 59900,
-   "precio_antes": 89900,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:705273",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Parrilla Inferior Para Barril Marte Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705273/public",
-   "moneda": "COP",
-   "precio": 59900,
-   "precio_antes": 89900,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:705276",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Parrilla Superior Para Barril Mercury Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705276/public",
-   "moneda": "COP",
-   "precio": 59900,
-   "precio_antes": 89900,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594829",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio Canastilla De Verduras Para Barril · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594829/public",
-   "moneda": "COP",
-   "precio": 64900,
-   "precio_antes": 94900,
-   "descuento": 32,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594836",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio Rack De Pollo Para Asador De Barril · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594836/public",
-   "moneda": "COP",
-   "precio": 64900,
-   "precio_antes": 94900,
-   "descuento": 32,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:312288",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador de cuchillos Tramontina Profio acero inoxidable",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/312288/public",
-   "moneda": "COP",
-   "precio": 199900,
-   "precio_antes": 294900,
-   "descuento": 32,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:9872927949079",
@@ -1194,7 +1212,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:152601346",
@@ -1209,28 +1227,46 @@
    "precio_antes": 48949,
    "descuento": 31,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:120845930",
+   "id": "falabella:119409002",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Mediano INOX (68cm X 40 cm) Incluye accesorios · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/120845929/Barril-Mediano-INOX-(68cm-X-40-cm)-Incluye-accesorios",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120845930_01/public",
+   "titulo": "Barril Asador Acero Inoxidable 40X40 Cm Con Bandejas Laterales · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119409001/barril-asador-acero-inoxidable-40x40-cm-con-bandejas-laterales",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594823_01/public",
    "moneda": "COP",
-   "precio": 527900,
-   "precio_antes": 759900,
+   "precio": 1099900,
+   "precio_antes": 1594900,
    "descuento": 31,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594823",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable 40X40 Cm Con Bandejas Laterales · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594823/public",
+   "moneda": "COP",
+   "precio": 1099900,
+   "precio_antes": 1594900,
+   "descuento": 31,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:152086540",
@@ -1245,100 +1281,46 @@
    "precio_antes": 72000,
    "descuento": 31,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:158775722",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
+   "id": "steakbeer:7746378891360",
+   "fuente": "Steak and Beer",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Barril asador y ahumador Combo Élite con accesorios 28 Libras 25 Personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/158775721/barril-asador-y-ahumador-combo-elite-vikingo-barriles-con-accesorios",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158775722_01/public",
+   "titulo": "COOK FIRE PEQUEÑO",
+   "url": "https://barrilessteakandbeer.com/products/cook-fire-pequeno",
+   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/firecook3.png?v=1783474282",
    "moneda": "COP",
-   "precio": 1044900,
-   "precio_antes": 1508900,
-   "descuento": 31,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152021294",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "COMBO BARRIL AHUMADOR GRANDE BASIK 35 a 45 libras en acero inoxidable - · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/152021293/combo-barril-ahumador-grande-basik-35-a-45-libras-en-acero-inoxidable-in-grill",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152021294_01/public",
-   "moneda": "COP",
-   "precio": 799900,
-   "precio_antes": 1166900,
-   "descuento": 31,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:141129782",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "KIT AHUMADOR MINI BASIK FORRO MINI RACK MULTIUSOS KIT PINCHOS X4UND ESPINA DE PESCADO · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/141129781/Kit-Barril-Ahumador-Mini-+-Forro-+-Rack-+-4-Pinchos-+-Espina-Pescado",
-   "imagen": "https://media.falabella.com.co/falabellaCO/141129782_01/public",
-   "moneda": "COP",
-   "precio": 414900,
-   "precio_antes": 602900,
-   "descuento": 31,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:705246",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Parrilla Inferior Para Barril Olympus Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705246/public",
-   "moneda": "COP",
-   "precio": 89900,
-   "precio_antes": 129900,
+   "precio": 219900,
+   "precio_antes": 319990,
    "descuento": 31,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:151080689",
-   "fuente": "Falabella",
+   "id": "amazon:B09PZDXSLL",
+   "fuente": "Amazon",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Termómetro Inteligente de Sondas para Barril Asador · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/151080688/termometro-inteligente-de-sondas-para-barril-asador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151080689_01/public",
-   "moneda": "COP",
-   "precio": 249900,
-   "precio_antes": 360000,
+   "producto": "afilador",
+   "titulo": "Orange Ninja Serrated & Kitchen Knife Sharpener – 4-Stage Sharpening Tool",
+   "url": "https://www.amazon.com/dp/B09PZDXSLL",
+   "imagen": "https://m.media-amazon.com/images/I/61fhLli2yzL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 24.99,
+   "precio_antes": 35.99,
    "descuento": 31,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "temporada": "Navidad",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746382659680",
@@ -1356,7 +1338,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746377744480",
@@ -1374,79 +1356,61 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:141128151",
+   "id": "falabella:160784293",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos 3 Etapas · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/160784292/afilador-de-cuchillos-3-etapas",
+   "imagen": "https://media.falabella.com.co/falabellaCO/160784293_01/public",
+   "moneda": "COP",
+   "precio": 35000,
+   "precio_antes": 50000,
+   "descuento": 30,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:655264",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador de Cuchillos/Tijeras/Herramientas en Tungsteno · Chef Master",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/655264/public",
+   "moneda": "COP",
+   "precio": 69900,
+   "precio_antes": 99900,
+   "descuento": 30,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:122250235",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "AHUMADOR Y BARRIL ASADOR PREMIUM HASTA 20 PERSONAS - INGRILL · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/141128150/Ahumador-y-asador-de-barril-pequeno-premium-10-libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/141128151_01/public",
+   "titulo": "Asador a Carbón Ahumador Tipo Barril · TEZZIO",
+   "url": "https://www.falabella.com.co/falabella-co/product/122250234/Asador-a-Carbon-Ahumador-Tipo-Barril-Tezzio",
+   "imagen": "https://media.falabella.com.co/falabellaCO/122250235_01/public",
    "moneda": "COP",
-   "precio": 949900,
-   "precio_antes": 1347900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "humo:8214429270295",
-   "fuente": "Humo Barriles",
-   "tipo_fuente": "proveedor",
-   "producto": "barril",
-   "titulo": "Accesorio Garra de Oso",
-   "url": "https://www.humobarriles.com/products/accesorio-garra-de-oso",
-   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/magnific_quiero-que-le-coloques-el_2949422055.webp?v=1783393409",
-   "moneda": "COP",
-   "precio": 87900,
-   "precio_antes": 125590,
+   "precio": 174900,
+   "precio_antes": 249900,
    "descuento": 30,
    "cupon": null,
    "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "humo:10059069948183",
-   "fuente": "Humo Barriles",
-   "tipo_fuente": "proveedor",
-   "producto": "barril",
-   "titulo": "Accesorio Multiusos — 3 Puestos",
-   "url": "https://www.humobarriles.com/products/accesorio-multiusos-de-5-puestos",
-   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/MULTIUSOS5P.webp?v=1783394725",
-   "moneda": "COP",
-   "precio": 58900,
-   "precio_antes": 84190,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "humo:8212667433239",
-   "fuente": "Humo Barriles",
-   "tipo_fuente": "proveedor",
-   "producto": "barril",
-   "titulo": "Accesorio para Pollo",
-   "url": "https://www.humobarriles.com/products/accesorio-pollo",
-   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/ACCESORIO_POLLO.webp?v=1783393312",
-   "moneda": "COP",
-   "precio": 87900,
-   "precio_antes": 125590,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "nota": "Con tarjeta CMR: $164.900",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746379087968",
@@ -1464,7 +1428,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458491007072",
@@ -1482,97 +1446,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152211493",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Ahumador Asador Grande 38 Lbs 65 Personas Acero Inoxidable 70x45cm + Carbón Premium · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152211492/barril-grande-38-lb-carbon-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152211493_01/public",
-   "moneda": "COP",
-   "precio": 759900,
-   "precio_antes": 1089900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:119409002",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 40X40 Cm Con Bandejas Laterales · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/119409001/barril-asador-acero-inoxidable-40x40-cm-con-bandejas-laterales",
-   "imagen": "https://media.falabella.com.co/sodimacCO/594823_01/public",
-   "moneda": "COP",
-   "precio": 1119900,
-   "precio_antes": 1594900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594823",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 40X40 Cm Con Bandejas Laterales · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594823/public",
-   "moneda": "COP",
-   "precio": 1119900,
-   "precio_antes": 1594900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:119405846",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 40x50 cm Con Bandejas Laterales · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/119405845/barril-asador-acero-inoxidable-40x50-cm-con-bandejas-laterales",
-   "imagen": "https://media.falabella.com.co/sodimacCO/594824_01/public",
-   "moneda": "COP",
-   "precio": 1324900,
-   "precio_antes": 1889900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594824",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 40x50 cm Con Bandejas Laterales · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594824/public",
-   "moneda": "COP",
-   "precio": 1324900,
-   "precio_antes": 1889900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:152079980",
@@ -1587,10 +1461,10 @@
    "precio_antes": 94000,
    "descuento": 30,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053306976",
@@ -1608,7 +1482,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458490876000",
@@ -1626,7 +1500,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458490941536",
@@ -1644,7 +1518,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458490810464",
@@ -1662,7 +1536,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746378367072",
@@ -1680,43 +1554,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "steakbeer:7746378956896",
-   "fuente": "Steak and Beer",
-   "tipo_fuente": "proveedor",
-   "producto": "barril",
-   "titulo": "COOK FIRE GRANDE",
-   "url": "https://barrilessteakandbeer.com/products/cook-fire-grande",
-   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/firecook3_76fdfe85-4547-4016-86e7-9c70513f4ca1.png?v=1783474288",
-   "moneda": "COP",
-   "precio": 342930,
-   "precio_antes": 489900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "steakbeer:7746378891360",
-   "fuente": "Steak and Beer",
-   "tipo_fuente": "proveedor",
-   "producto": "barril",
-   "titulo": "COOK FIRE PEQUEÑO",
-   "url": "https://barrilessteakandbeer.com/products/cook-fire-pequeno",
-   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/firecook3.png?v=1783474282",
-   "moneda": "COP",
-   "precio": 153993,
-   "precio_antes": 219990,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458490581088",
@@ -1734,7 +1572,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458490646624",
@@ -1752,7 +1590,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458490548320",
@@ -1770,7 +1608,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746375549024",
@@ -1788,7 +1626,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:9289117237527",
@@ -1806,7 +1644,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313052946528",
@@ -1824,7 +1662,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053110368",
@@ -1842,7 +1680,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313052979296",
@@ -1860,7 +1698,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053143136",
@@ -1878,7 +1716,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053241440",
@@ -1896,7 +1734,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053208672",
@@ -1914,7 +1752,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053274208",
@@ -1932,7 +1770,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053175904",
@@ -1950,7 +1788,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313053044832",
@@ -1968,7 +1806,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458488811616",
@@ -1986,7 +1824,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458488746080",
@@ -2004,7 +1842,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458488516704",
@@ -2022,7 +1860,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458488582240",
@@ -2040,7 +1878,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458488385632",
@@ -2058,7 +1896,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458487631968",
@@ -2076,7 +1914,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458484944992",
@@ -2094,7 +1932,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458486452320",
@@ -2112,7 +1950,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458483404896",
@@ -2130,7 +1968,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458482094176",
@@ -2148,7 +1986,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458481078368",
@@ -2166,7 +2004,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458475180128",
@@ -2184,7 +2022,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458474197088",
@@ -2202,7 +2040,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458472296544",
@@ -2220,7 +2058,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458465546336",
@@ -2238,7 +2076,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458463481952",
@@ -2256,7 +2094,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458462105696",
@@ -2274,7 +2112,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458460991584",
@@ -2292,7 +2130,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458455584864",
@@ -2310,7 +2148,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458460172384",
@@ -2328,7 +2166,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "humo:9695828345111",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Halador por unidad",
+   "url": "https://www.humobarriles.com/products/haladores",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/HALADORES.webp?v=1783395703",
+   "moneda": "COP",
+   "precio": 55900,
+   "precio_antes": 79900,
+   "descuento": 30,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458454241376",
@@ -2346,7 +2202,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458452734048",
@@ -2364,7 +2220,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746384003168",
@@ -2382,7 +2238,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746378661984",
@@ -2400,7 +2256,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746378563680",
@@ -2418,7 +2274,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458449784928",
@@ -2436,7 +2292,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458448932960",
@@ -2454,7 +2310,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458447720544",
@@ -2472,7 +2328,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458446377056",
@@ -2490,7 +2346,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746374107232",
@@ -2508,7 +2364,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746375057504",
@@ -2526,7 +2382,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746373976160",
@@ -2544,7 +2400,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458445426784",
@@ -2562,7 +2418,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458439135328",
@@ -2580,7 +2436,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458440806496",
@@ -2598,7 +2454,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458438152288",
@@ -2616,7 +2472,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458436579424",
@@ -2634,7 +2490,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458435301472",
@@ -2652,7 +2508,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458432581728",
@@ -2670,7 +2526,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458431434848",
@@ -2688,7 +2544,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15420715991136",
@@ -2706,7 +2562,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458428289120",
@@ -2724,7 +2580,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458424979552",
@@ -2742,7 +2598,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383609952",
@@ -2760,7 +2616,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383675488",
@@ -2778,7 +2634,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383511648",
@@ -2796,7 +2652,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383347808",
@@ -2814,7 +2670,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383151200",
@@ -2832,7 +2688,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458423177312",
@@ -2850,7 +2706,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746377252960",
@@ -2868,7 +2724,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458411348064",
@@ -2886,25 +2742,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:718442",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Rack Para Pescado Barril Asador Ahumador · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/718442/public",
-   "moneda": "COP",
-   "precio": 69900,
-   "precio_antes": 99900,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746378465376",
@@ -2922,7 +2760,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458409578592",
@@ -2940,7 +2778,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458408300640",
@@ -2958,7 +2796,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458405974112",
@@ -2976,7 +2814,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458404401248",
@@ -2994,7 +2832,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458401026144",
@@ -3012,7 +2850,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458397388896",
@@ -3030,7 +2868,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458396078176",
@@ -3048,7 +2886,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746378793056",
@@ -3066,7 +2904,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458394931296",
@@ -3084,7 +2922,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458391162976",
@@ -3102,7 +2940,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458388639840",
@@ -3120,7 +2958,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458388508768",
@@ -3138,7 +2976,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458388213856",
@@ -3156,7 +2994,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458297970784",
@@ -3174,7 +3012,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383806560",
@@ -3192,7 +3030,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458292564064",
@@ -3210,7 +3048,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458291875936",
@@ -3228,7 +3066,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458290729056",
@@ -3246,7 +3084,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458280243296",
@@ -3264,7 +3102,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458278015072",
@@ -3282,7 +3120,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458276868192",
@@ -3300,7 +3138,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458264776800",
@@ -3318,7 +3156,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458260451424",
@@ -3336,7 +3174,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:655266",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "4 Afiladores de Cuchillos/Tijeras/Herramientas en Tungsteno · Chef Master",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/655266/public",
+   "moneda": "COP",
+   "precio": 209900,
+   "precio_antes": 294900,
+   "descuento": 29,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "homecenter:594838",
@@ -3354,79 +3210,61 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:146092526",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador De Cuchillos De Cocina Acero Y Cerámica 3 Etapas · COLME TECHNOLOGY HOME",
-   "url": "https://www.falabella.com.co/falabella-co/product/146092525/Afilador-De-Cuchillos-De-Cocina-Acero-Y-Ceramica-3-Etapas",
-   "imagen": "https://media.falabella.com.co/falabellaCO/146092526_01/public",
-   "moneda": "COP",
-   "precio": 34890,
-   "precio_antes": 49224,
-   "descuento": 29,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:120845638",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Grande INOX 80cm X 45cm incluye accesorios - 30 a 35 Libras · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/120845637/Barril-Asador-Grande-INOX-80cm-X-45cm-incluye-accesorios-30-a-35-Libras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120845638_01/public",
-   "moneda": "COP",
-   "precio": 607900,
-   "precio_antes": 859900,
-   "descuento": 29,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $577.900",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:151084210",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador y Ahumador Combo Mediano con Termómetro Inteligente Vikingo 28 Libras Acero inoxidable 25 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/151084209/combo-barril-asador-mediano-con-termometro-inteligente-vikingo-22-libras-acero-inoxidable",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151084210_01/public",
-   "moneda": "COP",
-   "precio": 864900,
-   "precio_antes": 1225000,
-   "descuento": 29,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:718441",
+   "id": "homecenter:469988",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Espina De Pescado Mini Para Barril Asador Ahumador · In Grill",
+   "producto": "afilador",
+   "titulo": "Afilador cuchillos profesional seguro practico · Chef Master",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/718441/public",
+   "imagen": "https://media.falabella.com/sodimacCO/469988/public",
    "moneda": "COP",
-   "precio": 24900,
-   "precio_antes": 34900,
+   "precio": 49900,
+   "precio_antes": 69900,
    "descuento": 29,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "amazon:B001CA5LZ6",
+   "fuente": "Amazon",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Chef'sChoice 1520 Electric Knife Sharpeners for 15 and 20-Degree Straight and Serrated Knives Diamond Abrasives Precision Angle Control, 3-Stage, White",
+   "url": "https://www.amazon.com/dp/B001CA5LZ6",
+   "imagen": "https://m.media-amazon.com/images/I/611OmXWhPRL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 129.99,
+   "precio_antes": 184,
+   "descuento": 29,
+   "cupon": null,
+   "temporada": null,
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:654204",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "guantes",
+   "titulo": "Guantes Para Asado Tramontina",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/654204/public",
+   "moneda": "COP",
+   "precio": 354900,
+   "precio_antes": 499900,
+   "descuento": 29,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:160022635",
@@ -3444,61 +3282,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:133407287",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Kit Parrillero Tabla + Garra De Oso + Delantal · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/133407286/Kit-Parrillero-Tabla-+-Garra-De-Oso-+-Delantal",
-   "imagen": "https://media.falabella.com.co/sodimacCO/718443_12/public",
-   "moneda": "COP",
-   "precio": 244900,
-   "precio_antes": 344900,
-   "descuento": 29,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:718443",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Kit Parrillero Tabla + Garra De Oso + Delantal · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/718443/public",
-   "moneda": "COP",
-   "precio": 244900,
-   "precio_antes": 344900,
-   "descuento": 29,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:3126737",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Set de 4 Piezas Afilador Cuchillo Chef Cuchillos Multiuso Cuchillo Pelador Tipo Marmol · Hamilton Beach Coccion",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/3126737/public",
-   "moneda": "COP",
-   "precio": 49900,
-   "precio_antes": 69900,
-   "descuento": 29,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:146689296",
@@ -3513,28 +3297,46 @@
    "precio_antes": 49900,
    "descuento": 28,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:146704441",
+   "id": "falabella:147783284",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Combo 3 En 1 Afilador Cuchillo Y Pelador De Papas O Verduras · ONE PIXEL",
-   "url": "https://www.falabella.com.co/falabella-co/product/146704440/Combo-3-En-1-Afilador-Cuchillo-Y-Pelador-De-Papas-O-Verduras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/146704441_01/public",
+   "producto": "barril",
+   "titulo": "Barril Asador Ahumador Grande 38Lbs Hasta 65 personas Acero Inoxidable 70x45cm – · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/147783283/Barril-Grande-de-38-Libras",
+   "imagen": "https://media.falabella.com.co/falabellaCO/147783284_01/public",
    "moneda": "COP",
-   "precio": 35900,
-   "precio_antes": 49900,
+   "precio": 789900,
+   "precio_antes": 1089900,
    "descuento": 28,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:151515769",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "COMBO AHUMADOR MEDIANO BASIK HASTA 40 PERSONAS EN ACERO INOXIDABLE - INGRILL · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/151515768/ahumador-mediano-basik-de-25-libras-en-combo-con-accesorios-ingrill",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151515769_01/public",
+   "moneda": "COP",
+   "precio": 714900,
+   "precio_antes": 997900,
+   "descuento": 28,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:151476777",
@@ -3552,97 +3354,97 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:594828",
+   "id": "falabella:133407287",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "delantal",
+   "titulo": "Kit Parrillero Tabla + Garra De Oso + Delantal · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/133407286/Kit-Parrillero-Tabla-+-Garra-De-Oso-+-Delantal",
+   "imagen": "https://media.falabella.com.co/sodimacCO/718443_12/public",
+   "moneda": "COP",
+   "precio": 249900,
+   "precio_antes": 344900,
+   "descuento": 28,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:718443",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "delantal",
+   "titulo": "Kit Parrillero Tabla + Garra De Oso + Delantal · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/718443/public",
+   "moneda": "COP",
+   "precio": 249900,
+   "precio_antes": 344900,
+   "descuento": 28,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:718440",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Accesorio Garfio Premium Para Asador De Barril · In Grill",
+   "titulo": "Kit Pinchos Mini Para Barril Asador Ahumador · In Grill",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594828/public",
+   "imagen": "https://media.falabella.com/sodimacCO/718440/public",
    "moneda": "COP",
-   "precio": 39900,
-   "precio_antes": 54900,
+   "precio": 17900,
+   "precio_antes": 24900,
+   "descuento": 28,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:312288",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador de cuchillos Tramontina Profio acero inoxidable",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/312288/public",
+   "moneda": "COP",
+   "precio": 214900,
+   "precio_antes": 294900,
    "descuento": 27,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:594832",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio Rack Multiusos X 3 Para Barril · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594832/public",
-   "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 109900,
-   "descuento": 27,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594834",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio Rack Multiusos X 4 Para Barril · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594834/public",
-   "moneda": "COP",
-   "precio": 94900,
-   "precio_antes": 129900,
-   "descuento": 27,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:123138345",
+   "id": "falabella:147782969",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Accesorio para hamburguesa 4 puestos Multiusos Acero Inoxidable 30x14x15cm - · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/123138343/Accesorio-de-hamburguesa-4-puestos.",
-   "imagen": "https://media.falabella.com.co/falabellaCO/123138345_01/public",
+   "titulo": "Barril Asador Ahumador Mediano 28 Lbs Hasta 40 Personas Acero Inoxidable – · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/147782967/Barril-Mediano-de-28-Libras",
+   "imagen": "https://media.falabella.com.co/falabellaCO/147782969_01/public",
    "moneda": "COP",
-   "precio": 72900,
-   "precio_antes": 99990,
-   "descuento": 27,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:524511",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Mercury Pequeño 67X43 Cm · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/524511/public",
-   "moneda": "COP",
-   "precio": 609900,
-   "precio_antes": 829900,
+   "precio": 699900,
+   "precio_antes": 956600,
    "descuento": 27,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "homecenter:596288",
@@ -3660,43 +3462,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:705277",
-   "fuente": "Homecenter",
+   "id": "falabella:141128155",
+   "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Parrilla En Cruz Para Barril Jupiter Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705277/public",
+   "titulo": "AHUMADOR Y ASADOR GRANDE PREMIUM EN ACERO INOXIDABLE CON CAPACIDAD DE 40 LIBRAS - INGRILL · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/141128154/Ahumador-y-asador-barril-grande-premium-40-libras",
+   "imagen": "https://media.falabella.com.co/falabellaCO/141128155_01/public",
    "moneda": "COP",
-   "precio": 109900,
-   "precio_antes": 149900,
-   "descuento": 27,
+   "precio": 1399900,
+   "precio_antes": 1887900,
+   "descuento": 26,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:718439",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Rack Multiusos Mini Para Barril Asador Ahumador · In Grill",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/718439/public",
-   "moneda": "COP",
-   "precio": 54900,
-   "precio_antes": 74900,
-   "descuento": 27,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:152420252",
@@ -3711,190 +3495,100 @@
    "precio_antes": 45600,
    "descuento": 26,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:703110",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Jupiter Gigante 90x60 Cm · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/703110/public",
-   "moneda": "COP",
-   "precio": 1239900,
-   "precio_antes": 1674900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:524508",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Marte Mediano 77X56 Cm Manijas Teca · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/524508/public",
-   "moneda": "COP",
-   "precio": 769900,
-   "precio_antes": 1044900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:524513",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Marte Mediano 77X56 Cm · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/524513/public",
-   "moneda": "COP",
-   "precio": 739900,
-   "precio_antes": 994900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:524512",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Mercury 57x43 cm Manijas Teca · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/524512/public",
-   "moneda": "COP",
-   "precio": 649900,
-   "precio_antes": 874900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:524510",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Olympus Grande 87X64 Cm Manijas Teca · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/524510/public",
-   "moneda": "COP",
-   "precio": 1029900,
-   "precio_antes": 1384900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:524509",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable Olympus Grande 87X64 Cm · Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/524509/public",
-   "moneda": "COP",
-   "precio": 989900,
-   "precio_antes": 1334900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:159651580",
+   "id": "falabella:119405533",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Mega Combo Barril Asador Ahumador 60Lb Jumbo HumoManía 95 Persona Acero INOX. 114x66cm - Incluye 7 extras · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/159651579/combo-barril-asador-ahumador-60lb-humomania-95-persona-acero-inox-114x66cm-incluye-7-extras",
-   "imagen": "https://media.falabella.com.co/falabellaCO/159651580_01/public",
+   "titulo": "Barril Asador Acero Inoxidable Con Bandejas Laterales 72x34 cm · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119405529/barril-asador-acero-inoxidable-con-bandejas-laterales-72x34-cm",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594826_01/public",
    "moneda": "COP",
-   "precio": 949900,
-   "precio_antes": 1289900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": "Con tarjeta CMR: $934.900",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:705252",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Parrilla Inferior Para Barril Jupiter Volcano",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/705252/public",
-   "moneda": "COP",
-   "precio": 129900,
-   "precio_antes": 174900,
+   "precio": 999900,
+   "precio_antes": 1349900,
    "descuento": 26,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:140562768",
+   "id": "homecenter:594826",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Acero Inoxidable Con Bandejas Laterales 72x34 cm · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594826/public",
+   "moneda": "COP",
+   "precio": 999900,
+   "precio_antes": 1349900,
+   "descuento": 26,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:147783408",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Canastilla Multiusos Pequeña Para Barril · VOLCANO",
-   "url": "https://www.falabella.com.co/falabella-co/product/140562767/Canastilla-Multiusos-Pequena-Para-Barril-Volcano",
-   "imagen": "https://media.falabella.com.co/sodimacCO/661255_01/public",
+   "titulo": "Barril Asador Ahumador 12 Lbs 18 Personas Acero Inoxidable 65x49cm Hasta - Kit de inicio completo · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/147783407/Barril-Pequeno-de-12-Lb",
+   "imagen": "https://media.falabella.com.co/falabellaCO/147783408_01/public",
    "moneda": "COP",
-   "precio": 59900,
-   "precio_antes": 79900,
+   "precio": 589900,
+   "precio_antes": 799900,
+   "descuento": 26,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-30T21:44:13-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:161183194",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Combo Barril Asador Grande Vikingo 38 Libras Acero inoxidable 35 personas · VIKINGO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/161183193/combo-barril-asador-grande-vikingo-38-libras-acero-inoxidable-35-personas",
+   "imagen": "https://media.falabella.com.co/falabellaCO/161183194_01/public",
+   "moneda": "COP",
+   "precio": 849900,
+   "precio_antes": 1145000,
+   "descuento": 26,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:151360678",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador 10 libras Acero inoxidable Octagonal · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/151360677/barril-asador-10-libras-acero-inoxidable-octagonal",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151360678_01/public",
+   "moneda": "COP",
+   "precio": 439900,
+   "precio_antes": 589000,
    "descuento": 25,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:641880",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Delantal - Negro · Weber",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/641880/public",
-   "moneda": "COP",
-   "precio": 89900,
-   "precio_antes": 119900,
-   "descuento": 25,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:158727429",
@@ -3912,25 +3606,43 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:883331155",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Tabla de Cortar 40x31 cm con Afilador · WURDEN",
-   "url": "https://www.falabella.com.co/falabella-co/product/883331155/Tabla-de-Cortar-40x31-cm-Negra-Black-Wurden",
-   "imagen": "https://media.falabella.com.co/falabellaCO/883331155_01/public",
+   "id": "humo:15652991697175",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Nuevo 4 Pack Humo Grasas - La mejor grasa para asar",
+   "url": "https://www.humobarriles.com/products/nuevo-4-pack-humo-grasas-la-mejor-grasa-para-asar",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/portada_combo_grasas.webp?v=1797280550",
    "moneda": "COP",
-   "precio": 74990,
-   "precio_antes": 99990,
+   "precio": 89900,
+   "precio_antes": 119900,
    "descuento": 25,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "humo:8214431662359",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Accesorio Choricera — Pequeña",
+   "url": "https://www.humobarriles.com/products/accesorio-choricera-grande",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/CHORICERAPEQ_a537157f-cf1a-4a5c-8aa5-43414633cc49.webp?v=1783393586",
+   "moneda": "COP",
+   "precio": 59900,
+   "precio_antes": 78900,
+   "descuento": 24,
+   "cupon": null,
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:142996596",
@@ -3948,7 +3660,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:158307020",
@@ -3966,7 +3678,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:158263184",
@@ -3984,25 +3696,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:152414956",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
+   "id": "steakbeer:7704498733152",
+   "fuente": "Steak and Beer",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Barril Asador y Ahumador Mediano Vikingo 28 Libras Acero inoxidable 25 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152414955/barril-asador-mediano-vikingo-28-libras-acero-inoxidable",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152414956_01/public",
+   "titulo": "Barril Asador Tamaño Pequeño 15 Libras - Línea INOX",
+   "url": "https://barrilessteakandbeer.com/products/barril-asador-tamano-pequeno-12-libras-linea-inox",
+   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/WhatsApp_Image_2026-11-24_at_1.11.33_PM_2.jpg?v=1795545517",
    "moneda": "COP",
-   "precio": 469900,
-   "precio_antes": 620000,
+   "precio": 503910,
+   "precio_antes": 659900,
    "descuento": 24,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:142996053",
@@ -4020,7 +3732,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143061717",
@@ -4038,7 +3750,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T14:26:26-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143043395",
@@ -4056,7 +3768,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143043103",
@@ -4074,7 +3786,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143059045",
@@ -4092,7 +3804,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143058748",
@@ -4110,7 +3822,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7746383904864",
@@ -4128,7 +3840,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143033371",
@@ -4146,7 +3858,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143033108",
@@ -4164,7 +3876,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143041691",
@@ -4182,7 +3894,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143032631",
@@ -4200,7 +3912,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:143032807",
@@ -4218,7 +3930,97 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:655265",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "2 Afiladores de Cuchillos/Tijeras/Herramientas en Tungsteno · Chef Master",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/655265/public",
+   "moneda": "COP",
+   "precio": 114900,
+   "precio_antes": 149900,
+   "descuento": 23,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:119404237",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "ganchos",
+   "titulo": "Accesorio Kit Ganchos X6 Para Asador De Barril · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/119404235/accesorio-kit-ganchos-x6-para-asador-de-barril",
+   "imagen": "https://media.falabella.com.co/sodimacCO/594837_01/public",
+   "moneda": "COP",
+   "precio": 22900,
+   "precio_antes": 29900,
+   "descuento": 23,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594837",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "ganchos",
+   "titulo": "Accesorio Kit Ganchos X6 Para Asador De Barril · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594837/public",
+   "moneda": "COP",
+   "precio": 22900,
+   "precio_antes": 29900,
+   "descuento": 23,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:594839",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Accesorio Kit Pinchos X 4 Para Asador De Barril · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/594839/public",
+   "moneda": "COP",
+   "precio": 22900,
+   "precio_antes": 29900,
+   "descuento": 23,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:718441",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Espina De Pescado Mini Para Barril Asador Ahumador · In Grill",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/718441/public",
+   "moneda": "COP",
+   "precio": 26900,
+   "precio_antes": 34900,
+   "descuento": 23,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:10531670950167",
@@ -4236,79 +4038,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:119415412",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Accesorio Gancho Espina De Pescado Para Barril · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/119415410/Accesorio-Gancho-Espina-De-Pescado-Para-Barril",
-   "imagen": "https://media.falabella.com.co/sodimacCO/594835_01/public",
-   "moneda": "COP",
-   "precio": 34900,
-   "precio_antes": 44900,
-   "descuento": 22,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:594835",
+   "id": "homecenter:547012",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Accesorio Gancho Espina De Pescado Para Barril · In Grill",
+   "producto": "afilador",
+   "titulo": "Afilador prof cuchillos+exprimidor naran/limon · Chef Master",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/594835/public",
+   "imagen": "https://media.falabella.com/sodimacCO/547012/public",
    "moneda": "COP",
-   "precio": 34900,
-   "precio_antes": 44900,
-   "descuento": 22,
+   "precio": 109900,
+   "precio_antes": 139900,
+   "descuento": 21,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152084600",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril asador Accesorio vaporera · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152084599/accesorio-vaporera-para-barril-asador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152084600_01/public",
-   "moneda": "COP",
-   "precio": 69900,
-   "precio_antes": 90000,
-   "descuento": 22,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152211491",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Ahumador Asador 28 Lbs 40 Personas INOX. 75x60cm + Carbón Premium 2Kg Kit Completo · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152211490/barril-mediano-28-lb-carbon-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152211491_01/public",
-   "moneda": "COP",
-   "precio": 639900,
-   "precio_antes": 809900,
-   "descuento": 21,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:142995833",
@@ -4326,169 +4074,79 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:120443716",
-   "fuente": "Falabella",
+   "id": "amazon:B0DHCTZFK7",
+   "fuente": "Amazon",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Asador tipo Barril Grande Premium 80 cm X 45 cm · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/120443715/Asador-tipo-Barril-Grande-Premium-80-cm-X-45-cm",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120443716_01/public",
-   "moneda": "COP",
-   "precio": 767900,
-   "precio_antes": 959900,
-   "descuento": 20,
+   "producto": "guantes",
+   "titulo": "TempPro 932°F Heat Resistant BBQ Gloves, 14\" Waterproof Oven & Grill Gloves",
+   "url": "https://www.amazon.com/dp/B0DHCTZFK7",
+   "imagen": "https://m.media-amazon.com/images/I/81XbPi3vB2L._AC_UY218_.jpg",
+   "moneda": "USD",
+   "precio": 18.99,
+   "precio_antes": 23.99,
+   "descuento": 21,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "temporada": "Tiempo limitado",
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:448132",
+   "id": "homecenter:594828",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 304 Quirúrgico Grande 80x45 Cm · Steak And Beer",
+   "titulo": "Accesorio Garfio Premium Para Asador De Barril · In Grill",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/448132/public",
+   "imagen": "https://media.falabella.com/sodimacCO/594828/public",
    "moneda": "COP",
-   "precio": 767900,
-   "precio_antes": 959900,
+   "precio": 43900,
+   "precio_antes": 54900,
    "descuento": 20,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:647204",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
+   "id": "humo:8212667433239",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 430 Grande Eco 80x45 Cm · Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/647204/public",
+   "titulo": "Accesorio para Pollo",
+   "url": "https://www.humobarriles.com/products/accesorio-pollo",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/ACCESORIO_POLLO.webp?v=1783393312",
    "moneda": "COP",
-   "precio": 607900,
-   "precio_antes": 759900,
+   "precio": 99900,
+   "precio_antes": 125590,
    "descuento": 20,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:647203",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 430 Mediano Eco 65x40 Cm · Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/647203/public",
-   "moneda": "COP",
-   "precio": 527900,
-   "precio_antes": 659900,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:120458312",
+   "id": "falabella:161184767",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Mediano Premium 68 cm X 40 cm · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/120458311/Barril-Asador-Mediano-Premium-68-cm-X-40-cm",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120458312_01/public",
-   "moneda": "COP",
-   "precio": 687900,
-   "precio_antes": 859900,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152211152",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Carbón Vegetal Premium 2 Kg Para Ahumador y Asador Parrilla – · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152211151/carbon-vegetal-2kg-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152211152_01/public",
+   "producto": "afilador",
+   "titulo": "Afilador de cuchillo Rojo · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/161184766/afilador-de-cuchillo-rojo",
+   "imagen": "https://media.falabella.com.co/falabellaCO/161184767_01/public",
    "moneda": "COP",
    "precio": 39900,
    "precio_antes": 49900,
    "descuento": 20,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": "Navidad",
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:123082898",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Choricera Acero Inoxidable 27x8cm Para Barril Ahumador Asador · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/123082894/Choricera-pequena-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/123082898_01/public",
-   "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 99900,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:150954348",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Combo Barril Asador Ahumador 28 Lb 40 Personas INOX. 75x60 cm + Carbón Premium 2Kg + Pimienta 50gr · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/150954347/combo-barril-28-libras-humof",
-   "imagen": "https://media.falabella.com.co/falabellaCO/150954348_01/public",
-   "moneda": "COP",
-   "precio": 659900,
-   "precio_antes": 829900,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:135416355",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Combo Especial Barril Asador/Ahumador 28Lb 40 Personas INOX 74x52cm - Pack Parrillero Completo · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/135416354/Combo-Barril-28-Libras-+-Acc.-Base-+-Choricera-+-Acc.-Multiusos-+-Acc.-Pollo-+-Carbon-Premium",
-   "imagen": "https://media.falabella.com.co/falabellaCO/135416355_01/public",
-   "moneda": "COP",
-   "precio": 799900,
-   "precio_antes": 999990,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:152211239",
@@ -4499,194 +4157,266 @@
    "url": "https://www.falabella.com.co/falabella-co/product/152211238/combo-x-3-carbon-vegetal-2kg-humo-barriles",
    "imagen": "https://media.falabella.com.co/falabellaCO/152211239_01/public",
    "moneda": "COP",
-   "precio": 119900,
+   "precio": 119800,
    "precio_antes": 149900,
    "descuento": 20,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:123076074",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
+   "id": "steakbeer:15470002110560",
+   "fuente": "Steak and Beer",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Garra De Oso Accesorio Para Asados Acero Inoxidable 9x10x12cm · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/123076073/Garra-de-oso-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/123076074_01/public",
+   "titulo": "MESA PICNIC + ESTUFA",
+   "url": "https://barrilessteakandbeer.com/products/mesa-picnic-estufa",
+   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/WhatsAppImage2026-12-01at10.58.44AM_3.jpg?v=1796140899",
    "moneda": "COP",
-   "precio": 119900,
-   "precio_antes": 149900,
+   "precio": 399900,
+   "precio_antes": 499900,
    "descuento": 20,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:123154521",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Kit Ganchos X 5 Grande ideal para Barriles ahumadores de 60 LB · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/123154520/Kit-de-ganchos-x-10-para-barriles-ahumadores.",
-   "imagen": "https://media.falabella.com.co/falabellaCO/123154521_01/public",
+   "id": "humo:10298134003991",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Parrilla Abatible — Para 8 Lb",
+   "url": "https://www.humobarriles.com/products/accesorio-parrilla-abatible",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/freepik_necesito-que-cambies-el-e_2876979715.webp?v=1783383293",
    "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 99990,
+   "precio": 56900,
+   "precio_antes": 70900,
    "descuento": 20,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:152075080",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Kit Ganchos X 5 Mediano ideal para Barriles ahumadores de 12-28-38 LBS · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152075078/kit-ganchos-x-5-mediano-ideal-para-barriles-ahumadores-de-12-28-38-lbs-humo-barriles-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152075080_01/public",
-   "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 99990,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:152075640",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Kit Ganchos X 5 Pequeño ideal para Barriles ahumadores de 8 LBS · HUMO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152075639/kit-ganchos-x-5-pequeno-ideal-para-barriles-ahumadores-de-8-lbs-humo-barriles",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152075640_01/public",
-   "moneda": "COP",
-   "precio": 79900,
-   "precio_antes": 99990,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:718440",
+   "id": "homecenter:718439",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Kit Pinchos Mini Para Barril Asador Ahumador · In Grill",
+   "titulo": "Rack Multiusos Mini Para Barril Asador Ahumador · In Grill",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/718440/public",
+   "imagen": "https://media.falabella.com/sodimacCO/718439/public",
    "moneda": "COP",
-   "precio": 19900,
-   "precio_antes": 24900,
+   "precio": 59900,
+   "precio_antes": 74900,
    "descuento": 20,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:448136",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Rack Para Costillas Para Asador Tipo Barril 42 Cm · Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/448136/public",
-   "moneda": "COP",
-   "precio": 95900,
-   "precio_antes": 119900,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:883824523",
-   "fuente": "Falabella",
+   "id": "amazon:B01L8MUHIS",
+   "fuente": "Amazon",
    "tipo_fuente": "tienda",
    "producto": "afilador",
-   "titulo": "Set 3 Accesorios Parrilla (Cuchillo + Afilador + Pinza) Acero Inoxidable Grill · WURDEN",
-   "url": "https://www.falabella.com.co/falabella-co/product/883824523/set-x3-cuchillo-afilador-y-pinzas",
-   "imagen": "https://media.falabella.com.co/falabellaCO/883824523_005/public",
-   "moneda": "COP",
-   "precio": 119990,
-   "precio_antes": 149990,
+   "titulo": "SHARPAL 101N 6-in-1 Pocket Knife Sharpener & Survival Tool",
+   "url": "https://www.amazon.com/dp/B01L8MUHIS",
+   "imagen": "https://m.media-amazon.com/images/I/71xgBDwsHvL._AC_UL320_.jpg",
+   "moneda": "USD",
+   "precio": 11.99,
+   "precio_antes": 14.99,
    "descuento": 20,
    "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "temporada": null,
+   "nota": "Confirma en la página que envía a Colombia",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:883663033",
+   "id": "humo:10310475874583",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Tapa de Barril — 8 Lb",
+   "url": "https://www.humobarriles.com/products/tapa-de-barril",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/magnific_quita-la-parrilla-de-la-i_2918262457.webp?v=1783383153",
+   "moneda": "COP",
+   "precio": 76900,
+   "precio_antes": 96000,
+   "descuento": 20,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "humo:10298156417303",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Termómetro Desmontable",
+   "url": "https://www.humobarriles.com/products/accesorio-termometro",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/Term_metro.webp?v=1783383223",
+   "moneda": "COP",
+   "precio": 29000,
+   "precio_antes": 36400,
+   "descuento": 20,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:120766199",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Tabla de Cortar en Madera 40x26 cm con Afilador · WURDEN",
-   "url": "https://www.falabella.com.co/falabella-co/product/883663033/tabla-de-cortar-madera-40x26",
-   "imagen": "https://media.falabella.com.co/falabellaCO/883663033_005/public",
-   "moneda": "COP",
-   "precio": 39990,
-   "precio_antes": 49990,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:448145",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Torre Multiusos 4 Niveles Para Asador Tipo Barril 48 Cm · Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/448145/public",
+   "titulo": "Barril Asador Ahumador InGrill Basik Mini para 15 Personas · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/120766190/Barril-Asador-y-Ahumador-mini-basik-6-a-8-Libras.",
+   "imagen": "https://media.falabella.com.co/falabellaCO/120766199_01/public",
    "moneda": "COP",
-   "precio": 95900,
-   "precio_antes": 119900,
-   "descuento": 20,
+   "precio": 299900,
+   "precio_antes": 369900,
+   "descuento": 19,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:448139",
+   "id": "homecenter:3106087",
    "fuente": "Homecenter",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Torre Para Chorizos 5 Niveles Para Asador Tipo Barril 34 Cm · Steak And Beer",
+   "titulo": "Barril Asador Mediano 50 cm Power Mr Beef",
    "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/448139/public",
+   "imagen": "https://media.falabella.com/sodimacCO/3106087/public",
    "moneda": "COP",
-   "precio": 95900,
-   "precio_antes": 119900,
-   "descuento": 20,
+   "precio": 459900,
+   "precio_antes": 569900,
+   "descuento": 19,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:159026565",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Barril Asador Mediano 50 cm Power · MR BEEF",
+   "url": "https://www.falabella.com.co/falabella-co/product/159026563/barril-asador-mediano-50-cm-power-mr-beef",
+   "imagen": "https://media.falabella.com.co/sodimacCO/3106087_01/public",
+   "moneda": "COP",
+   "precio": 459900,
+   "precio_antes": 569900,
+   "descuento": 19,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "humo:10310625624343",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Fondo de Barril — 8 Lb",
+   "url": "https://www.humobarriles.com/products/base-de-barril",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/magnific_cambia-la-tapa-de-barril-_2920003153.webp?v=1783381965",
+   "moneda": "COP",
+   "precio": 64900,
+   "precio_antes": 79900,
+   "descuento": 19,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:119176618",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "guantes",
+   "titulo": "Guantes de seguridad FIDIO HV PVC Térmico Talla Única · KIM",
+   "url": "https://www.falabella.com.co/falabella-co/product/119176616/Guantes-de-seguridad-FIDIO-HV-PVC-Termico-Talla-Unica",
+   "imagen": "https://media.falabella.com.co/sodimacCO/358995_1/public",
+   "moneda": "COP",
+   "precio": 34900,
+   "precio_antes": 42900,
+   "descuento": 19,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:358995",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "guantes",
+   "titulo": "Guantes de seguridad FIDIO HV PVC Térmico Talla Única · Kim",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/358995/public",
+   "moneda": "COP",
+   "precio": 34900,
+   "precio_antes": 42900,
+   "descuento": 19,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:141129782",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "KIT AHUMADOR MINI BASIK FORRO MINI RACK MULTIUSOS KIT PINCHOS X4UND ESPINA DE PESCADO · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/141129781/Kit-Barril-Ahumador-Mini-+-Forro-+-Rack-+-4-Pinchos-+-Espina-Pescado",
+   "imagen": "https://media.falabella.com.co/falabellaCO/141129782_01/public",
+   "moneda": "COP",
+   "precio": 489900,
+   "precio_antes": 602900,
+   "descuento": 19,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:140134890",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "Asador A Carbón Bbq Portable Parrilla Barril Grill NO GENERICO · SKY",
+   "url": "https://www.falabella.com.co/falabella-co/product/140134889/Asador-A-Carbon-Bbq-Portable-Parrilla-Barril-Grill-NO-GENERICO",
+   "imagen": "https://media.falabella.com.co/falabellaCO/140134890_01/public",
+   "moneda": "COP",
+   "precio": 239000,
+   "precio_antes": 290000,
+   "descuento": 18,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:151360036",
@@ -4704,7 +4434,79 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:119164985",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "guantes",
+   "titulo": "Guantes de seguridad FAVONIO HV PVC Térmico Talla Única · KIM",
+   "url": "https://www.falabella.com.co/falabella-co/product/119164979/Guantes-de-seguridad-FAVONIO-HV-PVC-Termico-Talla-Unica",
+   "imagen": "https://media.falabella.com.co/sodimacCO/358996_1/public",
+   "moneda": "COP",
+   "precio": 46900,
+   "precio_antes": 56900,
+   "descuento": 18,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "homecenter:358996",
+   "fuente": "Homecenter",
+   "tipo_fuente": "tienda",
+   "producto": "guantes",
+   "titulo": "Guantes de seguridad FAVONIO HV PVC Térmico Talla Única · Kim",
+   "url": "",
+   "imagen": "https://media.falabella.com/sodimacCO/358996/public",
+   "moneda": "COP",
+   "precio": 46900,
+   "precio_antes": 56900,
+   "descuento": 18,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "humo:10059069948183",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "Accesorio Multiusos — 3 Puestos",
+   "url": "https://www.humobarriles.com/products/accesorio-multiusos-de-5-puestos",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/MULTIUSOS5P.webp?v=1783394725",
+   "moneda": "COP",
+   "precio": 69900,
+   "precio_antes": 84190,
+   "descuento": 17,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "steakbeer:7746378956896",
+   "fuente": "Steak and Beer",
+   "tipo_fuente": "proveedor",
+   "producto": "barril",
+   "titulo": "COOK FIRE GRANDE",
+   "url": "https://barrilessteakandbeer.com/products/cook-fire-grande",
+   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/firecook3_76fdfe85-4547-4016-86e7-9c70513f4ca1.png?v=1783474288",
+   "moneda": "COP",
+   "precio": 490000,
+   "precio_antes": 589900,
+   "descuento": 17,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:15458442313824",
@@ -4722,7 +4524,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313051668576",
@@ -4740,7 +4542,43 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:151516276",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "COMBO AHUMADOR HASTA 15 PERSONAS EN ACERO INOXIDABLE - INGRILL · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/151516275/combo-ahumador-mini-basik-8-libras-en-acero-inoxidable-ingrill",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151516276_01/public",
+   "moneda": "COP",
+   "precio": 399900,
+   "precio_antes": 476900,
+   "descuento": 16,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
+  },
+  {
+   "id": "falabella:141130001",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "barril",
+   "titulo": "AHUMADOR Y ASADOR DE BARRIL MEDIANO BASIK HASTA 40 PERSONAS - INGRILL · IN GRILL",
+   "url": "https://www.falabella.com.co/falabella-co/product/141130000/Ahumador-y-asador-de-barril-mediano-Basik-20-Libras",
+   "imagen": "https://media.falabella.com.co/falabellaCO/141130001_01/public",
+   "moneda": "COP",
+   "precio": 569900,
+   "precio_antes": 669900,
+   "descuento": 15,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-11-29T09:52:38-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:8300397854999",
@@ -4758,7 +4596,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:120846332",
@@ -4773,64 +4611,28 @@
    "precio_antes": 659900,
    "descuento": 15,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:158308272",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
+   "id": "humo:8214429270295",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Barril Ahumador Mini Acero Inoxidable 8 Lb - 6 personas · CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/158308254/ahumador-mini-acero-inoxidable-430",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158308272_01/public",
+   "titulo": "Accesorio Garra de Oso",
+   "url": "https://www.humobarriles.com/products/accesorio-garra-de-oso",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/magnific_quiero-que-le-coloques-el_2949422055.webp?v=1783393409",
    "moneda": "COP",
-   "precio": 247900,
-   "precio_antes": 290000,
-   "descuento": 15,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Con tarjeta CMR: $240.900",
-   "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:3075821",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Combo Barril Asador Grande Vikingo Con Termómetro 62x71 cm 18 kg Acero Inoxidable Incluye Forro · Vikingo Barriles",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/3075821/public",
-   "moneda": "COP",
-   "precio": 979900,
-   "precio_antes": 1149900,
-   "descuento": 15,
+   "precio": 119900,
+   "precio_antes": 139900,
+   "descuento": 14,
    "cupon": null,
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:3075820",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Combo Barril Asador Mediano Vikingo Con Termómetro 56x69 cm 12 kg Acero Inoxidable Incluye Forro · Vikingo Barriles",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/3075820/public",
-   "moneda": "COP",
-   "precio": 849900,
-   "precio_antes": 999900,
-   "descuento": 15,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:133626156",
@@ -4845,82 +4647,28 @@
    "precio_antes": 15000,
    "descuento": 14,
    "cupon": null,
-   "temporada": null,
+   "temporada": "Navidad",
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "homecenter:448131",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
+   "id": "humo:10292323352855",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 304 Quirúrgico Mediano 68x40 Cm · Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/448131/public",
+   "titulo": "Carbonera — 08 Lb",
+   "url": "https://www.humobarriles.com/products/carbonera-para-barril",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/CARBONERA.webp?v=1783383398",
    "moneda": "COP",
-   "precio": 739900,
-   "precio_antes": 859900,
+   "precio": 62900,
+   "precio_antes": 72900,
    "descuento": 14,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:448130",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 304 Quirúrgico Pequeño 56x36 Cm · Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/448130/public",
-   "moneda": "COP",
-   "precio": 649900,
-   "precio_antes": 759900,
-   "descuento": 14,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:647205",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 430 Pequeño Eco 56x36cm Steak And Beer",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/647205/public",
-   "moneda": "COP",
-   "precio": 479900,
-   "precio_antes": 559900,
-   "descuento": 14,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:687066",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 60x40 cm · Itaho",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/687066/public",
-   "moneda": "COP",
-   "precio": 624900,
-   "precio_antes": 724900,
-   "descuento": 14,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:10313050620000",
@@ -4938,61 +4686,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:126930947",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
+   "id": "humo:15653081743639",
+   "fuente": "Humo Barriles",
+   "tipo_fuente": "proveedor",
    "producto": "barril",
-   "titulo": "2.5 KG Carbon Para Apartamentos Poco Humo Barril Patio Asado Bbq 1a · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/126930946/Carbon-Para-Apartamentos-Poco-Humo-Barril-Patio-Asado-Bbq-1a",
-   "imagen": "https://media.falabella.com.co/falabellaCO/126930947_01/public",
+   "titulo": "2. COMBO Humo Disco Asador + Grasa de Cerdo Sabor Clásico + RIP Grasa Desengrasante Gratis!",
+   "url": "https://www.humobarriles.com/products/combo-disco-asador-para-barril-grasa-de-cerdo-sabor-clasico-rip-grasa-desengrasante-gratis",
+   "imagen": "https://cdn.shopify.com/s/files/1/0734/1473/8199/files/Combo_Humo_Disco_con_Grasa_Cl_sica_y_RIP_Grasa.webp?v=1797282559",
    "moneda": "COP",
-   "precio": 34900,
-   "precio_antes": 39900,
+   "precio": 349900,
+   "precio_antes": 399900,
    "descuento": 13,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:122276762",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Chaira Afilador Cuchillo Antibacteriano 12 PuLG · TRAMONTINA",
-   "url": "https://www.falabella.com.co/falabella-co/product/122276761/Chaira-Tramontina-Afilador-Cuchillo-Antibacteriano-12-PuLG",
-   "imagen": "https://media.falabella.com.co/falabellaCO/122276762_01/public",
-   "moneda": "COP",
-   "precio": 106900,
-   "precio_antes": 123000,
-   "descuento": 13,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:73611913",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Cuchillos Neverdull set 7 piezas con afilador · NINJA",
-   "url": "https://www.falabella.com.co/falabella-co/product/73611913/ec-taco-cuchillos-7-ninja-afilador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/73611913_01/public",
-   "moneda": "COP",
-   "precio": 449900,
-   "precio_antes": 519990,
-   "descuento": 13,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "humo:8624796139799",
@@ -5010,43 +4722,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:120458334",
+   "id": "falabella:140163308",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Barril Pequeño Premium 56 cm X 36 cm Incluye accesorios · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/120458333/Barril-Pequeno-Premium-56-cm-X-36-cm-Incluye-accesorios",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120458334_01/public",
+   "titulo": "Asador A Carbón Bbq Portable Camping Parrilla Barril Grill · SKY",
+   "url": "https://www.falabella.com.co/falabella-co/product/140163307/Asador-A-Carbon-Bbq-Portable-Camping-Parrilla-Barril-Grill",
+   "imagen": "https://media.falabella.com.co/falabellaCO/140163308_01/public",
    "moneda": "COP",
-   "precio": 759900,
-   "precio_antes": 859900,
-   "descuento": 12,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:687067",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 75x50 cm · Itaho",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/687067/public",
-   "moneda": "COP",
-   "precio": 924900,
-   "precio_antes": 1034900,
+   "precio": 239000,
+   "precio_antes": 270000,
    "descuento": 11,
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:159961802",
@@ -5064,61 +4758,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:121682458",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Ahumador Smokey Mountain 18 PLG Negro · WEBER",
-   "url": "https://www.falabella.com.co/falabella-co/product/121682457/Ahumador-Smokey-Mountain-18-PLG-Negro-WEBER",
-   "imagen": "https://media.falabella.com.co/falabellaCO/121682458_01/public",
-   "moneda": "COP",
-   "precio": 2601000,
-   "precio_antes": 2890000,
-   "descuento": 10,
-   "cupon": null,
-   "temporada": "Black Friday",
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "homecenter:800044",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 430 Mini Ultra Eco 29,5x43x 30 cm Capacidad de 4-6 Libras Karson",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/800044/public",
-   "moneda": "COP",
-   "precio": 179900,
-   "precio_antes": 199900,
-   "descuento": 10,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "falabella:146745471",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Acero Inoxidable 430 Mini Ultra Eco 29,5x43x 30 cm Capacidad de 4-6 Libras · KARSON",
-   "url": "https://www.falabella.com.co/falabella-co/product/146745470/barril-asador-acero-inoxidable-430-mini-ultra-eco-karson-capacidad-de-4-6-libras",
-   "imagen": "https://media.falabella.com.co/sodimacCO/800044_01/public",
-   "moneda": "COP",
-   "precio": 179900,
-   "precio_antes": 199900,
-   "descuento": 10,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704498274400",
@@ -5136,7 +4776,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704498405472",
@@ -5154,7 +4794,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704498208864",
@@ -5172,7 +4812,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704499028064",
@@ -5190,7 +4830,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704498929760",
@@ -5208,7 +4848,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704498569312",
@@ -5226,25 +4866,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "steakbeer:7704498733152",
-   "fuente": "Steak and Beer",
-   "tipo_fuente": "proveedor",
-   "producto": "barril",
-   "titulo": "Barril Asador Tamaño Pequeño 15 Libras - Línea INOX",
-   "url": "https://barrilessteakandbeer.com/products/barril-asador-tamano-pequeno-12-libras-linea-inox",
-   "imagen": "https://cdn.shopify.com/s/files/1/0667/6466/9024/files/WhatsApp_Image_2026-11-24_at_1.13.24_PM.jpg?v=1795545517",
-   "moneda": "COP",
-   "precio": 503910,
-   "precio_antes": 559900,
-   "descuento": 10,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "steakbeer:7704498110560",
@@ -5262,43 +4884,43 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:128899442",
+   "id": "falabella:150954348",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Combo Asador tipo Barril Grande Premium 80 cm X 45 cm Acero 304 · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/128899441/Combo-Asador-tipo-Barril-Grande-Premium-80-cm-X-45-cm-Acero-304",
-   "imagen": "https://media.falabella.com.co/falabellaCO/128899442_01/public",
+   "titulo": "Combo Barril Asador Ahumador 28 Lb 40 Personas INOX. 75x60 cm + Carbón Premium 2Kg + Pimienta 50gr · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/150954347/combo-barril-28-libras-humof",
+   "imagen": "https://media.falabella.com.co/falabellaCO/150954348_01/public",
    "moneda": "COP",
-   "precio": 1149900,
-   "precio_antes": 1279900,
+   "precio": 749900,
+   "precio_antes": 829900,
    "descuento": 10,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:128899248",
+   "id": "falabella:123076074",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "barril",
-   "titulo": "Combo Barril Mediano Premium 68 cm X 40 cm Acero 304 · STEAK AND BEER",
-   "url": "https://www.falabella.com.co/falabella-co/product/128899245/Combo-Barril-Mediano-Premium-68-cm-X-40-cm-Acero-304",
-   "imagen": "https://media.falabella.com.co/falabellaCO/128899248_01/public",
+   "titulo": "Garra De Oso Accesorio Para Asados Acero Inoxidable 9x10x12cm · HUMO BARRILES",
+   "url": "https://www.falabella.com.co/falabella-co/product/123076073/Garra-de-oso-para-barril-ahumador",
+   "imagen": "https://media.falabella.com.co/falabellaCO/123076074_01/public",
    "moneda": "COP",
-   "precio": 1039000,
-   "precio_antes": 1149900,
+   "precio": 134900,
+   "precio_antes": 149900,
    "descuento": 10,
    "cupon": null,
-   "temporada": "Black Friday",
+   "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
    "id": "falabella:151863477",
@@ -5316,16 +4938,16 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "falabella:151446191",
+   "id": "falabella:151446194",
    "fuente": "Falabella",
    "tipo_fuente": "tienda",
    "producto": "guantes",
    "titulo": "Guantes 100% Impermeable Negro Térmicos Tres capas palma antideslizante · GENERICO",
    "url": "https://www.falabella.com.co/falabella-co/product/151446190/guantes-100-impermeable-negro-termicos-tres-capas-palma-antideslizante",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151446191_01/public",
+   "imagen": "https://media.falabella.com.co/falabellaCO/151446194_01/public",
    "moneda": "COP",
    "precio": 89900,
    "precio_antes": 99900,
@@ -5333,104 +4955,64 @@
    "cupon": null,
    "temporada": null,
    "nota": null,
-   "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   },
   {
-   "id": "tg:DescuentosTech/54971",
+   "id": "tg:DescuentosTech/55940",
    "fuente": "Telegram · DescuentosTech",
    "tipo_fuente": "telegram",
    "producto": "barril",
-   "titulo": "BARRIL ASADOR AHUMADOR IN GRILL HASTA 15 PERSONAS MINI",
-   "url": "https://joylink.io/4sveV0V",
-   "imagen": "https://cdn1.telesco.pe/file/tQ-9MRLrj9yXtvzmyeU9lXLmS1YjAYC9lu_ylY4xQBsHRzp1n_HfSxRFjcgZ8AzJOPfYl8dWlE1ebKNVm3G78yUOjKIyLz2WZipC4Ken-EiNcuQdde5K33N0X8UYQGwUrx4pAZI-TjLbF2qxw6e8lbUp3z9vbgynjeV_OQ7-yIZ1vMH8kOnXZgTaLUIJ6RqdcZCGSwFXO8h2WvGorWdGu3OfriquMwQlgOf9pRyXka0PQk6KhLmjUrUm7Adcwgpa4emZ15nPqVNHUzpsvyV_HqOpWOPBCi-WirH4NWBJ3i8LGpZab-CIB_eokXI_PXq--GheOwEyaiEzzXQP6LoCmQ.jpg",
+   "titulo": "Nos comparte la lllegada del BARRIL ASADOR AHUMADOR IN GRILL HASTA 15 PERSONAS MINI por $160.000 de mercadolibre que compartimos hace unos días! 🔥",
+   "url": "https://t.me/DescuentosTech/55940",
+   "imagen": "https://cdn1.telesco.pe/file/VQJCscoicnYw6DzD4PwJDVc2RW3bKNIuO7_HbxkLXCrpUvPhqD7JgTm2wm9aoIh6TTKpgkXF8GSkpmZY3LXI2KGONM-3XbGLUY1c9KtxMCGtHr2IP6l6DZwzjkx-NeC0gIeojZX58l05ZRl-C7bzhcnh1G6E8JCYFH5niYUqCqRjs2LBOzXikFvfa3yhQ5PXeTnbfrq-pv0q_31jnUHrWXVtW5d5AtHfDd7-KCFCYDv6J1oxzsZxhkYJgag-btcOZt5b-CD__7hgkHNWwViEpAl5Q7p0hE7MlxzGRufhvwr7PtOuxC2WaXE1Ew_wdsolellVIbvwsd29r4-lIU2UYg.jpg",
    "moneda": "COP",
-   "precio": 159900,
+   "precio": 160000,
    "precio_antes": null,
    "descuento": null,
    "cupon": null,
    "temporada": null,
-   "nota": "Publicada 2026-11-29 11:34 · Mercado Libre",
-   "link_post": "https://t.me/DescuentosTech/54971",
-   "ts": "2026-11-29T11:34:01-05:00",
-   "visto": "2026-11-29T14:26:26-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "tg:DescuentosHome/28831",
-   "fuente": "Telegram · DescuentosHome",
-   "tipo_fuente": "telegram",
-   "producto": "guantes",
-   "titulo": "Guantes de Horno Maison d'Hermine Algodón Resistentes Calor",
-   "url": "https://www.facebook.com/permalink.php?id=172360569291366&story_fbid=122245664324110292",
-   "imagen": "https://cdn1.telesco.pe/file/R2hphIX5o3PnT-HEVRD4b0ZsIZsXQnIp3Um2C9iGVFhpvitJxqJbszfIp-MOQkU6PJaDLL81y4DUZLL0ZY7lGVpX6KLlNZH0dh4CTY2dN90elZTkG0K5VtXEuu-zznfozDwpETGpt1iXM8CQ-1lkq8zFiKSyaDhROaH_iWfbig04GzW4zOW448W7E1ijx0IrJYeS9jQSDAXmSSgV1GAo0vWHzOjgziyvnmhdVa3U00Jp6wnCz18djz_IqNCqzZ2p9ra1Lh0dZBuWD98Gs2js1Ya-L7Im8P_ZN3dnu40FVxr3rC0Ktb6CYzb-6VPoRKklED0gTMfUFHOgLJQNP2unsQ.jpg",
-   "moneda": "USD",
-   "precio": 10,
-   "precio_antes": null,
-   "descuento": null,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Publicada 2026-11-24 16:18 · Amazon",
-   "link_post": "https://t.me/DescuentosHome/28831",
-   "ts": "2026-11-24T16:18:25-05:00",
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
-  },
-  {
-   "id": "tg:DescuentosHome/29315",
-   "fuente": "Telegram · DescuentosHome",
-   "tipo_fuente": "telegram",
-   "producto": "afilador",
-   "titulo": "HENKELIVING Juego 14 Piezas Acero Inoxidable Afilador Integrado",
-   "url": "https://www.facebook.com/permalink.php?id=172360569291366&story_fbid=122246327192110292",
-   "imagen": "https://cdn1.telesco.pe/file/Y8dBikV9dHHDbneJNkwSfpMGESJt1J94W0zmatlLw4PqQNDKkI67VLlJM2HRyvRNiJWztAJSYY8o6uay-Z1mebh9iDpGw1gc_UpsRH_6Q5DIUfmonw47ZpSkMsZYUgsfccaYXw1R2tqIFJmzJtGP2hpfpztq7XLbv9tPucUq3I41qL9WHPEp7L_3vmn9a8GGjf7XIiZzD86ZcXjtdneLIXFVernfJJoK_u1B3dnyCupUi2TI9E1g-CqYL4rOOolfVEQeqNO-mHIDHP3_NG52qxmeJh0Uyo3MGTEu5Hi1vjiAUAsT2xmi-rXjBlQhKs5LVT7BCB1rKL5U6sCFVhVk2g.jpg",
-   "moneda": "USD",
-   "precio": 24,
-   "precio_antes": null,
-   "descuento": null,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Publicada 2026-11-30 12:47 · Amazon",
-   "link_post": "https://t.me/DescuentosHome/29315",
-   "ts": "2026-11-30T12:47:17-05:00",
-   "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-11-30T21:44:13-05:00"
+   "nota": "Publicada 2026-12-11 13:56 · Otra",
+   "link_post": "https://t.me/DescuentosTech/55940",
+   "ts": "2026-12-11T13:56:34-05:00",
+   "visto": "2026-12-16T01:46:28-05:00",
+   "actualizado": "2026-12-16T01:46:28-05:00"
   }
  ],
  "fuentes": {
   "Humo Barriles": {
    "ok": true,
-   "leidos": 47,
-   "ofertas": 12,
-   "fecha": "2026-11-30T21:44:13-05:00",
+   "leidos": 43,
+   "ofertas": 23,
+   "fecha": "2026-12-16T01:46:28-05:00",
    "errores": []
   },
   "Steak and Beer": {
    "ok": true,
-   "leidos": 118,
-   "ofertas": 111,
-   "fecha": "2026-11-30T21:44:13-05:00",
+   "leidos": 120,
+   "ofertas": 112,
+   "fecha": "2026-12-16T01:46:28-05:00",
    "errores": []
   },
   "Falabella": {
    "ok": true,
-   "leidos": 251,
-   "ofertas": 109,
-   "fecha": "2026-11-30T21:44:13-05:00",
+   "leidos": 259,
+   "ofertas": 92,
+   "fecha": "2026-12-16T01:46:28-05:00",
    "errores": []
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
-   "ofertas": 64,
-   "fecha": "2026-11-30T21:44:13-05:00",
+   "ofertas": 37,
+   "fecha": "2026-12-16T01:46:28-05:00",
    "errores": []
   },
   "Éxito": {
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-30T21:44:13-05:00",
+   "fecha": "2026-12-16T01:46:28-05:00",
    "errores": [
     "afilador de cuchillos: HTTP 403 (posible bloqueo anti-bots)",
     "guantes para asar: HTTP 403 (posible bloqueo anti-bots)",
@@ -5445,7 +5027,7 @@
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-11-30T21:44:13-05:00",
+   "fecha": "2026-12-16T01:46:28-05:00",
    "errores": [
     "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
@@ -5457,17 +5039,11 @@
    ]
   },
   "Amazon": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
-   "fecha": "2026-11-30T21:44:13-05:00",
-   "errores": [
-    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
-    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
-    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
-    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
-    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
-   ]
+   "ok": true,
+   "leidos": 176,
+   "ofertas": 11,
+   "fecha": "2026-12-16T01:46:28-05:00",
+   "errores": []
   }
  },
  "tema_telegram": false

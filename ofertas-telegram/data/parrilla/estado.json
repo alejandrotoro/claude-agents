@@ -2,31 +2,31 @@
  "fuentes": {
   "Humo Barriles": {
    "ok": true,
-   "leidos": 47,
-   "ofertas": 12,
+   "leidos": 43,
+   "ofertas": 23,
    "errores": [],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "Steak and Beer": {
    "ok": true,
-   "leidos": 118,
-   "ofertas": 111,
+   "leidos": 120,
+   "ofertas": 112,
    "errores": [],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 251,
-   "ofertas": 109,
+   "leidos": 259,
+   "ofertas": 92,
    "errores": [],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
-   "ofertas": 64,
+   "ofertas": 37,
    "errores": [],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,23 +56,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "Amazon": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
-   "errores": [
-    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
-    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
-    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
-    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
-    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
-   ],
-   "fecha": "2026-11-30T21:44:13-05:00"
+   "ok": true,
+   "leidos": 176,
+   "ofertas": 11,
+   "errores": [],
+   "fecha": "2026-12-16T01:46:28-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-11-30T21:44:13-05:00",
+ "ultima_revision_tiendas": "2026-12-16T01:46:28-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -455,14 +449,14 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "homecenter:594829": {
-   "precio": 64900,
+   "precio": 59900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "homecenter:594836": {
-   "precio": 64900,
+   "precio": 59900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "homecenter:312288": {
    "precio": 199900,
@@ -565,14 +559,14 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "falabella:119405846": {
-   "precio": 1324900,
+   "precio": 1199900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "homecenter:594824": {
-   "precio": 1324900,
+   "precio": 1199900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "falabella:152079980": {
    "precio": 65900,
@@ -940,9 +934,9 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "homecenter:718442": {
-   "precio": 69900,
+   "precio": 59900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "steakbeer:7746378465376": {
    "precio": 48930,
@@ -1140,14 +1134,14 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "homecenter:594832": {
-   "precio": 79900,
+   "precio": 59900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "homecenter:594834": {
-   "precio": 94900,
+   "precio": 79900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "falabella:123138345": {
    "precio": 72900,
@@ -1180,9 +1174,9 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "falabella:122250235": {
-   "precio": 184900,
+   "precio": 174900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "homecenter:703110": {
    "precio": 1239900,
@@ -1250,9 +1244,9 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "amazon:B08FWNCNH9": {
-   "precio": 12.82,
+   "precio": 9.99,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "falabella:883331155": {
    "precio": 74990,
@@ -1345,14 +1339,14 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "falabella:119415412": {
-   "precio": 34900,
+   "precio": 27900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "homecenter:594835": {
-   "precio": 34900,
+   "precio": 27900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "falabella:152084600": {
    "precio": 69900,
@@ -1490,9 +1484,9 @@
    "fecha": "2026-11-29T09:52:38-05:00"
   },
   "homecenter:718440": {
-   "precio": 19900,
+   "precio": 17900,
    "cupon": null,
-   "fecha": "2026-11-29T09:52:38-05:00"
+   "fecha": "2026-12-16T01:46:28-05:00"
   },
   "amazon:B0C8HPLV9Q": {
    "precio": 7.99,
@@ -1778,18 +1772,238 @@
    "precio": 89900,
    "cupon": null,
    "fecha": "2026-11-30T21:44:13-05:00"
+  },
+  "tg:DescuentosTech/55940": {
+   "precio": 160000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:153859661": {
+   "precio": 12490,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:153814676": {
+   "precio": 12490,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:126259085": {
+   "precio": 17930,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "amazon:B0GKDDJ65N": {
+   "precio": 3.74,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:157489450": {
+   "precio": 13000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:130769983": {
+   "precio": 24000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:158400514": {
+   "precio": 31000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:15628394463511": {
+   "precio": 26900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:15628586385687": {
+   "precio": 27900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:15628416483607": {
+   "precio": 28900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:133236439": {
+   "precio": 239900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:145385660": {
+   "precio": 18990,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:144946471": {
+   "precio": 239900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:151234856": {
+   "precio": 333200,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "amazon:B079V77CFL": {
+   "precio": 17.25,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:145882867": {
+   "precio": 19900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:145877451": {
+   "precio": 19900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:160784293": {
+   "precio": 35000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:9695828345111": {
+   "precio": 55900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "amazon:B001CA5LZ6": {
+   "precio": 129.99,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:141128155": {
+   "precio": 1399900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:161183194": {
+   "precio": 849900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:151360678": {
+   "precio": 439900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:15652991697175": {
+   "precio": 89900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:119404237": {
+   "precio": 22900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "homecenter:594837": {
+   "precio": 22900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:161184767": {
+   "precio": 39900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "steakbeer:15470002110560": {
+   "precio": 399900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:10298134003991": {
+   "precio": 56900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:10310475874583": {
+   "precio": 76900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:10298156417303": {
+   "precio": 29000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "homecenter:3106087": {
+   "precio": 459900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:159026565": {
+   "precio": 459900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:10310625624343": {
+   "precio": 64900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:119176618": {
+   "precio": 34900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "homecenter:358995": {
+   "precio": 34900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:140134890": {
+   "precio": 239000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:119164985": {
+   "precio": 46900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "homecenter:358996": {
+   "precio": 46900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:10292323352855": {
+   "precio": 62900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "humo:15653081743639": {
+   "precio": 349900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:140163308": {
+   "precio": 239000,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
+  },
+  "falabella:151446194": {
+   "precio": 89900,
+   "cupon": null,
+   "fecha": "2026-12-16T01:46:28-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-11-30",
+  "intentado": "2026-12-16",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-11-30T21:44:13-05:00",
-  "ofertas": 299,
-  "nuevas": 5,
-  "alertas": 5,
+  "fecha": "2026-12-16T01:46:28-05:00",
+  "ofertas": 276,
+  "nuevas": 56,
+  "alertas": 15,
   "tiendas_revisadas": true
  }
 }
