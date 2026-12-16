@@ -1,0 +1,62 @@
+# memory.md — Agente de alertas de inversiones (ETFs) de Alejo
+
+Memoria del agente que vigila el portafolio de ETFs de Alejo en eToro, revisa noticias y le envía alertas y sugerencias por correo.
+El agente la lee al empezar cada ejecución y la edita al final si aprendió algo durable.
+Alejo puede corregirlo editando este archivo, respondiendo el correo o diciéndoselo a Claude.
+
+⚠️ ESTE REPO ES PÚBLICO: aquí NUNCA se escriben montos en dinero, saldos, unidades, número de cuenta ni datos personales. Solo tickers, porcentajes objetivo, precios de mercado y fechas.
+
+## Portafolio (decidido por Alejo el 2026-12-15)
+Estrategia núcleo–satélites, horizonte largo plazo, broker eToro, inversionista residente en Colombia.
+| Rol | Ticker | Objetivo | Banda de rebalanceo | Precio de referencia (compra 2026-12-15) |
+|---|---|---|---|---|
+| Núcleo ("planeta") | CSPX.L — iShares Core S&P 500 UCITS (Irlanda, acumulativo, USD en LSE) | 70 % | 60–80 % | ~753,20 (orden ejecutada al abrir Londres el 16-dic; confirmar) |
+| Satélite crecimiento | SMH — VanEck Semiconductor ETF | 15 % | 8–25 % | 417,75 |
+| Satélite respaldo | VGIT — Vanguard Intermediate-Term Treasury | 15 % | 8–25 % | ~57,83 (orden pendiente al cierre del 15-dic; confirmar) |
+
+- Sin apalancamiento (X1), sin Stop Loss ni Take Profit. Activos reales, no CFD.
+- Aportes: Alejo transfiere un monto fijo en pesos el 15 de cada mes y lo reparte 70/15/15 a mano (la inversión recurrente de eToro exige mínimo USD 25 por ETF y monto fijo en USD, por eso no se usa).
+- Por qué CSPX y no VOO/SPY: mismo índice; como residente en Colombia, CSPX tiene retención de dividendos del 15 % dentro del fondo (vs. 30 % en ETFs de EE. UU., Colombia no tiene tratado) y no expone al impuesto de sucesiones de EE. UU. (umbral USD 60.000). En eToro: comisión 0 en ETFs, sin timbre británico (ETFs exentos).
+- Por qué VGIT y no oro como respaldo: en caídas por miedo a recesión o desplome de tecnología (2008, nov–dic 2026) los bonos del Tesoro subieron y el oro cayó. Debilidad de VGIT: crisis inflacionarias (2022). Si el portafolio crece, Alejo puede sumar oro (IAUM o GLDM) como un tercio del respaldo.
+
+## Lista de vigilancia
+- **En portafolio:** CSPX.L, SMH, VGIT.
+- **Similares / alternativas:** VOO, IVV, SPYM (S&P 500 EE. UU.); QQQM (Nasdaq-100); SOXX (semis); AIQ, CHAT (IA amplia, tienen Anthropic); VGT (tecnología); IEI, SGOV, TLT (bonos); IAUM, GLDM (oro).
+- **Emergentes de interés:** Anthropic (ANT, Nasdaq desde 2026-11-19; entra al Nasdaq-100 el 2026-12-21), y cualquier IPO grande de IA o chips (p. ej. OpenAI si sale a bolsa), nuevos ETFs de IA con costos razonables (< 0,60 %), cambios regulatorios a chips (controles de exportación), resultados de Nvidia/TSMC/Broadcom/hiperescaladores.
+
+## Reglas de alerta (salvo corrección de Alejo)
+Una alerta diaria se envía SOLO si se cumple al menos una:
+1. **Movimiento fuerte:** CSPX.L o VGIT se mueven ≥ 3 % en un día o ≥ 6 % en la semana; SMH ≥ 5 % en un día o ≥ 10 % en la semana.
+2. **Umbral de caída:** algún ETF del portafolio cruza por primera vez −10 %, −20 % o −30 % desde su máximo de 52 semanas (o vuelve a superar alguno hacia arriba).
+3. **Rebalanceo:** el peso estimado de algún ETF sale de su banda (estimado con la variación de precio desde el precio de referencia o desde el último rebalanceo registrado en estado.json).
+4. **Noticia material sobre un ETF del portafolio:** cambio de comisión, cambio de índice, fusión o cierre, cambio de domicilio o de política de distribución, suspensión de cotización en eToro.
+5. **Evento macro o del sector con impacto directo:** decisión de la Fed fuera de lo esperado, controles de exportación de chips, resultados trimestrales que muevan semis > 5 %, crisis de crédito.
+6. **Emergente / oportunidad:** noticia relevante de Anthropic (ANT) u otra IPO/ETF de IA de la lista, que merezca que Alejo decida algo.
+Todo lo que no cumpla esto va solo al resumen semanal del viernes.
+
+## Cómo sugerir movimientos (OBLIGATORIO)
+- El agente NUNCA opera, nunca inicia sesión en eToro ni en ningún broker, nunca pide credenciales. Solo informa y sugiere; Alejo decide y ejecuta.
+- Cada sugerencia lleva: qué (p. ej. "en el aporte del 15, poner 25 % en SMH en vez de 15 %"), por qué (datos con fuente y fecha), el argumento en contra, y el riesgo. Cierra con "Información, no asesoría financiera".
+- Preferir sugerencias de **rebalanceo con los aportes nuevos** antes que vender (vender genera ganancia gravable en Colombia).
+- Nunca sugerir apalancamiento, CFDs, ventas en corto, ETFs apalancados o inversos, ni concentrar > 10 % del portafolio en una sola acción individual (incluida ANT).
+- No perseguir subidas: un activo que subió mucho no es razón para comprar más. Las caídas fuertes de un satélite solo justifican sobreponderarlo en el aporte si sigue dentro de su banda máxima.
+- Si la evidencia es mixta, dilo así. Nadie sabe qué va a subir.
+
+## Decisiones (de Alejo)
+- 2026-12-15: Portafolio CSPX.L 70 / SMH 15 / VGIT 15 en eToro. Aportes mensuales el 15, repartidos a mano.
+- 2026-12-15: Quiere alertas de los ETFs que tiene y de similares, revisión de noticias, sugerencias de movimientos según lo que pase, e información de emergentes (como Anthropic) para decidir compras y ventas.
+- 2026-12-15: Los reportes llegan por correo a altose87@gmail.com.
+
+## Correcciones (de Alejo)
+(vacío)
+
+## Fuentes
+WebFetch solo abre URLs que hayan salido en un WebSearch de esa misma corrida: primero busca, luego abre el enlace del resultado.
+- Precios y rendimientos: stockanalysis.com/etf/<ticker>/ (VGIT, SMH, VOO…), ishares.com (CSPX: "iShares Core S&P 500 UCITS ETF USD (Acc)"), justetf.com (CSPX / IE00B5BMR087), etf.com, totalrealreturns.com.
+- Mercado y macro: LPL "Weekly Market Performance", Reuters, CNBC, Bloomberg (titulares), federalreserve.gov.
+- Emisores: vaneck.com (SMH), investor.vanguard.com (VGIT), ishares.com (CSPX).
+- TRM Colombia: dolar.wilkinsonpc.com.co o dolar-colombia.com (TRM vigente de la fecha).
+- Disponibilidad en eToro: www.etoro.com/markets/<ticker> (cspx.l, smh, vgit…).
+
+## Aprendizajes del agente
+(vacío)

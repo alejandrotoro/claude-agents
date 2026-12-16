@@ -1,0 +1,16 @@
+{
+  "actualizado": "2026-12-15T23:30:00-05:00",
+  "ultima_ejecucion": null,
+  "portafolio": {
+    "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
+    "precio_referencia": {"CSPX.L": 753.20, "SMH": 417.75, "VGIT": 57.83},
+    "fecha_referencia": "2026-12-15",
+    "ultimo_rebalanceo": null,
+    "pesos_estimados": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15}
+  },
+  "precios": {},
+  "umbrales_cruzados": {},
+  "alertas_enviadas": [],
+  "noticias_vistas": [],
+  "respuestas_procesadas": []
+}
