@@ -59,4 +59,6 @@ WebFetch solo abre URLs que hayan salido en un WebSearch de esa misma corrida: p
 - Disponibilidad en eToro: www.etoro.com/markets/<ticker> (cspx.l, smh, vgit…).
 
 ## Aprendizajes del agente
-(vacío)
+- 2026-12-16: CSPX.L abrió el 16-dic en 749,62 (Google Finance/Investing), no 753,20; Alejo no ha confirmado su precio real, se mantiene 753,20 como referencia. VGIT cerró el 15-dic en 57,83 (Fidelity), coincide con la referencia.
+- 2026-12-16: WebFetch de finance.yahoo.com/quote/* devuelve copias viejas (no sirve para el cierre del día). Para cierres del día funcionan mejor los snippets de WebSearch: londonstockexchange.com y stockanalysis.com/quote/lon/CSPX (CSPX), Morningstar/Futu/Benzinga (SMH), Fidelity/Robinhood/advisors.vanguard.com (VGIT).
+- 2026-12-16: La Fed decidió el 9-dic (subió 25 pb a 4,00–4,25 %, señala 2 alzas más en 2027); la próxima reunión es en enero 2027.
