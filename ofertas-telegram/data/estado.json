@@ -1,13 +1,13 @@
 {
  "ultimo_id": {
-  "DescuentosHome": 30478,
-  "DescuentosTech": 56371,
-  "CuponesYDescuentosCo": 74194
+  "DescuentosHome": 30513,
+  "DescuentosTech": 56403,
+  "CuponesYDescuentosCo": 74260
  },
  "ultima_ejecucion": {
-  "fecha": "2026-12-17T08:29:37-05:00",
-  "nuevas": 2,
-  "alertas": 1,
+  "fecha": "2026-12-17T14:08:07-05:00",
+  "nuevas": 59,
+  "alertas": 19,
   "errores": []
  },
  "telegram_chat_id": 14174603
