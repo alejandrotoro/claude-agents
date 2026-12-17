@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 111,
    "errores": [],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 259,
+   "leidos": 260,
    "ofertas": 92,
    "errores": [],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
    "ofertas": 37,
    "errores": [],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,32 +41,31 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   },
   "Mercado Libre": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
+   "ok": true,
+   "leidos": 96,
+   "ofertas": 19,
    "errores": [
     "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes termicos parrilla: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "delantal parrillero: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "ganchos para barril: Mercado Libre pidió verificación (bloqueo anti-bots)",
-    "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
-    "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
+    "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   },
   "Amazon": {
    "ok": true,
-   "leidos": 194,
-   "ofertas": 7,
+   "leidos": 0,
+   "ofertas": 0,
    "errores": [],
-   "fecha": "2026-12-16T19:23:24-05:00"
+   "fecha": "2026-12-17T01:17:46-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-16T19:23:24-05:00",
+ "ultima_revision_tiendas": "2026-12-17T01:17:46-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2067,18 +2066,113 @@
    "precio": 91000,
    "cupon": null,
    "fecha": "2026-12-16T19:23:24-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/asadorbarrilahumadorpeque": {
+   "precio": 224978,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barrilasador30lbaceroin": {
+   "precio": 705296,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barril12librasasadorahum": {
+   "precio": 286998,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barrilasador12librasacer": {
+   "precio": 288510,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/carboneraparaasadordebar": {
+   "precio": 41890,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barrilasadorahumador12li": {
+   "precio": 293400,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barrilasadorahumadormedian": {
+   "precio": 407400,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO44455010": {
+   "precio": 528999,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barrilfamiliar22librasas": {
+   "precio": 385687,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO47223606": {
+   "precio": 1099900,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barril45librasasadorahum": {
+   "precio": 494862,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/combobarrilahumadorasador": {
+   "precio": 714900,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO50004332": {
+   "precio": 1199900,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO35873131": {
+   "precio": 179322,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO36505173": {
+   "precio": 778999,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/barrilasadorahumador22li": {
+   "precio": 389922,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO44439340": {
+   "precio": 299900,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO46037071": {
+   "precio": 569900,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
+  },
+  "ml:MCO18954147": {
+   "precio": 767900,
+   "cupon": null,
+   "fecha": "2026-12-17T01:17:46-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-12-16",
+  "intentado": "2026-12-17",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-16T19:23:24-05:00",
-  "ofertas": 285,
-  "nuevas": 1,
-  "alertas": 1,
+  "fecha": "2026-12-17T01:17:46-05:00",
+  "ofertas": 283,
+  "nuevas": 19,
+  "alertas": 15,
   "tiendas_revisadas": true
  }
 }
