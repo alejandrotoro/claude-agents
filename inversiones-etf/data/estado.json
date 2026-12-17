@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-17T08:30:00-05:00",
-  "ultima_ejecucion": {"fecha": "2026-12-16T18:55:00-05:00", "modo": "DIARIO", "resultado": "alerta enviada: SMH +5,5 % en el día (regla 1)"},
+  "actualizado": "2026-12-17T18:55:00-05:00",
+  "ultima_ejecucion": {"fecha": "2026-12-17T18:55:00-05:00", "modo": "DIARIO", "resultado": "alerta enviada: SMH +7,7 % en el día (regla 1); contexto regla 5: Trump dispuesto a vender chips 'no élite' a China"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
     "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
     "fecha_referencia": "2026-12-16",
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.6953, "SMH": 0.1551, "VGIT": 0.1496}
+    "pesos_estimados": {"CSPX.L": 0.6914, "SMH": 0.1627, "VGIT": 0.1459}
   },
   "precios": {
-    "CSPX.L": {"fecha": "2026-12-16", "cierre": 748.54, "nota": "aprox. 15:10 UTC (cierre LSE no confirmado); apertura 749.62; cierre 15-dic 751.85; cierre 11-dic 769.57", "var_dia_pct": -0.44, "var_semana_pct": -2.7, "max_52s": 888.76, "dist_max_52s_pct": -15.8},
-    "SMH": {"fecha": "2026-12-16", "cierre": 432.28, "nota": "estimado de +5,54 % sobre 409.58 (Futu/Benzinga)", "var_dia_pct": 5.54, "var_semana_pct": null, "max_52s": 671.83, "dist_max_52s_pct": -35.7},
-    "VGIT": {"fecha": "2026-12-16", "cierre": 57.72, "nota": "aprox. intradía 57.68-57.77 (cierre no confirmado); cierre 15-dic 57.83", "var_dia_pct": -0.2, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.0}
+    "CSPX.L": {"fecha": "2026-12-17", "cierre": 760.75, "nota": "intradía 08:50 GMT (CNBC), +1,96 % sobre cierre 16-dic 746.16 (Investing); cierre LSE 17-dic no confirmado, probablemente mayor (S&P 500 cerró +3,19 % después del cierre de Londres)", "var_dia_pct": 1.96, "var_semana_pct": -1.1, "max_52s": 888.76, "dist_max_52s_pct": -14.4},
+    "SMH": {"fecha": "2026-12-17", "cierre": 465.56, "nota": "Fidelity 15:17 ET, +7,70 % sobre 432.29; cierre exacto no confirmado (SOX cerró +8,65 %)", "var_dia_pct": 7.7, "var_semana_pct": null, "max_52s": 671.83, "dist_max_52s_pct": -30.7},
+    "VGIT": {"fecha": "2026-12-17", "cierre": 57.72, "nota": "sin cotización del 17-dic en las búsquedas; se mantiene el último aproximado del 16-dic", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.0}
   },
   "umbrales_cruzados": {
     "CSPX.L": ["-10"],
@@ -21,7 +21,8 @@
   },
   "alertas_enviadas": [
     {"fecha": "2026-12-16", "tipo": "regla1_movimiento_fuerte", "ticker": "SMH", "detalle": "+5,5 % en el día (409.58 -> ~432.28); rebote de semis, SOX +5,99 %"},
-    {"fecha": "2026-12-16", "tipo": "linea_base_umbrales", "ticker": "SMH,CSPX.L", "detalle": "primera corrida: SMH ya estaba < -30 % del máximo 52s y CSPX.L < -10 %; registrados como línea base, no como alerta nueva"}
+    {"fecha": "2026-12-16", "tipo": "linea_base_umbrales", "ticker": "SMH,CSPX.L", "detalle": "primera corrida: SMH ya estaba < -30 % del máximo 52s y CSPX.L < -10 %; registrados como línea base, no como alerta nueva"},
+    {"fecha": "2026-12-17", "tipo": "regla1_movimiento_fuerte", "ticker": "SMH", "detalle": "+7,7 % en el día (432.29 -> ~465.56); SOX +8,65 %, NVDA +11,75 %; Trump acepta vender chips 'no élite' a China y Lutnick calma el caso de contrabando de Nvidia. SMH a -30,7 % del máximo, cerca de recuperar el umbral -30"}
   ],
   "noticias_vistas": [
     "ap|wall street rallies to its best day in weeks as ai chip stocks lead the way",
@@ -31,7 +32,13 @@
     "reuters|wall st inches up in choppy trade as ai rebound wobbles fed hike bets linger",
     "cnbc|fed raises rates signals two more hikes coming in 2027",
     "stockanalysis|anthropic falls ahead of lockup expiry",
-    "cryptobriefing|anthropic shares slip about 3 in after-hours trading"
+    "cryptobriefing|anthropic shares slip about 3 in after-hours trading",
+    "ap|how major us stock indexes fared thursday 12 17 2026",
+    "cnbc|dow pops 1000 points nasdaq gains 4 as tech sector leads market rebound",
+    "nbc|tech stocks gain 1 5 trillion in value after lutnick says unlikely nvidia chips went directly to china",
+    "bbntimes|s p 500 rises to 7196 60 as nvidia jumps 11 on china chip hopes ahead of micron earnings",
+    "futu|overnight us stocks three major indices turn positive for the year sox surges over 8 nvidia jumps 11 75",
+    "swingfolio|us close 17 dec 2026 mu slips after hours despite a record quarter"
   ],
   "respuestas_procesadas": []
 }
