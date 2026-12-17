@@ -1,10 +1,11 @@
 {
-  "actualizado": "2026-12-16T18:55:00-05:00",
+  "actualizado": "2026-12-17T08:30:00-05:00",
   "ultima_ejecucion": {"fecha": "2026-12-16T18:55:00-05:00", "modo": "DIARIO", "resultado": "alerta enviada: SMH +5,5 % en el día (regla 1)"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
-    "precio_referencia": {"CSPX.L": 753.20, "SMH": 417.75, "VGIT": 57.83},
-    "fecha_referencia": "2026-12-15",
+    "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
+    "fecha_referencia": "2026-12-16",
+    "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
     "pesos_estimados": {"CSPX.L": 0.6953, "SMH": 0.1551, "VGIT": 0.1496}
   },
