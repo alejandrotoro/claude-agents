@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 111,
    "errores": [],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 257,
-   "ofertas": 95,
+   "leidos": 263,
+   "ofertas": 98,
    "errores": [],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
    "ofertas": 38,
    "errores": [],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,7 +56,7 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   },
   "Amazon": {
    "ok": false,
@@ -69,10 +69,10 @@
     "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
     "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-17T14:10:13-05:00"
+   "fecha": "2026-12-17T17:55:38-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-17T14:10:13-05:00",
+ "ultima_revision_tiendas": "2026-12-17T17:55:38-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2208,6 +2208,11 @@
    "precio": 599900,
    "cupon": null,
    "fecha": "2026-12-17T14:10:13-05:00"
+  },
+  "tg:DescuentosTech/56410": {
+   "precio": 14,
+   "cupon": "3WY6HCP8",
+   "fecha": "2026-12-17T17:55:38-05:00"
   }
  },
  "tema": {
@@ -2216,10 +2221,10 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-17T14:10:13-05:00",
-  "ofertas": 287,
-  "nuevas": 4,
-  "alertas": 4,
+  "fecha": "2026-12-17T17:55:38-05:00",
+  "ofertas": 291,
+  "nuevas": 1,
+  "alertas": 1,
   "tiendas_revisadas": true
  }
 }
