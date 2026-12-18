@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T08:17:00-05:00",
+  "actualizado": "2026-12-18T08:25:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-18T07:23:00-05:00",
-    "modo": "completo",
+    "fecha": "2026-12-18T08:23:00-05:00",
+    "modo": "rapido",
     "resultado": "Sin novedades"
   },
   "notas": [
@@ -32,7 +32,7 @@
   "mensajes_directos_sin_responder": {
     "nota": "Hallazgo del 2 dic 14:30, FUERA del alcance actual del agente (que solo cubre comentarios). Se le reporto a Alejo y queda pendiente que decida si amplia el agente a esta bandeja. Criterio para detectarlos: el preview NO empieza con 'Tu:' ni con 'Enviaste un archivo adjunto'. 'Alejo Toro' (17 nov) es la cuenta personal del propio Alejo, no cuenta. ESTADO AL 18 DIC 08:12: arriba entro ANDRESTORO (@andrestoro_94, Instagram, jueves 17 dic 9:08 pm), con un reel sobre los mejores bunuelos de Manizales que menciona a @dieta_mzls; sin 'Tu:' en el preview, o sea sin responder. Segundo sigue Cata Giraldo | Amazon Finds (Instagram, domingo 13 dic), que menciono a dieta en su historia, dijo 'Te quiero encargar para el viernes' y YA FUE RESPONDIDA por la pagina esa misma noche: su pedido es para HOY viernes 18. El resto de la bandeja sigue igual que los dias anteriores: Nico Martin, Lina Paola Duque, Tatis florez, Valentina Angel y manuela vasco fechados '3 de dic' y sin 'Tu:' en el preview; Diego sigue con 'Tu:' y MANITEC tambien. El movimiento de DM del jueves 3 lleva mas de 360 horas sin respuesta. Sigue fuera de alcance. DATO UTIL DEL 7 DIC: que esta bandeja cargara bien mientras las de comentarios salian vacias es lo que probo que la sesion y el activo estaban sanos.",
     "vale_la_pena_mirarlos": [
-      "ANDRESTORO | @andrestoro_94 (Instagram, jueves 17 dic 9:08 pm) — comparti\u00f3 un reel preguntando cuales son los mejores bunuelos de Manizales y menciono a @dieta_mzls. Es mencion de cuenta, posible colaboracion o contenido; sin responder.",
+      "ANDRESTORO | @andrestoro_94 (Instagram, jueves 17 dic 9:08 pm) — compartió un reel preguntando cuales son los mejores bunuelos de Manizales y menciono a @dieta_mzls. Es mencion de cuenta, posible colaboracion o contenido; sin responder.",
       "Nico Martin | Estratega de Contenido (Instagram, 3 dic) — 'Nico envio un archivo adjunto'. El perfil vende asesorias de marca personal ('te ayudo a vender mas', '$350k en 7 meses'). Es venta de servicios, no cliente: no responder.",
       "Lina Paola Duque (Instagram, 3 dic) — 'Lina envio un archivo adjunto'.",
       "Tatis florez (Instagram, 3 dic) — ofrece pulpas de fruta a $3.000 la unidad en combinaciones (mora-fresa, maracuya-mango-fresa, etc.) para que dieta las comercialice. Es venta de insumos, no cliente. El 3 dic 10:23 figuraba como respondida y despues vuelve a aparecer sin 'Tu:': volvio a escribir.",
