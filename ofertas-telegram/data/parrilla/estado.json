@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "fecha": "2026-12-19T13:36:52-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 111,
    "errores": [],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "fecha": "2026-12-19T13:36:52-05:00"
   },
   "Falabella": {
    "ok": true,
    "leidos": 264,
    "ofertas": 98,
    "errores": [],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "fecha": "2026-12-19T13:36:52-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
-   "ofertas": 37,
+   "ofertas": 36,
    "errores": [],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "fecha": "2026-12-19T13:36:52-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,38 +41,30 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "fecha": "2026-12-19T13:36:52-05:00"
   },
   "Mercado Libre": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
+   "ok": true,
+   "leidos": 192,
+   "ofertas": 19,
    "errores": [
     "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
-    "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes termicos parrilla: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "delantal parrillero: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "ganchos para barril: Mercado Libre pidió verificación (bloqueo anti-bots)",
-    "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "fecha": "2026-12-19T13:36:52-05:00"
   },
   "Amazon": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
-   "errores": [
-    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
-    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
-    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
-    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
-    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
-   ],
-   "fecha": "2026-12-19T08:24:09-05:00"
+   "ok": true,
+   "leidos": 176,
+   "ofertas": 9,
+   "errores": [],
+   "fecha": "2026-12-19T13:36:52-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-19T08:24:09-05:00",
+ "ultima_revision_tiendas": "2026-12-19T13:36:52-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2253,6 +2245,106 @@
    "precio": 19.49,
    "cupon": null,
    "fecha": "2026-12-19T01:32:10-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/rackmultiusoshamburguesas": {
+   "precio": 48403,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO50128610": {
+   "precio": 76533,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/rackparapescadobarrilahu": {
+   "precio": 56900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO64935350": {
+   "precio": 21900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO78942027": {
+   "precio": 44499,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/forroparabarrilasadorahu": {
+   "precio": 86999,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO70372799": {
+   "precio": 59900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO44552213": {
+   "precio": 15900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/forrobarrilasadoringrill": {
+   "precio": 109900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO69442237": {
+   "precio": 50343,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/pinchosasadorparrillabarr": {
+   "precio": 19900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO2131230840": {
+   "precio": 176542,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO79796834": {
+   "precio": 63581,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO2095474254": {
+   "precio": 198171,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO2072348128": {
+   "precio": 149836,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO2056710188": {
+   "precio": 23193,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO2026985467": {
+   "precio": 135058,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:MCO2022152347": {
+   "precio": 19681,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "falabella:151446193": {
+   "precio": 89900,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/parrillasuperiorparaasado": {
+   "precio": 89100,
+   "cupon": null,
+   "fecha": "2026-12-19T13:36:52-05:00"
   }
  },
  "tema": {
@@ -2261,10 +2353,10 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-19T08:24:09-05:00",
-  "ofertas": 283,
-  "nuevas": 0,
-  "alertas": 0,
+  "fecha": "2026-12-19T13:36:52-05:00",
+  "ofertas": 297,
+  "nuevas": 20,
+  "alertas": 15,
   "tiendas_revisadas": true
  }
 }
