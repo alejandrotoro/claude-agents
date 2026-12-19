@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T08:55:00-05:00",
- "ultima_ejecucion": "2026-12-18",
+ "actualizado": "2026-12-19T09:10:00-05:00",
+ "ultima_ejecucion": "2026-12-19",
  "archivos": [
   "dias/2026-11-11.json",
   "dias/2026-11-12.json",
@@ -38,6 +38,7 @@
   "dias/2026-12-15.json",
   "dias/2026-12-16.json",
   "dias/2026-12-17.json",
-  "dias/2026-12-18.json"
+  "dias/2026-12-18.json",
+  "dias/2026-12-19.json"
  ]
 }
