@@ -1,14 +1,16 @@
 {
  "ultimo_id": {
-  "DescuentosHome": 30664,
-  "DescuentosTech": 56547,
-  "CuponesYDescuentosCo": 74552
+  "DescuentosHome": 30725,
+  "DescuentosTech": 56555,
+  "CuponesYDescuentosCo": 74621
  },
  "ultima_ejecucion": {
-  "fecha": "2026-12-19T13:36:21-05:00",
-  "nuevas": 8,
-  "alertas": 2,
-  "errores": []
+  "fecha": "2026-12-19T17:20:22-05:00",
+  "nuevas": 66,
+  "alertas": 0,
+  "errores": [
+   "alertas: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  ]
  },
  "telegram_chat_id": 14174603
 }
