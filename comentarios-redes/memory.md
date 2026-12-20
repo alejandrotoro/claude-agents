@@ -367,3 +367,15 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-19 (19:23): El hueco de registro de esta vez es el **más grande hasta ahora**:
   no quedó rastro de las corridas del 18 dic 15:23–20:23 ni de ninguna del 19 dic, más de
   29 horas. Inocuo otra vez (ni comentarios nuevos ni aprobaciones), pero ya van seis.
+- 2026-12-20 (07:23): **El fallo de Chrome del 19 dic se curo solo en menos de 12 horas.** Aquel
+  era el modo nuevo (extension conectada, timeout de `tabs_context_mcp`); esta manana el mismo
+  navegador conecto a la primera y Business Suite entro directo sin login. Ya van **tres** fallos
+  distintos que se curan solos sin tocar nada: Meta con bandejas vacias (7 dic), extension
+  desconectada (8 dic) y computador dormido (19 dic). Ninguno necesito aviso a Alejo.
+- 2026-12-20 (07:23): Se cerro el **hueco de registro mas grande** (18 dic 15:23 al 19 dic
+  completo, mas de 29 horas) mirando pantalla: no se perdio ni un comentario ni una aprobacion.
+  Van seis huecos y los seis inocuos — pero siguen siendo inocuos solo porque la bandeja lleva
+  diecinueve dias quieta.
+- 2026-12-20 (07:23): **Diecinueve dias sin un comentario nuevo**, con el fin de semana del 19-20
+  dic en plena recta final de la novena. La temporada entera confirma que la conversacion de
+  diciembre pasa por mensajes directos y WhatsApp; los comentarios son el sitio equivocado.
