@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "fecha": "2026-12-19T20:12:24-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 111,
    "errores": [],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "fecha": "2026-12-19T20:12:24-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 264,
-   "ofertas": 97,
+   "leidos": 257,
+   "ofertas": 95,
    "errores": [],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "fecha": "2026-12-19T20:12:24-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 217,
-   "ofertas": 36,
+   "ofertas": 37,
    "errores": [],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "fecha": "2026-12-19T20:12:24-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "fecha": "2026-12-19T20:12:24-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,17 +56,23 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "fecha": "2026-12-19T20:12:24-05:00"
   },
   "Amazon": {
-   "ok": true,
+   "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "errores": [],
-   "fecha": "2026-12-19T17:21:12-05:00"
+   "errores": [
+    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
+    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
+    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
+    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
+    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
+   ],
+   "fecha": "2026-12-19T20:12:24-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-19T17:21:12-05:00",
+ "ultima_revision_tiendas": "2026-12-19T20:12:24-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2355,8 +2361,8 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-19T17:21:12-05:00",
-  "ofertas": 287,
+  "fecha": "2026-12-19T20:12:24-05:00",
+  "ofertas": 286,
   "nuevas": 0,
   "alertas": 0,
   "tiendas_revisadas": true
