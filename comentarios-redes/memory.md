@@ -357,3 +357,13 @@ _(reglas generales que Alejo dio al responder los correos)_
   dos redes (el último fue el de conyrt, el 1 dic). La bandeja lleva idéntica desde el
   4 dic. En plena temporada de novena eso confirma lo del 7 dic: la conversación de
   diciembre no pasa por los comentarios, pasa por los mensajes directos y WhatsApp.
+- 2026-12-19 (19:23): **Chrome tiene un segundo modo de caerse, distinto al del 8 dic.**
+  `list_connected_browsers` devolvió el navegador de siempre (`e62536a4-…`, extensión
+  1.0.109, `inUse: true`), pero `select_browser` avisó que no contestó el chequeo de
+  estado en 8s y los dos `navigate` murieron con "The hidden tabs_context_mcp lookup did
+  not respond within 8s". O sea: extensión conectada, computador dormido u ocupado — un
+  sábado a las 8 de la noche es lo esperable. Se trata igual que la caída del 8 dic: un
+  reintento, se anota y no se avisa a Alejo si no hay aprobadas esperando.
+- 2026-12-19 (19:23): El hueco de registro de esta vez es el **más grande hasta ahora**:
+  no quedó rastro de las corridas del 18 dic 15:23–20:23 ni de ninguna del 19 dic, más de
+  29 horas. Inocuo otra vez (ni comentarios nuevos ni aprobaciones), pero ya van seis.
