@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-20T07:40:00-05:00",
+  "actualizado": "2026-12-20T08:25:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-20T07:23:00-05:00",
-    "modo": "completo",
-    "resultado": "Sin novedades"
+    "fecha": "2026-12-20T08:23:00-05:00",
+    "modo": "rapido",
+    "resultado": "Sin novedades (0 aprobadas pendientes; Gmail sin respuestas de Alejo en 7d)"
   },
   "notas": [
     "LAS NOTAS DE METODO ESTAN EN 'comentarios-redes/data/notas.md' (numeradas 1 a 28): costo de las corridas, trucos de Business Suite, coordenadas, patron de Alejo, conteo de propuestas, balance e historial. Leerlo en MODO COMPLETO; una RAPIDA no lo necesita. Este archivo es solo el estado vivo.",
