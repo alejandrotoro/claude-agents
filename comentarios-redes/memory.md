@@ -385,3 +385,9 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-20 (19:23): **Primer dia entero sin hueco de registro** desde el 18 dic: las doce ranuras del
   domingo quedaron guardadas en estado.json. Los huecos se dan cuando una corrida no alcanza a escribir,
   no cuando falla Chrome — una rapida guarda igual aunque la extension este caida.
+- 2026-12-21 (10:23): **Error de costo repetido TRES corridas seguidas** (08:23, 09:23 y 10:23):
+  leer `estado.json` (y en la completa tambien `memory.md`) SIN `_save_result_to_file` mete 85 KB y
+  20 KB enteros al contexto y obliga a releer el archivo para poder parchearlo. Regla fija: las
+  lecturas de GitHub SIEMPRE con `_save_result_to_file`, y en la MISMA tanda que la busqueda de Gmail.
+- 2026-12-21 (10:23): **Veintidos dias sin un comentario nuevo.** El lunes de la ultima novena arranco
+  con dos completas sin novedad y el frame 1568x685 en las dos: hoy no alterno entre corridas.
