@@ -379,3 +379,9 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-20 (07:23): **Diecinueve dias sin un comentario nuevo**, con el fin de semana del 19-20
   dic en plena recta final de la novena. La temporada entera confirma que la conversacion de
   diciembre pasa por mensajes directos y WhatsApp; los comentarios son el sitio equivocado.
+- 2026-12-20 (19:23): **Veinte dias sin un comentario nuevo.** El domingo de la recta final de la novena
+  cerro con cinco completas y siete rapidas, las doce puntuales y las doce sin novedad. Ni el fin de semana
+  mas fuerte de la temporada movio la bandeja: la conclusion de diciembre queda cerrada.
+- 2026-12-20 (19:23): **Primer dia entero sin hueco de registro** desde el 18 dic: las doce ranuras del
+  domingo quedaron guardadas en estado.json. Los huecos se dan cuando una corrida no alcanza a escribir,
+  no cuando falla Chrome — una rapida guarda igual aunque la extension este caida.
