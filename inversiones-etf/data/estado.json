@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-18T18:55:00-05:00",
-  "ultima_ejecucion": {"fecha": "2026-12-18T18:55:00-05:00", "modo": "SEMANAL", "resultado": "resumen semanal enviado; SMH +10,2 % en la semana (regla 1) y recupera el umbral -30 % del máximo (regla 2, hacia arriba); los tres ETFs dentro de banda"},
+  "actualizado": "2026-12-21T18:55:00-05:00",
+  "ultima_ejecucion": {"fecha": "2026-12-21T18:55:00-05:00", "modo": "DIARIO", "resultado": "alerta enviada: Congreso aprueba ley de control de exportación de chips (regla 5, va a Trump) y SMH vuelve por debajo de -30 % del máximo 52s (regla 2); los tres ETFs dentro de banda"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
     "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
     "fecha_referencia": "2026-12-16",
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.6988, "SMH": 0.1602, "VGIT": 0.1409}
+    "pesos_estimados": {"CSPX.L": 0.7024, "SMH": 0.1569, "VGIT": 0.1407}
   },
   "precios": {
-    "CSPX.L": {"fecha": "2026-12-18", "cierre": 789.25, "nota": "ESTIMADO: NAV 17-dic 777.89 (iShares) x S&P 500 +1,46 % del 18-dic; cierre LSE del 17 y 18-dic no encontrados (Google intradía 17-dic 15:17 UTC: 771.31). Semana vs cierre LSE 11-dic 769.57", "var_dia_pct": 1.46, "var_semana_pct": 2.6, "max_52s": 888.76, "dist_max_52s_pct": -11.2, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-6,4 %)"},
-    "SMH": {"fecha": "2026-12-18", "cierre": 470.61, "nota": "Fidelity 4:15 PM ET; cierre 17-dic corregido a 468.28 (no 465.56). Semana vs ~427.0 del 11-dic (Finviz perf week)", "var_dia_pct": 0.50, "var_semana_pct": 10.2, "max_52s": 671.83, "dist_max_52s_pct": -29.95},
-    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Motley Fool 4:00 PM ET 12/18 (+0,06 %); 17-dic ~57.19-57.22 (Zacks -0,83 %); semana vs 57.61 del 11-dic", "var_dia_pct": 0.06, "var_semana_pct": -0.66, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
+    "CSPX.L": {"fecha": "2026-12-21", "cierre": 794.5, "nota": "ESTIMADO: estimado del 18-dic (789.25) x S&P 500 +0,66 % del 21-dic (7349.16, Swingfolio); cierre LSE del día no encontrado", "var_dia_pct": 0.66, "var_semana_pct": 0.66, "max_52s": 888.76, "dist_max_52s_pct": -10.6, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-5,8 %)"},
+    "SMH": {"fecha": "2026-12-21", "cierre": 461.57, "nota": "Morningstar 21-dic (-1,84 %; Fool -1,88 %). Ex-dividendo 21-dic de 1,2419 USD (~0,26 pts de la caída). Rango del día 453.92-472.78 (Robinhood)", "var_dia_pct": -1.92, "var_semana_pct": -1.92, "max_52s": 671.83, "dist_max_52s_pct": -31.3},
+    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21-dic en las fuentes; se mantiene el del 18-dic (Motley Fool). Movimiento de bonos del día pequeño, no afecta reglas", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
   },
   "similares_semana": {
     "fecha": "2026-12-18",
@@ -21,11 +21,12 @@
     "SOXX": {"cierre_17dic": 148.78, "var_semana_pct_aprox": 11.2, "nota": "SOX semana +11,2 % (TheStreet); 11-dic 133.75"},
     "AIQ": {"nota": "sin dato fiable de la semana"},
     "IAUM": {"nota": "sin dato del viernes; oro ~3.725 USD/oz a mitad de semana"},
-    "ANT": {"var_dia_pct": 12.78, "var_semana_pct_aprox": 20, "nota": "Swingfolio: +12,78 % el 18-dic; capitalización > 2 billones USD; cierre 11-dic 121.64; IPO 83; entra al Nasdaq-100 el 21-dic; próximo desbloqueo 5-ene-2027 (hasta 303 M acciones)"}
+    "ANT": {"var_dia_pct": 12.78, "var_semana_pct_aprox": 20, "nota": "Swingfolio: +12,78 % el 18-dic; capitalización > 2 billones USD; cierre 11-dic 121.64; IPO 83; entra al Nasdaq-100 el 21-dic; próximo desbloqueo 5-ene-2027 (hasta 303 M acciones)"},
+    "ANT_21dic": {"cierre": 148.50, "var_dia_pct": -4.2, "nota": "primer día en el Nasdaq-100; mínimo 136.66 (-11,9 %); 18-dic cerró 155.07"}
   },
   "umbrales_cruzados": {
     "CSPX.L": ["-10"],
-    "SMH": ["-10", "-20"],
+    "SMH": ["-10", "-20", "-30"],
     "VGIT": []
   },
   "alertas_enviadas": [
@@ -34,7 +35,9 @@
     {"fecha": "2026-12-17", "tipo": "regla1_movimiento_fuerte", "ticker": "SMH", "detalle": "+7,7 % en el día (432.29 -> ~465.56); SOX +8,65 %, NVDA +11,75 %; Trump acepta vender chips 'no élite' a China y Lutnick calma el caso de contrabando de Nvidia. SMH a -30,7 % del máximo, cerca de recuperar el umbral -30"},
     {"fecha": "2026-12-18", "tipo": "regla1_movimiento_fuerte_semana", "ticker": "SMH", "detalle": "+10,2 % en la semana (~427.0 -> 470.61); SOX +11,2 %, mejor semana desde abril"},
     {"fecha": "2026-12-18", "tipo": "regla2_recupera_umbral", "ticker": "SMH", "detalle": "vuelve por encima de -30 % del máximo de 52 semanas (470.61 vs 671.83 = -29,95 %); justo en el límite"},
-    {"fecha": "2026-12-18", "tipo": "resumen_semanal", "ticker": "CSPX.L,SMH,VGIT", "detalle": "pesos estimados 69,9 / 16,0 / 14,1; todo dentro de banda"}
+    {"fecha": "2026-12-18", "tipo": "resumen_semanal", "ticker": "CSPX.L,SMH,VGIT", "detalle": "pesos estimados 69,9 / 16,0 / 14,1; todo dentro de banda"},
+    {"fecha": "2026-12-21", "tipo": "regla5_controles_exportacion", "ticker": "SMH", "detalle": "Cámara aprueba 331-0 el Export Controls Modernization Act (ya pasó el Senado); va a Trump. Control del Congreso sobre exportación de chips avanzados, rastreo de chips y presión a aliados (ASML DUV, Japón). Equipos KLA/AMAT/LRCX -4 a -5 %"},
+    {"fecha": "2026-12-21", "tipo": "regla2_cruza_umbral", "ticker": "SMH", "detalle": "vuelve por debajo de -30 % del máximo de 52 semanas (461.57 vs 671.83 = -31,3 %); incluye ex-dividendo de 1,24 USD"}
   ],
   "noticias_vistas": [
     "ap|wall street rallies to its best day in weeks as ai chip stocks lead the way",
@@ -60,7 +63,15 @@
     "sec|vgit summary prospectus dated december 18 2026",
     "money365|anthropic stock after lock up first unlock day and january 5",
     "vistapglobal|wall street weekly market summary december 18 2026 anthropic tops 2 trillion",
-    "fool|the 5 best vanguard bond etfs for 2027"
+    "fool|the 5 best vanguard bond etfs for 2027",
+    "reuters|us house approves broad chips export control legislation sends bill to trump",
+    "zerohedge|china will surely retaliate congress one vote away from handing trump the chip bill",
+    "financialmarkets|chip equipment makers led the s p 500s decliners before the house export control vote",
+    "cnbc|stocks making the biggest moves monday anthropic viking therapeutics x energy coreweave more",
+    "swingfolio|us close 21 dec 2026 s p 500 0 66 for a fourth straight gain",
+    "pasqualepillitteri|anthropic stock falls as opus 5 6 and sonnet 5 6 arrive",
+    "benzinga|anthropics nasdaq 100 debut what tesla spacex and palantir teach us about day one",
+    "fool|nvidia or vaneck semiconductor etf which one should you buy in 2027"
   ],
   "respuestas_procesadas": []
 }
