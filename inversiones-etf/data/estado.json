@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-21T18:55:00-05:00",
-  "ultima_ejecucion": {"fecha": "2026-12-21T18:55:00-05:00", "modo": "DIARIO", "resultado": "alerta enviada: Congreso aprueba ley de control de exportación de chips (regla 5, va a Trump) y SMH vuelve por debajo de -30 % del máximo 52s (regla 2); los tres ETFs dentro de banda"},
+  "actualizado": "2026-12-22T18:50:00-05:00",
+  "ultima_ejecucion": {"fecha": "2026-12-22T18:50:00-05:00", "modo": "DIARIO", "resultado": "sin alerta: SMH -4,74 % (bajo el umbral de 5 %) y -5,7 % en la semana, ya estaba bajo -30 % del máximo; reacción del mercado a la ley de chips ya avisada el 21-dic; ANT -7,17 % va al resumen del viernes; los tres ETFs dentro de banda"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
     "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
     "fecha_referencia": "2026-12-16",
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.7024, "SMH": 0.1569, "VGIT": 0.1407}
+    "pesos_estimados": {"CSPX.L": 0.7058, "SMH": 0.1522, "VGIT": 0.1420}
   },
   "precios": {
-    "CSPX.L": {"fecha": "2026-12-21", "cierre": 794.5, "nota": "ESTIMADO: estimado del 18-dic (789.25) x S&P 500 +0,66 % del 21-dic (7349.16, Swingfolio); cierre LSE del día no encontrado", "var_dia_pct": 0.66, "var_semana_pct": 0.66, "max_52s": 888.76, "dist_max_52s_pct": -10.6, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-5,8 %)"},
-    "SMH": {"fecha": "2026-12-21", "cierre": 461.57, "nota": "Morningstar 21-dic (-1,84 %; Fool -1,88 %). Ex-dividendo 21-dic de 1,2419 USD (~0,26 pts de la caída). Rango del día 453.92-472.78 (Robinhood)", "var_dia_pct": -1.92, "var_semana_pct": -1.92, "max_52s": 671.83, "dist_max_52s_pct": -31.3},
-    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21-dic en las fuentes; se mantiene el del 18-dic (Motley Fool). Movimiento de bonos del día pequeño, no afecta reglas", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
+    "CSPX.L": {"fecha": "2026-12-22", "cierre": 791.2, "nota": "ESTIMADO: estimado del 21-dic (794.5) x S&P 500 -0,42 % del 22-dic (7318.07, AP/CNBC); cierre LSE del día no encontrado", "var_dia_pct": -0.42, "var_semana_pct": 0.25, "max_52s": 888.76, "dist_max_52s_pct": -11.0, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-6,2 %)"},
+    "SMH": {"fecha": "2026-12-22", "cierre": 443.85, "nota": "Morningstar 22-dic (-22.08, -4,74 %; rango 437.55-445.26). Cierre real del 21-dic fue 465.93 (-0,73 %, Fidelity/Yahoo), no 461.57 como se estimó ayer. SOX -4,57 % tras la ley de control de exportación de chips", "var_dia_pct": -4.74, "var_semana_pct": -5.69, "max_52s": 671.83, "dist_max_52s_pct": -33.9},
+    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21 ni del 22-dic en las fuentes; se mantiene el del 18-dic. Bono a 10 años estable en 5,02 % el 22-dic (AP vía thecompanychronicle): movimiento pequeño, no afecta reglas", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
   },
   "similares_semana": {
     "fecha": "2026-12-18",
@@ -22,7 +22,9 @@
     "AIQ": {"nota": "sin dato fiable de la semana"},
     "IAUM": {"nota": "sin dato del viernes; oro ~3.725 USD/oz a mitad de semana"},
     "ANT": {"var_dia_pct": 12.78, "var_semana_pct_aprox": 20, "nota": "Swingfolio: +12,78 % el 18-dic; capitalización > 2 billones USD; cierre 11-dic 121.64; IPO 83; entra al Nasdaq-100 el 21-dic; próximo desbloqueo 5-ene-2027 (hasta 303 M acciones)"},
-    "ANT_21dic": {"cierre": 148.50, "var_dia_pct": -4.2, "nota": "primer día en el Nasdaq-100; mínimo 136.66 (-11,9 %); 18-dic cerró 155.07"}
+    "ANT_21dic": {"cierre": 148.50, "var_dia_pct": -4.2, "nota": "primer día en el Nasdaq-100; mínimo 136.66 (-11,9 %); 18-dic cerró 155.07"},
+    "ANT_22dic": {"cierre": 137.85, "var_dia_pct": -7.17, "nota": "Fool/GazeWire: cae con chips tras la ley de exportación + toma de ganancias post Nasdaq-100; volumen 37 % bajo el promedio; Burry habla de corto. Para el resumen del viernes"},
+    "mercado_22dic": {"sp500": 7318.07, "sp500_var_pct": -0.42, "nasdaq": 24745.98, "nasdaq_var_pct": -1.08, "sox_var_pct": -4.57, "nota": "NVDA -4,6 %, CDNS -13,9 %, SNPS -10,7 %, MRVL -7,6 %; petróleo +3 %; 10 años 5,02 %"}
   },
   "umbrales_cruzados": {
     "CSPX.L": ["-10"],
@@ -71,7 +73,15 @@
     "swingfolio|us close 21 dec 2026 s p 500 0 66 for a fourth straight gain",
     "pasqualepillitteri|anthropic stock falls as opus 5 6 and sonnet 5 6 arrive",
     "benzinga|anthropics nasdaq 100 debut what tesla spacex and palantir teach us about day one",
-    "fool|nvidia or vaneck semiconductor etf which one should you buy in 2027"
+    "fool|nvidia or vaneck semiconductor etf which one should you buy in 2027",
+    "ap|how major us stock indexes fared tuesday 12 22 2026",
+    "cnbc|stock market news for dec 22 2026",
+    "ceoeconomy|s p 500 falls 0 42 to 7318 07 as semiconductor index drops 4 57",
+    "thecompanychronicle|most s p 500 stocks rose but a 4 6 chip selloff snapped the four day rally",
+    "mlq|s p 500 falls 0 4 as chip stocks slide and anthropic drops 7",
+    "fool|stock market today dec 22 anthropic falls amid tighter ai chip export limits",
+    "benzinga|anthropic doesnt sell chips why is the stock falling with nvidia broadcom",
+    "yahoo|anthropic sinks 7 as chip export curbs hit ai stocks burry says the ai bubble has popped"
   ],
   "respuestas_procesadas": []
 }
