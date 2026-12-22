@@ -398,3 +398,13 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-21 (19:23): La regla fija de leer GitHub con `_save_result_to_file` y en la misma tanda que
   Gmail se cumplio en las dos ultimas completas (16:23 y 19:23), y las dos bajaron a cinco llamadas al
   navegador saltandose `list_connected_browsers` + `select_browser`. Ese es el piso de costo actual.
+- 2026-12-22 (07:23): **El frame puede cambiar DENTRO de la misma corrida al cambiar de pestana.**
+  DM e Instagram salieron en 1568x685 y Facebook en 1568x639: cambio el ALTO, no el ancho, sin que
+  cambiara nada en pantalla. Las coordenadas de la barra (y=84, IG 745, FB 578) pegaron igual las dos
+  veces, asi que el alto del frame no mueve la barra de pestanas; pero confirma que el frame se saca
+  del screenshot de ESE momento, no solo de esa corrida.
+- 2026-12-22 (07:23): **Modo de falla nuevo al cerrar la pestana**, distinto al del 7 dic: el primer
+  tabs_close_mcp devolvio 'Tabs cannot be edited right now (user may be dragging a tab)' y el segundo
+  intento cerro bien. O sea que ese error si vale UN reintento, al reves de la caida de extension.
+- 2026-12-22 (07:23): **Veinticuatro dias sin un comentario nuevo.** El martes despues de la novena
+  arranca igual que la temporada entera: bandeja quieta desde el 1 dic en las dos redes.
