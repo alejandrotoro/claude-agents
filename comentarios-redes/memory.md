@@ -418,3 +418,14 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-22 (10:23): Un grep con patron amplio sobre un tool-result guardado puede **devolver el
   archivo entero** si una de las lineas es el JSON anidado con todo el texto (paso al buscar el
   baseline en `notas.md`). Para esos archivos conviene grep con `-m` o acotar por numero de linea.
+- 2026-12-22 (13:23): **Veintiseis dias sin un comentario nuevo.** Tercera completa del martes y las dos
+  bandejas clavadas en el baseline del 1 dic: Instagram con NOVENA arriba y "Cony Rubio T / 1 de dic",
+  Facebook en dos entradas con la pagina hablando de ultimo en las dos.
+- 2026-12-22 (13:23): **La regla de `_save_result_to_file` se rompio por QUINTA vez, otra vez con `memory.md`**,
+  tres horas despues de anotar ese mismo patron. Anotarlo no basta: la lectura de `memory.md` es la PRIMERA
+  llamada de la completa, antes de que la nota se haya leido. Remedio: mandar las DOS lecturas de GitHub en la
+  MISMA tanda que la busqueda de Gmail, las dos con la bandera — asi no hay una primera lectura suelta.
+- 2026-12-22 (13:23): **`create_or_update_file` acepta el contenido por referencia a un archivo**
+  (`sha256:<hex>:<ruta absoluta>`), segun las instrucciones del conector. Con eso `estado.json` (48 KB) se
+  sube sin que su texto pase por el contexto: se parchea con python y se manda la referencia. Es la otra mitad
+  del ahorro, la de ESCRITURA, que faltaba desde el 21 dic.
