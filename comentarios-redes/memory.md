@@ -391,3 +391,10 @@ _(reglas generales que Alejo dio al responder los correos)_
   lecturas de GitHub SIEMPRE con `_save_result_to_file`, y en la MISMA tanda que la busqueda de Gmail.
 - 2026-12-21 (10:23): **Veintidos dias sin un comentario nuevo.** El lunes de la ultima novena arranco
   con dos completas sin novedad y el frame 1568x685 en las dos: hoy no alterno entre corridas.
+- 2026-12-21 (19:23): **Veintitres dias sin un comentario nuevo.** El lunes de cierre de la novena
+  termino con cinco completas y siete rapidas, las doce puntuales, las doce sin novedad y sin un solo
+  hueco de registro: segundo dia entero completo despues del domingo 20. La bandeja lleva quieta desde
+  el 1 dic y la temporada se cerro sin que los comentarios se movieran ni una vez.
+- 2026-12-21 (19:23): La regla fija de leer GitHub con `_save_result_to_file` y en la misma tanda que
+  Gmail se cumplio en las dos ultimas completas (16:23 y 19:23), y las dos bajaron a cinco llamadas al
+  navegador saltandose `list_connected_browsers` + `select_browser`. Ese es el piso de costo actual.
