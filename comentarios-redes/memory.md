@@ -408,3 +408,13 @@ _(reglas generales que Alejo dio al responder los correos)_
   intento cerro bien. O sea que ese error si vale UN reintento, al reves de la caida de extension.
 - 2026-12-22 (07:23): **Veinticuatro dias sin un comentario nuevo.** El martes despues de la novena
   arranca igual que la temporada entera: bandeja quieta desde el 1 dic en las dos redes.
+- 2026-12-22 (10:23): **Veinticinco dias sin un comentario nuevo.** La completa de media manana
+  encontro las dos bandejas identicas al baseline del 1 dic: Instagram con conyrt arriba fechada
+  "1 de dic" y Facebook en dos entradas con la pagina hablando de ultimo en las dos.
+- 2026-12-22 (10:23): **La regla de `_save_result_to_file` se rompio por CUARTA vez**, ahora con
+  `memory.md` (20 KB al contexto). El patron del fallo es claro: se cumple con `estado.json`, que
+  es el archivo grande y obvio, y se olvida con `memory.md`. Vale para las DOS lecturas de la
+  completa, sin excepcion.
+- 2026-12-22 (10:23): Un grep con patron amplio sobre un tool-result guardado puede **devolver el
+  archivo entero** si una de las lineas es el JSON anidado con todo el texto (paso al buscar el
+  baseline en `notas.md`). Para esos archivos conviene grep con `-m` o acotar por numero de linea.
