@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T04:11:45-05:00",
+ "actualizado": "2026-12-22T11:58:33-05:00",
  "hoy": "2026-12-22",
  "canales": [
   "DescuentosHome",
@@ -35,8 +35,8 @@
  ],
  "resumen": {
   "2026-12-22": {
-   "total": 17,
-   "con_cupon": 3
+   "total": 24,
+   "con_cupon": 4
   },
   "2026-12-21": {
    "total": 116,
