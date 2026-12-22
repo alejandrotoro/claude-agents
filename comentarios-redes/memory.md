@@ -429,3 +429,12 @@ _(reglas generales que Alejo dio al responder los correos)_
   (`sha256:<hex>:<ruta absoluta>`), segun las instrucciones del conector. Con eso `estado.json` (48 KB) se
   sube sin que su texto pase por el contexto: se parchea con python y se manda la referencia. Es la otra mitad
   del ahorro, la de ESCRITURA, que faltaba desde el 21 dic.
+- 2026-12-22 (16:23): **La subida por referencia `sha256:<hex>:<ruta>` funciona de verdad.** Primera corrida que
+  escribe `estado.json` (51 KB) sin que su texto pase por el contexto: se parchea con python, se saca el sha256sum
+  y se manda la referencia en `content`. Junto con `_save_result_to_file` en las lecturas, cierra el ciclo completo
+  lectura-escritura sin cargar los archivos grandes. **Ojo al parchear: `notas` hay que conservarla entera** — un
+  recorte a las 14 ultimas habria borrado 20 notas de historial; se detecto comparando longitudes antes de subir.
+- 2026-12-22 (16:23): **Veintiseis dias sin un comentario nuevo.** Cuarta completa del martes, bandejas clavadas en el
+  baseline del 1 dic en las dos redes. El frame salio 1568x685 en las TRES pestanas, sin el cambio de alto del 07:23,
+  y el cierre de pestana fue limpio al primer intento: ese fallo del 07:23 era puntual, no un modo nuevo estable.
+
