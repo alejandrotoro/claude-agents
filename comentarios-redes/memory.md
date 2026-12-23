@@ -437,4 +437,14 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-22 (16:23): **Veintiseis dias sin un comentario nuevo.** Cuarta completa del martes, bandejas clavadas en el
   baseline del 1 dic en las dos redes. El frame salio 1568x685 en las TRES pestanas, sin el cambio de alto del 07:23,
   y el cierre de pestana fue limpio al primer intento: ese fallo del 07:23 era puntual, no un modo nuevo estable.
-
+- 2026-12-23 (13:23): **El frame cambia tambien ENTRE DIAS, y con el se mueve la barra de pestanas.** Hoy salio
+  1512x738 (ayer 1568x685) y las pestanas quedaron en y=103, con Instagram en x=917 y Facebook en x=710 — nada
+  que ver con las 745/578 de y=84 de ayer. Confirma la regla del 24 nov en su version dura: las coordenadas se
+  sacan del screenshot de ESA corrida, siempre, aunque la de ayer haya pegado cinco veces seguidas.
+- 2026-12-23 (13:23): **La regla de `_save_result_to_file` se rompio por SEXTA vez, otra vez con `memory.md`.**
+  El remedio escrito el 22 dic (mandar las DOS lecturas de GitHub en la MISMA tanda que Gmail) no se ejecuto: la
+  lectura de memory.md volvio a salir sola y de primera. Mientras el remedio dependa de recordarlo justo en la
+  primera llamada va a seguir fallando; lo unico que lo cierra es arrancar la completa con UNA tanda de tres
+  llamadas fijas (memory.md + estado.json + Gmail), las tres con la bandera, antes de pensar en nada mas.
+- 2026-12-23 (13:23): **Veintidos dias sin un comentario nuevo.** Tercera completa del miercoles y las dos bandejas
+  clavadas en el baseline del 1 dic. Van seis correos sin respuesta y nueve propuestas congeladas desde el 1 dic.
