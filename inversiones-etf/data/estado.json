@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-22T18:50:00-05:00",
-  "ultima_ejecucion": {"fecha": "2026-12-22T18:50:00-05:00", "modo": "DIARIO", "resultado": "sin alerta: SMH -4,74 % (bajo el umbral de 5 %) y -5,7 % en la semana, ya estaba bajo -30 % del máximo; reacción del mercado a la ley de chips ya avisada el 21-dic; ANT -7,17 % va al resumen del viernes; los tres ETFs dentro de banda"},
+  "actualizado": "2026-12-23T18:55:00-05:00",
+  "ultima_ejecucion": {"fecha": "2026-12-23T18:55:00-05:00", "modo": "DIARIO", "resultado": "sin alerta: rebote moderado (S&P 500 +0,82 %, SOX +1,7 %, SMH ~+2 % estimado), ningún umbral nuevo; SMH sigue bajo -30 % del máximo; tregua EE. UU.-China extendida a jul-2027, PCE de noviembre más caliente de lo esperado, ANT +10,92 % y decisión de Trump sobre la ley de chips antes del 1-ene van al resumen del viernes; los tres ETFs dentro de banda"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
     "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
     "fecha_referencia": "2026-12-16",
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.7058, "SMH": 0.1522, "VGIT": 0.1420}
+    "pesos_estimados": {"CSPX.L": 0.7038, "SMH": 0.1547, "VGIT": 0.1415}
   },
   "precios": {
-    "CSPX.L": {"fecha": "2026-12-22", "cierre": 791.2, "nota": "ESTIMADO: estimado del 21-dic (794.5) x S&P 500 -0,42 % del 22-dic (7318.07, AP/CNBC); cierre LSE del día no encontrado", "var_dia_pct": -0.42, "var_semana_pct": 0.25, "max_52s": 888.76, "dist_max_52s_pct": -11.0, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-6,2 %)"},
-    "SMH": {"fecha": "2026-12-22", "cierre": 443.85, "nota": "Morningstar 22-dic (-22.08, -4,74 %; rango 437.55-445.26). Cierre real del 21-dic fue 465.93 (-0,73 %, Fidelity/Yahoo), no 461.57 como se estimó ayer. SOX -4,57 % tras la ley de control de exportación de chips", "var_dia_pct": -4.74, "var_semana_pct": -5.69, "max_52s": 671.83, "dist_max_52s_pct": -33.9},
-    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21 ni del 22-dic en las fuentes; se mantiene el del 18-dic. Bono a 10 años estable en 5,02 % el 22-dic (AP vía thecompanychronicle): movimiento pequeño, no afecta reglas", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
+    "CSPX.L": {"fecha": "2026-12-23", "cierre": 792.0, "nota": "ESTIMADO: 791.2 x ~+0,1 % (S&P 500 casi plano a las 11:30 ET, cierre de Londres; 24/7 Wall St. S&P 7.337,70 +0,09 % en la mañana). El S&P cerró +0,82 % (7.378,44, CNBC): CSPX se 'pondrá al día' mañana. Cierre LSE no encontrado", "var_dia_pct": 0.1, "var_semana_pct": 0.35, "max_52s": 888.76, "dist_max_52s_pct": -10.9, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-6,1 %)"},
+    "SMH": {"fecha": "2026-12-23", "cierre": 452.7, "nota": "ESTIMADO: cierre 22-dic 443.85 (Yahoo/stockanalysis) x ~+2 % (SOX +1,7 % a 9.831, NVDA +4,36 %, AVGO +2,8 %, AMD +2,5 %, MU -0,4 %; TheStreet/marketintellabs). Cierre exacto no encontrado", "var_dia_pct": 2.0, "var_semana_pct": -3.8, "max_52s": 671.83, "dist_max_52s_pct": -32.6},
+    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21-23-dic en las fuentes; se mantiene el del 18-dic. 10 años ~4,98-5,02 %; PCE de noviembre 'más caliente de lo esperado' (24/7 Wall St.) sin movimiento grande reportado en bonos", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
   },
   "similares_semana": {
     "fecha": "2026-12-18",
@@ -24,7 +24,9 @@
     "ANT": {"var_dia_pct": 12.78, "var_semana_pct_aprox": 20, "nota": "Swingfolio: +12,78 % el 18-dic; capitalización > 2 billones USD; cierre 11-dic 121.64; IPO 83; entra al Nasdaq-100 el 21-dic; próximo desbloqueo 5-ene-2027 (hasta 303 M acciones)"},
     "ANT_21dic": {"cierre": 148.50, "var_dia_pct": -4.2, "nota": "primer día en el Nasdaq-100; mínimo 136.66 (-11,9 %); 18-dic cerró 155.07"},
     "ANT_22dic": {"cierre": 137.85, "var_dia_pct": -7.17, "nota": "Fool/GazeWire: cae con chips tras la ley de exportación + toma de ganancias post Nasdaq-100; volumen 37 % bajo el promedio; Burry habla de corto. Para el resumen del viernes"},
-    "mercado_22dic": {"sp500": 7318.07, "sp500_var_pct": -0.42, "nasdaq": 24745.98, "nasdaq_var_pct": -1.08, "sox_var_pct": -4.57, "nota": "NVDA -4,6 %, CDNS -13,9 %, SNPS -10,7 %, MRVL -7,6 %; petróleo +3 %; 10 años 5,02 %"}
+    "ANT_23dic": {"cierre_aprox": 152.9, "var_dia_pct": 10.92, "nota": "Swingfolio US Close 23-dic: ANT +10,92 %; cierre aprox. = 137.85 x 1,1092. Para el resumen del viernes"},
+    "mercado_22dic": {"sp500": 7318.07, "sp500_var_pct": -0.42, "nasdaq": 24745.98, "nasdaq_var_pct": -1.08, "sox_var_pct": -4.57, "nota": "NVDA -4,6 %, CDNS -13,9 %, SNPS -10,7 %, MRVL -7,6 %; petróleo +3 %; 10 años 5,02 %"},
+    "mercado_23dic": {"sp500": 7378.44, "sp500_var_pct": 0.82, "nasdaq": 25028.96, "nasdaq_var_pct": 1.14, "dow": 50106.46, "sox": 9831, "sox_var_pct": 1.7, "nota": "CNBC/TheStreet: Bessent anuncia a las 3:50 pm que EE. UU. y China extienden la tregua comercial 6 meses, al 10-jul-2027; NVDA +4,36 % a 140.81 (NYT: SpaceX compraría ~250.000 M USD en chips en 2027); Trump tiene hasta el 1-ene para decidir sobre la ley de exportación de chips; PCE de noviembre más caliente de lo esperado; WTI -3,6 %"}
   },
   "umbrales_cruzados": {
     "CSPX.L": ["-10"],
@@ -81,7 +83,16 @@
     "mlq|s p 500 falls 0 4 as chip stocks slide and anthropic drops 7",
     "fool|stock market today dec 22 anthropic falls amid tighter ai chip export limits",
     "benzinga|anthropic doesnt sell chips why is the stock falling with nvidia broadcom",
-    "yahoo|anthropic sinks 7 as chip export curbs hit ai stocks burry says the ai bubble has popped"
+    "yahoo|anthropic sinks 7 as chip export curbs hit ai stocks burry says the ai bubble has popped",
+    "cnbc|dow closes above 50000 as year-end rally gains steam us-china trade truce extended",
+    "thestreet|stock market today december 23 2026 s p 500 closes at its highest since dec",
+    "swingfolio|us close 23 dec 2026 s p 500 0 82 as nvda rebounds 4 36 and the us-china truce is extended ant 10 92",
+    "marketintellabs|us-china trade truce extended six months to july 10",
+    "startupfortune|us and china extend their trade truce to july 10 2027 and chip stocks jump",
+    "thecompanychronicle|stocks close higher nvidia bounces 4 4 and the dow is back above 50000",
+    "seekingalpha|chip stocks under pressure as export curbs weigh on equipment makers",
+    "247wallst|s p 500 today what investors need to know as rate hike fears grow",
+    "yahoo|stock market today dow s p 500 nasdaq gain as tech rebounds anthropic stock surges"
   ],
   "respuestas_procesadas": []
 }
