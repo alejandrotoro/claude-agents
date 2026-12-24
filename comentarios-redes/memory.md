@@ -458,3 +458,12 @@ _(reglas generales que Alejo dio al responder los correos)_
   dos bandejas clavadas en el baseline del 1 dic y cero aprobaciones: los seis correos siguen con un solo mensaje
   cada uno. El frame se mantuvo en 1512x738 y las pestanas en y=103 (IG 917, FB 710) en las tres completas de hoy
   (13:23, 16:23 y 19:23): el frame cambia entre dias, no dentro del dia.
+- 2026-12-24 (07:23): **La regla de `_save_result_to_file` se rompio por OCTAVA vez, otra vez con `memory.md`.**
+  Esta vez si se mandaron las dos lecturas de GitHub juntas, pero sin la bandera en memory.md: entraron 20 KB al
+  contexto. Lo unico que lo cierra sigue siendo cambiar el PASO 0 del prompt para que diga literalmente que las dos
+  lecturas van con `_save_result_to_file`. Nota util del dia: la relectura de `memory.md` CON la bandera sirve para
+  parchearlo sin que su texto pase por el contexto, igual que `estado.json`.
+- 2026-12-24 (07:23): **El frame volvio a 1568x685 y las pestanas a y=84 (IG 745, FB 578)**, despues de los tres dias
+  en 1512x738 con y=103. Confirma que el frame cambia entre dias sin patron: sacarlo siempre del screenshot del dia.
+- 2026-12-24 (07:23): **Veintitres dias sin un comentario nuevo**, ahora en Nochebuena. Instagram con las mismas diez
+  entradas en el mismo orden y Facebook en dos con la pagina hablando de ultimo: la bandeja lleva quieta desde el 1 dic.
