@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-23T18:55:00-05:00",
-  "ultima_ejecucion": {"fecha": "2026-12-23T18:55:00-05:00", "modo": "DIARIO", "resultado": "sin alerta: rebote moderado (S&P 500 +0,82 %, SOX +1,7 %, SMH ~+2 % estimado), ningún umbral nuevo; SMH sigue bajo -30 % del máximo; tregua EE. UU.-China extendida a jul-2027, PCE de noviembre más caliente de lo esperado, ANT +10,92 % y decisión de Trump sobre la ley de chips antes del 1-ene van al resumen del viernes; los tres ETFs dentro de banda"},
+  "actualizado": "2026-12-24T18:50:00-05:00",
+  "ultima_ejecucion": {"fecha": "2026-12-24T18:50:00-05:00", "modo": "DIARIO", "resultado": "sin alerta: sesión corta de Nochebuena (S&P 500 +0,71 % a 7.430,93; SOX -0,90 %, -4,4 % en la semana); SMH ~-0,6 % estimado, ningún umbral nuevo; CSPX.L estimado ~798 (a -10,2 % del máximo 888,76, cerca de recuperar el -10 %); Trump dice que firmará la ley de exportación de chips (continuación de la alerta regla 5 del 21-dic, reacción leve) va al resumen del viernes; los tres ETFs dentro de banda"},
   "portafolio": {
     "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
     "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
     "fecha_referencia": "2026-12-16",
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.7038, "SMH": 0.1547, "VGIT": 0.1415}
+    "pesos_estimados": {"CSPX.L": 0.7061, "SMH": 0.1531, "VGIT": 0.1408}
   },
   "precios": {
-    "CSPX.L": {"fecha": "2026-12-23", "cierre": 792.0, "nota": "ESTIMADO: 791.2 x ~+0,1 % (S&P 500 casi plano a las 11:30 ET, cierre de Londres; 24/7 Wall St. S&P 7.337,70 +0,09 % en la mañana). El S&P cerró +0,82 % (7.378,44, CNBC): CSPX se 'pondrá al día' mañana. Cierre LSE no encontrado", "var_dia_pct": 0.1, "var_semana_pct": 0.35, "max_52s": 888.76, "dist_max_52s_pct": -10.9, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-6,1 %)"},
-    "SMH": {"fecha": "2026-12-23", "cierre": 452.7, "nota": "ESTIMADO: cierre 22-dic 443.85 (Yahoo/stockanalysis) x ~+2 % (SOX +1,7 % a 9.831, NVDA +4,36 %, AVGO +2,8 %, AMD +2,5 %, MU -0,4 %; TheStreet/marketintellabs). Cierre exacto no encontrado", "var_dia_pct": 2.0, "var_semana_pct": -3.8, "max_52s": 671.83, "dist_max_52s_pct": -32.6},
-    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21-23-dic en las fuentes; se mantiene el del 18-dic. 10 años ~4,98-5,02 %; PCE de noviembre 'más caliente de lo esperado' (24/7 Wall St.) sin movimiento grande reportado en bonos", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
+    "CSPX.L": {"fecha": "2026-12-24", "cierre": 798.0, "nota": "ESTIMADO: 792.0 x ~+0,75 % (LSE cerró temprano, 12:30 GMT = 7:30 ET; se 'pone al día' con el cierre del S&P del 23-dic, +0,82 %, más futuros +0,2-0,3 % en la mañana del 24). Cierre LSE no encontrado. S&P 500 cerró 7.430,93 (+0,71 %) a la 1 p. m. ET", "var_dia_pct": 0.75, "var_semana_pct": 1.1, "max_52s": 888.76, "dist_max_52s_pct": -10.2, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-5,4 %). Recuperaría el umbral -10 sobre ~799.9"},
+    "SMH": {"fecha": "2026-12-24", "cierre": 450.0, "nota": "ESTIMADO: 452.7 x ~-0,6 % (SOX -0,90 %; NVDA +0,72 % a 141.83, AVGO -0,32 % a 398.38, AMD -1,34 %, MU -1,41 %, MRVL -2,4 %; Kalkine/TheStreet/Sedaily). Chips cayeron tras el reporte de NBC de que Trump firmará la ley de exportación. Cierre exacto no encontrado", "var_dia_pct": -0.6, "var_semana_pct": -4.4, "max_52s": 671.83, "dist_max_52s_pct": -33.0},
+    "VGIT": {"fecha": "2026-12-18", "cierre": 57.23, "nota": "Sin cierre del 21-24-dic en las fuentes; se mantiene el del 18-dic. 10 años ~5,0 % (briefs.co 21/22-dic); mercado de bonos cerró temprano el 24-dic y cerrado el 25", "var_dia_pct": null, "var_semana_pct": null, "max_52s": 60.76, "dist_max_52s_pct": -5.8}
   },
   "similares_semana": {
     "fecha": "2026-12-18",
@@ -25,8 +25,10 @@
     "ANT_21dic": {"cierre": 148.50, "var_dia_pct": -4.2, "nota": "primer día en el Nasdaq-100; mínimo 136.66 (-11,9 %); 18-dic cerró 155.07"},
     "ANT_22dic": {"cierre": 137.85, "var_dia_pct": -7.17, "nota": "Fool/GazeWire: cae con chips tras la ley de exportación + toma de ganancias post Nasdaq-100; volumen 37 % bajo el promedio; Burry habla de corto. Para el resumen del viernes"},
     "ANT_23dic": {"cierre_aprox": 152.9, "var_dia_pct": 10.92, "nota": "Swingfolio US Close 23-dic: ANT +10,92 %; cierre aprox. = 137.85 x 1,1092. Para el resumen del viernes"},
+    "ANT_24dic": {"cierre": 157.05, "var_dia_pct": 2.7, "nota": "Fool ticker 24-dic: 157.05 (+4.14, +2,7 %); nuevo cierre récord sobre 155.07 del 18-dic. Semana (vs 155.07) ~+1,3 %. Para el resumen del viernes"},
     "mercado_22dic": {"sp500": 7318.07, "sp500_var_pct": -0.42, "nasdaq": 24745.98, "nasdaq_var_pct": -1.08, "sox_var_pct": -4.57, "nota": "NVDA -4,6 %, CDNS -13,9 %, SNPS -10,7 %, MRVL -7,6 %; petróleo +3 %; 10 años 5,02 %"},
-    "mercado_23dic": {"sp500": 7378.44, "sp500_var_pct": 0.82, "nasdaq": 25028.96, "nasdaq_var_pct": 1.14, "dow": 50106.46, "sox": 9831, "sox_var_pct": 1.7, "nota": "CNBC/TheStreet: Bessent anuncia a las 3:50 pm que EE. UU. y China extienden la tregua comercial 6 meses, al 10-jul-2027; NVDA +4,36 % a 140.81 (NYT: SpaceX compraría ~250.000 M USD en chips en 2027); Trump tiene hasta el 1-ene para decidir sobre la ley de exportación de chips; PCE de noviembre más caliente de lo esperado; WTI -3,6 %"}
+    "mercado_23dic": {"sp500": 7378.44, "sp500_var_pct": 0.82, "nasdaq": 25028.96, "nasdaq_var_pct": 1.14, "dow": 50106.46, "sox": 9831, "sox_var_pct": 1.7, "nota": "CNBC/TheStreet: Bessent anuncia a las 3:50 pm que EE. UU. y China extienden la tregua comercial 6 meses, al 10-jul-2027; NVDA +4,36 % a 140.81 (NYT: SpaceX compraría ~250.000 M USD en chips en 2027); Trump tiene hasta el 1-ene para decidir sobre la ley de exportación de chips; PCE de noviembre más caliente de lo esperado; WTI -3,6 %"},
+    "mercado_24dic": {"sp500": 7430.93, "sp500_var_pct": 0.71, "nasdaq": 25187.15, "nasdaq_var_pct": 0.63, "dow": 50539.15, "sox_var_pct": -0.90, "sox_var_semana_pct": -4.4, "nota": "Sesión corta (1 p. m. ET), segunda semana ganadora del S&P (Reuters vía nglobenews; Fool; stocktitan). A las 12:38 p. m. NBC: Trump dice que firmará el Export Controls Modernization Act ('no voy a vetar'); chips a mínimos de sesión y luego recortan; China amenaza con contramedidas; tierras raras suben. Mercados cerrados el 25-dic; reabren lunes 28-dic. Para el resumen del viernes"}
   },
   "umbrales_cruzados": {
     "CSPX.L": ["-10"],
@@ -92,7 +94,18 @@
     "thecompanychronicle|stocks close higher nvidia bounces 4 4 and the dow is back above 50000",
     "seekingalpha|chip stocks under pressure as export curbs weigh on equipment makers",
     "247wallst|s p 500 today what investors need to know as rate hike fears grow",
-    "yahoo|stock market today dow s p 500 nasdaq gain as tech rebounds anthropic stock surges"
+    "yahoo|stock market today dow s p 500 nasdaq gain as tech rebounds anthropic stock surges",
+    "zacks|stock market news for dec 24 2026",
+    "fool|stock market today dec 24 stocks keep climbing as easing trade tensions fuel a santa claus rally",
+    "247wallst|stock market today a holiday-shortened day starts the santa claus rally period",
+    "nglobenews|wall street ends higher in shortened christmas eve session as trade truce lifts sentiment",
+    "stocktitan|stock market today december 24 2026 us stocks close higher on christmas eve",
+    "reuters|trump to sign chip export controls into law soon nbc news reports",
+    "axios|trump says he will sign bill cracking down on chip exports",
+    "yahoo|trump says hell sign sweeping ai chips export bill report",
+    "thestreet|stock market today december 24 2026 the santa rally kicks off with two breadth records",
+    "kalkine|president says he will sign chip export bill as nvidia gains and broadcom slips",
+    "sedaily|wall street rallies on santa hopes but chip stocks slip"
   ],
   "respuestas_procesadas": []
 }
