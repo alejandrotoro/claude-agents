@@ -487,3 +487,14 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-24 (13:23): **Veintitres dias sin un comentario nuevo**, tercera completa de Nochebuena. Instagram con
   "Comenta NOVENA" arriba y "Cony Rubio T / 1 de December" y Facebook en dos entradas con la pagina hablando de
   ultimo en las dos: la bandeja lleva quieta desde el 1 dic y la Nochebuena no la movio.
+- 2026-12-24 (16:23): **Ninguna propuesta del agente se ha publicado nunca.** Se abrio el hilo de
+  natilla en Facebook porque el preview de la bandeja decia "Dieta - Jackelin Garzon Rodriguez
+  hola!..." y ese texto no cuadraba con la propuesta que estado.json tenia como "publicada" el
+  2 dic 14:08. El hilo tiene una sola respuesta y es de Alejo a mano ("hola! estamos ubicados
+  enseguida del Edificio Pranha..."). O sea que las dos entradas marcadas "publicada" las
+  contesto el, no el agente. **Regla: una respuesta de la pagina que aparezca sola no prueba que
+  la haya puesto el agente — hay que comparar el texto antes de darla por publicada.**
+- 2026-12-24 (16:23): **Veinticuatro dias sin un comentario nuevo** (el ultimo, conyrt, el 1 dic).
+  Ni la tarde de Nochebuena movio la bandeja. El frame cambio otra vez (1534x775, pestanas en
+  y=103 con IG en x=915 y FB en x=712): van tres frames distintos en cuatro dias, asi que las
+  coordenadas se sacan siempre del screenshot de la corrida.
