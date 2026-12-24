@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "fecha": "2026-12-24T06:43:49-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "fecha": "2026-12-24T06:43:49-05:00"
   },
   "Falabella": {
    "ok": true,
    "leidos": 262,
-   "ofertas": 94,
+   "ofertas": 95,
    "errores": [],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "fecha": "2026-12-24T06:43:49-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
-   "ofertas": 29,
+   "ofertas": 30,
    "errores": [],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "fecha": "2026-12-24T06:43:49-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "fecha": "2026-12-24T06:43:49-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,23 +56,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "fecha": "2026-12-24T06:43:49-05:00"
   },
   "Amazon": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
-   "errores": [
-    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
-    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
-    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
-    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
-    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
-   ],
-   "fecha": "2026-12-23T22:29:14-05:00"
+   "ok": true,
+   "leidos": 176,
+   "ofertas": 9,
+   "errores": [],
+   "fecha": "2026-12-24T06:43:49-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-23T22:29:14-05:00",
+ "ultima_revision_tiendas": "2026-12-24T06:43:49-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2438,18 +2432,23 @@
    "precio": 489000,
    "cupon": null,
    "fecha": "2026-12-23T18:18:17-05:00"
+  },
+  "amazon:B0HQNJ6X4L": {
+   "precio": 24.99,
+   "cupon": null,
+   "fecha": "2026-12-24T06:43:49-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-12-23",
+  "intentado": "2026-12-24",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-23T22:29:14-05:00",
-  "ofertas": 262,
-  "nuevas": 0,
-  "alertas": 0,
+  "fecha": "2026-12-24T06:43:49-05:00",
+  "ofertas": 272,
+  "nuevas": 1,
+  "alertas": 1,
   "tiendas_revisadas": true
  }
 }
