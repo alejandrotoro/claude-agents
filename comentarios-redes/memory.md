@@ -448,3 +448,13 @@ _(reglas generales que Alejo dio al responder los correos)_
   llamadas fijas (memory.md + estado.json + Gmail), las tres con la bandera, antes de pensar en nada mas.
 - 2026-12-23 (13:23): **Veintidos dias sin un comentario nuevo.** Tercera completa del miercoles y las dos bandejas
   clavadas en el baseline del 1 dic. Van seis correos sin respuesta y nueve propuestas congeladas desde el 1 dic.
+- 2026-12-23 (19:23): **La regla de `_save_result_to_file` se rompio por SEPTIMA vez, otra vez con `memory.md`
+  y otra vez por ser la PRIMERA llamada de la completa.** El remedio del 13:23 (arrancar con UNA tanda de tres
+  llamadas fijas) tampoco se ejecuto seis horas despues. Siete fallos y todos identicos: el remedio escrito no
+  sirve porque hay que recordarlo antes de leer la nota que lo dice. Lo unico que queda por probar es cambiar el
+  PROMPT del agente para que el PASO 0 diga literalmente "las dos lecturas de GitHub van en la misma tanda que
+  la busqueda de Gmail, las tres con `_save_result_to_file`" — mientras viva solo aqui va a seguir fallando.
+- 2026-12-23 (19:23): **Veintidos dias sin un comentario nuevo.** El miercoles cerro su ultima completa con las
+  dos bandejas clavadas en el baseline del 1 dic y cero aprobaciones: los seis correos siguen con un solo mensaje
+  cada uno. El frame se mantuvo en 1512x738 y las pestanas en y=103 (IG 917, FB 710) en las tres completas de hoy
+  (13:23, 16:23 y 19:23): el frame cambia entre dias, no dentro del dia.
