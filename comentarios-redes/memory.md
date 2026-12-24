@@ -467,3 +467,12 @@ _(reglas generales que Alejo dio al responder los correos)_
   en 1512x738 con y=103. Confirma que el frame cambia entre dias sin patron: sacarlo siempre del screenshot del dia.
 - 2026-12-24 (07:23): **Veintitres dias sin un comentario nuevo**, ahora en Nochebuena. Instagram con las mismas diez
   entradas en el mismo orden y Facebook en dos con la pagina hablando de ultimo: la bandeja lleva quieta desde el 1 dic.
+- 2026-12-24 (10:23): **La regla de `_save_result_to_file` se rompio por NOVENA vez, otra vez con `memory.md` y
+  otra vez por ser la PRIMERA llamada de la completa.** Nueve fallos identicos en cuatro dias. Queda claro que ninguna
+  nota de aqui lo arregla, porque se lee despues de fallar: el unico arreglo real es que el PASO 0 del prompt diga
+  literalmente que las dos lecturas de GitHub van con `_save_result_to_file` y en la misma tanda que Gmail. Mientras
+  tanto, el dano se acota releyendo el archivo CON la bandera para parchearlo, que es lo que se hizo hoy otra vez.
+- 2026-12-24 (10:23): **Veintitres dias sin un comentario nuevo**, segunda completa de Nochebuena. Instagram con las mismas
+  diez entradas en el mismo orden y Facebook en dos (Jackelin 2 de Dic, Felipe 21 de Nov) con la pagina hablando de ultimo:
+  la bandeja lleva quieta desde el 1 dic. Frame 1568x685 y pestanas en y=84 (IG 745, FB 578), igual que a las 07:23 — hoy el
+  frame no cambia entre corridas.
