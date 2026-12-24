@@ -476,3 +476,14 @@ _(reglas generales que Alejo dio al responder los correos)_
   diez entradas en el mismo orden y Facebook en dos (Jackelin 2 de Dic, Felipe 21 de Nov) con la pagina hablando de ultimo:
   la bandeja lleva quieta desde el 1 dic. Frame 1568x685 y pestanas en y=84 (IG 745, FB 578), igual que a las 07:23 — hoy el
   frame no cambia entre corridas.
+- 2026-12-24 (13:23): **El frame SI puede cambiar entre corridas del mismo dia.** Hoy salio 1568x685 con las
+  pestanas en y=84 (IG 745, FB 578) a las 07:23 y a las 10:23, y 1512x738 con y=103 (IG 917, FB 710) a las 13:23.
+  Queda derogada la nota del 23 dic 19:23 (el frame cambia entre dias, no dentro del dia): la unica regla que
+  aguanta es sacar las coordenadas del screenshot de ESE momento, como ya decia la del 22 dic 07:23.
+- 2026-12-24 (13:23): **La regla de `_save_result_to_file` se rompio por DECIMA vez.** Esta vez las dos lecturas de
+  GitHub si salieron juntas y en la misma tanda que Gmail, pero sin la bandera: `estado.json` se salvo solo por
+  tamano y `memory.md` entro entero al contexto. El arreglo sigue siendo el mismo y sigue sin hacerse: que el PASO 0
+  del prompt lo diga literalmente.
+- 2026-12-24 (13:23): **Veintitres dias sin un comentario nuevo**, tercera completa de Nochebuena. Instagram con
+  "Comenta NOVENA" arriba y "Cony Rubio T / 1 de December" y Facebook en dos entradas con la pagina hablando de
+  ultimo en las dos: la bandeja lleva quieta desde el 1 dic y la Nochebuena no la movio.
