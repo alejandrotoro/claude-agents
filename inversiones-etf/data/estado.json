@@ -1,50 +1,201 @@
 {
   "actualizado": "2026-12-25T18:45:00-05:00",
-  "ultima_ejecucion": {"fecha": "2026-12-25T18:45:00-05:00", "modo": "SEMANAL", "resultado": "resumen semanal enviado (Navidad, mercados cerrados; cierres del 24-dic, semana 21-24 dic): CSPX.L 799,74 (+1,3 % sem, -10,02 % del máximo 888,76, sigue bajo el -10 por 0,02 pp), SMH 448,65 (-4,7 % sem, -33,2 % del máximo), VGIT ~57,13 (23-dic, -0,2 % sem); pesos 70,7/15,3/14,1 dentro de banda; sin umbrales nuevos ni sugerencias; Trump reitera que firmará la ley de exportación de chips con discreción presidencial; ANT récord 157,05"},
+  "ultima_ejecucion": {
+    "fecha": "2026-12-25T18:45:00-05:00",
+    "modo": "SEMANAL",
+    "resultado": "resumen semanal enviado (Navidad, mercados cerrados; cierres del 24-dic, semana 21-24 dic): CSPX.L 799,74 (+1,3 % sem, -10,02 % del máximo 888,76, sigue bajo el -10 por 0,02 pp), SMH 448,65 (-4,7 % sem, -33,2 % del máximo), VGIT ~57,13 (23-dic, -0,2 % sem); pesos 70,7/15,3/14,1 dentro de banda; sin umbrales nuevos ni sugerencias; Trump reitera que firmará la ley de exportación de chips con discreción presidencial; ANT récord 157,05"
+  },
   "portafolio": {
-    "objetivo": {"CSPX.L": 0.70, "SMH": 0.15, "VGIT": 0.15},
-    "precio_referencia": {"CSPX.L": 749.57, "SMH": 417.75, "VGIT": 57.75},
+    "objetivo": {
+      "CSPX.L": 0.7,
+      "SMH": 0.15,
+      "VGIT": 0.15
+    },
+    "precio_referencia": {
+      "CSPX.L": 749.57,
+      "SMH": 417.75,
+      "VGIT": 57.75
+    },
     "fecha_referencia": "2026-12-16",
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
-    "pesos_estimados": {"CSPX.L": 0.7070, "SMH": 0.1525, "VGIT": 0.1405}
+    "pesos_estimados": {
+      "CSPX.L": 0.707,
+      "SMH": 0.1525,
+      "VGIT": 0.1405
+    }
   },
   "precios": {
-    "CSPX.L": {"fecha": "2026-12-24", "cierre": 799.74, "nota": "Investing.com: cierre LSE 24-dic (sesión corta) 799,74, previo 792,88 (23-dic). NAV iShares 24-dic 803,32 (+0,72 %). 18-dic 789,23", "var_dia_pct": 0.87, "var_semana_pct": 1.33, "max_52s": 888.76, "dist_max_52s_pct": -10.02, "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-4,8 %). Recuperaría el umbral -10 sobre ~799.9"},
-    "SMH": {"fecha": "2026-12-24", "cierre": 448.65, "nota": "Cierre 1 p. m. ET (stockanalysis/Zacks/Yahoo); previo 451,68; 18-dic 470,61. YTD ~+25,8 % (Finviz)", "var_dia_pct": -0.67, "var_semana_pct": -4.67, "max_52s": 671.83, "dist_max_52s_pct": -33.2},
-    "VGIT": {"fecha": "2026-12-23", "cierre": 57.13, "nota": "Morningstar 23-dic 3:56 pm 57,13 (previo 57,16); cierre del 24-dic no encontrado. 10 años 5,02 %. Precio YTD ~-4,4 % (MarketBeat), retorno total YTD ~-0,7 % (Yahoo, 17-dic)", "var_dia_pct": -0.05, "var_semana_pct": -0.17, "max_52s": 60.76, "dist_max_52s_pct": -6.0}
+    "CSPX.L": {
+      "fecha": "2026-12-24",
+      "cierre": 799.74,
+      "nota": "Investing.com: cierre LSE 24-dic (sesión corta) 799,74, previo 792,88 (23-dic). NAV iShares 24-dic 803,32 (+0,72 %). 18-dic 789,23",
+      "var_dia_pct": 0.87,
+      "var_semana_pct": 1.33,
+      "max_52s": 888.76,
+      "dist_max_52s_pct": -10.02,
+      "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-4,8 %). Recuperaría el umbral -10 sobre ~799.9"
+    },
+    "SMH": {
+      "fecha": "2026-12-24",
+      "cierre": 448.65,
+      "nota": "Cierre 1 p. m. ET (stockanalysis/Zacks/Yahoo); previo 451,68; 18-dic 470,61. YTD ~+25,8 % (Finviz)",
+      "var_dia_pct": -0.67,
+      "var_semana_pct": -4.67,
+      "max_52s": 671.83,
+      "dist_max_52s_pct": -33.2
+    },
+    "VGIT": {
+      "fecha": "2026-12-23",
+      "cierre": 57.13,
+      "nota": "Morningstar 23-dic 3:56 pm 57,13 (previo 57,16); cierre del 24-dic no encontrado. 10 años 5,02 %. Precio YTD ~-4,4 % (MarketBeat), retorno total YTD ~-0,7 % (Yahoo, 17-dic)",
+      "var_dia_pct": -0.05,
+      "var_semana_pct": -0.17,
+      "max_52s": 60.76,
+      "dist_max_52s_pct": -6.0
+    }
   },
   "similares_semana": {
     "fecha": "2026-12-24",
-    "VOO": {"cierre": 680.68, "var_semana_pct_aprox": 1.5, "var_anio_pct_aprox": 8.6, "nota": "semana incluye ex-dividendo 2,04 el 21-dic; S&P 500 7.430,93, semana +1,77 %, año ~+8,6 % (precio)"},
-    "QQQM": {"cierre": 280.38, "var_semana_pct_aprox": 0.4, "var_anio_pct_aprox": 6.4, "nota": "ex-dividendo 1,48 el 21-dic; año aproximado"},
-    "SOXX": {"cierre": 141.76, "var_semana_pct_aprox": -4.5, "var_anio_pct_aprox": 41, "nota": "SOX semana -4,4 %; año aprox. vs mínimo 52s 100,37 del 31-dic-2025; -35 % del máximo 218,65 (22-jun)"},
-    "AIQ": {"cierre": 59.72, "nota": "semana sin dato fiable; retorno 1 año +16,9 % (stockanalysis)"},
-    "IAUM": {"nota": "oro 3.647 USD/oz el 24-dic, -1,2 % en la semana, ~-17 % en el año (USA Today/goldprice)"},
-    "ANT": {"cierre": 157.05, "var_semana_pct_aprox": 1.3, "nota": "récord de cierre 24-dic; +89 % desde la IPO (83); cap. ~2,1 billones USD; desbloqueo 5-ene-2027 (hasta 303 M acciones); Citi Buy 185, Jefferies top pick; insiders vendieron ~636 M USD en 3 meses (GuruFocus)"},
-    "ANT_21dic": {"cierre": 148.50, "var_dia_pct": -4.2},
-    "ANT_22dic": {"cierre": 137.85, "var_dia_pct": -7.17},
-    "ANT_23dic": {"cierre": 152.89, "var_dia_pct": 10.9},
-    "ANT_24dic": {"cierre": 157.05, "var_dia_pct": 2.71},
-    "mercado_22dic": {"sp500": 7318.07, "sp500_var_pct": -0.42, "nasdaq": 24745.98, "nasdaq_var_pct": -1.08, "sox_var_pct": -4.57},
-    "mercado_23dic": {"sp500": 7378.44, "sp500_var_pct": 0.82, "nasdaq": 25028.96, "nasdaq_var_pct": 1.14, "dow": 50106.46, "sox_var_pct": 1.7, "nota": "tregua EE. UU.-China extendida al 10-jul-2027; PCE de noviembre más caliente"},
-    "mercado_24dic": {"sp500": 7430.93, "sp500_var_pct": 0.71, "nasdaq": 25187.15, "nasdaq_var_pct": 0.63, "dow": 50539.15, "sox_var_pct": -0.90, "sox_var_semana_pct": -4.4, "nota": "sesión corta; Trump dice que firmará la ley de exportación de chips (ABC/NPR: con discreción presidencial sobre qué chips vender). Mercado ve 63 % de probabilidad de alza de la Fed en marzo (Schwab)"}
+    "VOO": {
+      "cierre": 680.68,
+      "var_semana_pct_aprox": 1.5,
+      "var_anio_pct_aprox": 8.6,
+      "nota": "semana incluye ex-dividendo 2,04 el 21-dic; S&P 500 7.430,93, semana +1,77 %, año ~+8,6 % (precio)"
+    },
+    "QQQM": {
+      "cierre": 280.38,
+      "var_semana_pct_aprox": 0.4,
+      "var_anio_pct_aprox": 6.4,
+      "nota": "ex-dividendo 1,48 el 21-dic; año aproximado"
+    },
+    "SOXX": {
+      "cierre": 141.76,
+      "var_semana_pct_aprox": -4.5,
+      "var_anio_pct_aprox": 41,
+      "nota": "SOX semana -4,4 %; año aprox. vs mínimo 52s 100,37 del 31-dic-2025; -35 % del máximo 218,65 (22-jun)"
+    },
+    "AIQ": {
+      "cierre": 59.72,
+      "nota": "semana sin dato fiable; retorno 1 año +16,9 % (stockanalysis)"
+    },
+    "IAUM": {
+      "nota": "oro 3.647 USD/oz el 24-dic, -1,2 % en la semana, ~-17 % en el año (USA Today/goldprice)"
+    },
+    "ANT": {
+      "cierre": 157.05,
+      "var_semana_pct_aprox": 1.3,
+      "nota": "récord de cierre 24-dic; +89 % desde la IPO (83); cap. ~2,1 billones USD; desbloqueo 5-ene-2027 (hasta 303 M acciones); Citi Buy 185, Jefferies top pick; insiders vendieron ~636 M USD en 3 meses (GuruFocus)"
+    },
+    "ANT_21dic": {
+      "cierre": 148.5,
+      "var_dia_pct": -4.2
+    },
+    "ANT_22dic": {
+      "cierre": 137.85,
+      "var_dia_pct": -7.17
+    },
+    "ANT_23dic": {
+      "cierre": 152.89,
+      "var_dia_pct": 10.9
+    },
+    "ANT_24dic": {
+      "cierre": 157.05,
+      "var_dia_pct": 2.71
+    },
+    "mercado_22dic": {
+      "sp500": 7318.07,
+      "sp500_var_pct": -0.42,
+      "nasdaq": 24745.98,
+      "nasdaq_var_pct": -1.08,
+      "sox_var_pct": -4.57
+    },
+    "mercado_23dic": {
+      "sp500": 7378.44,
+      "sp500_var_pct": 0.82,
+      "nasdaq": 25028.96,
+      "nasdaq_var_pct": 1.14,
+      "dow": 50106.46,
+      "sox_var_pct": 1.7,
+      "nota": "tregua EE. UU.-China extendida al 10-jul-2027; PCE de noviembre más caliente"
+    },
+    "mercado_24dic": {
+      "sp500": 7430.93,
+      "sp500_var_pct": 0.71,
+      "nasdaq": 25187.15,
+      "nasdaq_var_pct": 0.63,
+      "dow": 50539.15,
+      "sox_var_pct": -0.9,
+      "sox_var_semana_pct": -4.4,
+      "nota": "sesión corta; Trump dice que firmará la ley de exportación de chips (ABC/NPR: con discreción presidencial sobre qué chips vender). Mercado ve 63 % de probabilidad de alza de la Fed en marzo (Schwab)"
+    }
   },
   "umbrales_cruzados": {
-    "CSPX.L": ["-10"],
-    "SMH": ["-10", "-20", "-30"],
+    "CSPX.L": [
+      "-10"
+    ],
+    "SMH": [
+      "-10",
+      "-20",
+      "-30"
+    ],
     "VGIT": []
   },
   "alertas_enviadas": [
-    {"fecha": "2026-12-16", "tipo": "regla1_movimiento_fuerte", "ticker": "SMH", "detalle": "+5,5 % en el día (409.58 -> ~432.28); rebote de semis, SOX +5,99 %"},
-    {"fecha": "2026-12-16", "tipo": "linea_base_umbrales", "ticker": "SMH,CSPX.L", "detalle": "primera corrida: SMH ya estaba < -30 % del máximo 52s y CSPX.L < -10 %; registrados como línea base, no como alerta nueva"},
-    {"fecha": "2026-12-17", "tipo": "regla1_movimiento_fuerte", "ticker": "SMH", "detalle": "+7,7 % en el día (432.29 -> ~465.56); SOX +8,65 %, NVDA +11,75 %; Trump acepta vender chips 'no élite' a China y Lutnick calma el caso de contrabando de Nvidia. SMH a -30,7 % del máximo, cerca de recuperar el umbral -30"},
-    {"fecha": "2026-12-18", "tipo": "regla1_movimiento_fuerte_semana", "ticker": "SMH", "detalle": "+10,2 % en la semana (~427.0 -> 470.61); SOX +11,2 %, mejor semana desde abril"},
-    {"fecha": "2026-12-18", "tipo": "regla2_recupera_umbral", "ticker": "SMH", "detalle": "vuelve por encima de -30 % del máximo de 52 semanas (470.61 vs 671.83 = -29,95 %); justo en el límite"},
-    {"fecha": "2026-12-18", "tipo": "resumen_semanal", "ticker": "CSPX.L,SMH,VGIT", "detalle": "pesos estimados 69,9 / 16,0 / 14,1; todo dentro de banda"},
-    {"fecha": "2026-12-21", "tipo": "regla5_controles_exportacion", "ticker": "SMH", "detalle": "Cámara aprueba 331-0 el Export Controls Modernization Act (ya pasó el Senado); va a Trump. Control del Congreso sobre exportación de chips avanzados, rastreo de chips y presión a aliados (ASML DUV, Japón). Equipos KLA/AMAT/LRCX -4 a -5 %"},
-    {"fecha": "2026-12-21", "tipo": "regla2_cruza_umbral", "ticker": "SMH", "detalle": "vuelve por debajo de -30 % del máximo de 52 semanas (461.57 vs 671.83 = -31,3 %); incluye ex-dividendo de 1,24 USD"},
-    {"fecha": "2026-12-25", "tipo": "resumen_semanal", "ticker": "CSPX.L,SMH,VGIT", "detalle": "semana 21-24 dic: CSPX.L +1,3 %, SMH -4,7 %, VGIT -0,2 %; pesos estimados 70,7 / 15,3 / 14,1; todo dentro de banda; sin sugerencias"}
+    {
+      "fecha": "2026-12-16",
+      "tipo": "regla1_movimiento_fuerte",
+      "ticker": "SMH",
+      "detalle": "+5,5 % en el día (409.58 -> ~432.28); rebote de semis, SOX +5,99 %"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "linea_base_umbrales",
+      "ticker": "SMH,CSPX.L",
+      "detalle": "primera corrida: SMH ya estaba < -30 % del máximo 52s y CSPX.L < -10 %; registrados como línea base, no como alerta nueva"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tipo": "regla1_movimiento_fuerte",
+      "ticker": "SMH",
+      "detalle": "+7,7 % en el día (432.29 -> ~465.56); SOX +8,65 %, NVDA +11,75 %; Trump acepta vender chips 'no élite' a China y Lutnick calma el caso de contrabando de Nvidia. SMH a -30,7 % del máximo, cerca de recuperar el umbral -30"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "regla1_movimiento_fuerte_semana",
+      "ticker": "SMH",
+      "detalle": "+10,2 % en la semana (~427.0 -> 470.61); SOX +11,2 %, mejor semana desde abril"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "regla2_recupera_umbral",
+      "ticker": "SMH",
+      "detalle": "vuelve por encima de -30 % del máximo de 52 semanas (470.61 vs 671.83 = -29,95 %); justo en el límite"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "resumen_semanal",
+      "ticker": "CSPX.L,SMH,VGIT",
+      "detalle": "pesos estimados 69,9 / 16,0 / 14,1; todo dentro de banda"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tipo": "regla5_controles_exportacion",
+      "ticker": "SMH",
+      "detalle": "Cámara aprueba 331-0 el Export Controls Modernization Act (ya pasó el Senado); va a Trump. Control del Congreso sobre exportación de chips avanzados, rastreo de chips y presión a aliados (ASML DUV, Japón). Equipos KLA/AMAT/LRCX -4 a -5 %"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tipo": "regla2_cruza_umbral",
+      "ticker": "SMH",
+      "detalle": "vuelve por debajo de -30 % del máximo de 52 semanas (461.57 vs 671.83 = -31,3 %); incluye ex-dividendo de 1,24 USD"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tipo": "resumen_semanal",
+      "ticker": "CSPX.L,SMH,VGIT",
+      "detalle": "semana 21-24 dic: CSPX.L +1,3 %, SMH -4,7 %, VGIT -0,2 %; pesos estimados 70,7 / 15,3 / 14,1; todo dentro de banda; sin sugerencias"
+    }
   ],
   "noticias_vistas": [
     "ap|wall street rallies to its best day in weeks as ai chip stocks lead the way",
@@ -117,5 +268,6 @@
     "benzinga|anthropics 119 stock rebound how qqq qqqm investors are cashing in",
     "schwab|stocks up in shortened session after trade truce"
   ],
-  "respuestas_procesadas": []
+  "respuestas_procesadas": [],
+  "correccion_pendiente": "2026-12-25: el resumen semanal dijo por error que CSPX.L da exposición indirecta a ANT 'vía el S&P 500'; ANT está en el Nasdaq-100 (QQQM) y en AIQ/CHAT, NO consta que esté en el S&P 500. Aclararlo en una línea en el próximo correo y luego borrar este campo."
 }
