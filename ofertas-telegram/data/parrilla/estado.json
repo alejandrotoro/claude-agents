@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   },
   "Falabella": {
    "ok": true,
    "leidos": 254,
    "ofertas": 94,
    "errores": [],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
    "ofertas": 30,
    "errores": [],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,17 +56,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   },
   "Amazon": {
    "ok": true,
-   "leidos": 188,
-   "ofertas": 9,
+   "leidos": 0,
+   "ofertas": 0,
    "errores": [],
-   "fecha": "2026-12-25T20:23:35-05:00"
+   "fecha": "2026-12-26T02:32:24-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-25T20:23:35-05:00",
+ "ultima_revision_tiendas": "2026-12-26T02:32:24-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2437,18 +2437,23 @@
    "precio": 24.99,
    "cupon": null,
    "fecha": "2026-12-24T06:43:49-05:00"
+  },
+  "tg:DescuentosHome/30972": {
+   "precio": 286438,
+   "cupon": null,
+   "fecha": "2026-12-26T02:32:24-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-12-24",
+  "intentado": "2026-12-26",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-25T20:23:35-05:00",
-  "ofertas": 268,
-  "nuevas": 0,
-  "alertas": 0,
+  "fecha": "2026-12-26T02:32:24-05:00",
+  "ofertas": 260,
+  "nuevas": 1,
+  "alertas": 1,
   "tiendas_revisadas": true
  }
 }
