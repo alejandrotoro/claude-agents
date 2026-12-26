@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 253,
-   "ofertas": 94,
+   "leidos": 250,
+   "ofertas": 92,
    "errores": [],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
    "ofertas": 30,
    "errores": [],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,17 +56,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   },
   "Amazon": {
    "ok": true,
-   "leidos": 176,
-   "ofertas": 10,
+   "leidos": 194,
+   "ofertas": 11,
    "errores": [],
-   "fecha": "2026-12-26T09:59:25-05:00"
+   "fecha": "2026-12-26T14:29:36-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-26T09:59:25-05:00",
+ "ultima_revision_tiendas": "2026-12-26T14:29:36-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2442,6 +2442,11 @@
    "precio": 286438,
    "cupon": null,
    "fecha": "2026-12-26T02:32:24-05:00"
+  },
+  "amazon:B0D46BDZCJ": {
+   "precio": 6.99,
+   "cupon": null,
+   "fecha": "2026-12-26T14:29:36-05:00"
   }
  },
  "tema": {
@@ -2450,8 +2455,8 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-26T09:59:25-05:00",
-  "ofertas": 270,
+  "fecha": "2026-12-26T14:29:36-05:00",
+  "ofertas": 269,
   "nuevas": 1,
   "alertas": 1,
   "tiendas_revisadas": true
