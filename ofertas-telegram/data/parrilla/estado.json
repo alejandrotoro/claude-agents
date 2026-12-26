@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   },
   "Falabella": {
    "ok": true,
    "leidos": 254,
    "ofertas": 94,
    "errores": [],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
    "ofertas": 30,
    "errores": [],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,17 +56,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   },
   "Amazon": {
    "ok": true,
-   "leidos": 0,
-   "ofertas": 0,
+   "leidos": 188,
+   "ofertas": 9,
    "errores": [],
-   "fecha": "2026-12-25T15:40:55-05:00"
+   "fecha": "2026-12-25T20:23:35-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-25T15:40:55-05:00",
+ "ultima_revision_tiendas": "2026-12-25T20:23:35-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2445,8 +2445,8 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-25T15:40:55-05:00",
-  "ofertas": 259,
+  "fecha": "2026-12-25T20:23:35-05:00",
+  "ofertas": 268,
   "nuevas": 0,
   "alertas": 0,
   "tiendas_revisadas": true

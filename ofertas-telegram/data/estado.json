@@ -1,12 +1,12 @@
 {
  "ultimo_id": {
-  "DescuentosHome": 30948,
-  "DescuentosTech": 56823,
-  "CuponesYDescuentosCo": 75103
+  "DescuentosHome": 30952,
+  "DescuentosTech": 56826,
+  "CuponesYDescuentosCo": 75110
  },
  "ultima_ejecucion": {
-  "fecha": "2026-12-25T15:40:29-05:00",
-  "nuevas": 5,
+  "fecha": "2026-12-25T20:23:14-05:00",
+  "nuevas": 6,
   "alertas": 3,
   "errores": []
  },
