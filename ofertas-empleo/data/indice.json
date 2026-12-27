@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-26T07:45:00-05:00",
- "ultima_ejecucion": {"fecha": "2026-12-26", "resultado": "Sin nuevas"},
+ "actualizado": "2026-12-27T07:50:00-05:00",
+ "ultima_ejecucion": {"fecha": "2026-12-27", "resultado": "Sin nuevas"},
  "ofertas": {
   "jobgether|technical-lead-ruby-on-rails-ai-native": {"empresa":"Jobgether","titulo":"Technical Lead (Ruby on Rails, AI-Native)","url":"https://jobs.lever.co/jobgether/3af3bbb2-3646-4a73-9d9f-bf2c0b8fb89f","primera_vez":"2026-11-20","ultima_vez":"2026-12-06","fit":84,"enviada":true,"estado":"abierta"},
   "amplemarket|tech-lead": {"empresa":"Amplemarket","titulo":"Tech Lead","url":"https://job-boards.greenhouse.io/amplemarket/jobs/4782681101","primera_vez":"2026-11-20","ultima_vez":"2026-11-20","fit":78,"enviada":true,"estado":"abierta"},
@@ -403,6 +403,13 @@
   "zarego|full-stack-software-engineer-ruby-on-rails-remote-latam-torre": {"empresa":"Zarego","titulo":"Full Stack Software Engineer - Ruby on Rails / Remote LATAM","url":"https://torre.ai/post/NrJY7RAd-zarego-full-stack-software-engineer-ruby-on-rails-remote-latam","primera_vez":"2026-12-25","ultima_vez":"2026-12-25","fit":0,"enviada":false,"estado":"cerrada"},
   "sur|senior-ruby-on-rails-developer-torre": {"empresa":"Sur","titulo":"Senior Ruby on Rails Developer","url":"https://torre.ai/post/Yd6K14Or","primera_vez":"2026-12-25","ultima_vez":"2026-12-25","fit":0,"enviada":false,"estado":"cerrada"},
   "kavren-technologies|senior-full-stack-engineer-remote-latam-contractor": {"empresa":"Kavren Technologies","titulo":"Senior Full-Stack Engineer (Remote, LATAM Contractor)","url":"https://freehire.me/jobs/senior-full-stack-engineer-remote-latam-contractor-kavren-technologies-rzu43tyv","primera_vez":"2026-12-26","ultima_vez":"2026-12-26","fit":0,"enviada":false,"estado":"descartada"},
-  "cloudwalk|staff-software-engineer-ruby": {"empresa":"CloudWalk","titulo":"Staff Software Engineer – Ruby","url":"https://jobs.lever.co/cloudwalk/df1eb004-8d8c-4758-88b7-0725a01bffe1","primera_vez":"2026-12-26","ultima_vez":"2026-12-26","fit":0,"enviada":false,"estado":"descartada"}
+  "cloudwalk|staff-software-engineer-ruby": {"empresa":"CloudWalk","titulo":"Staff Software Engineer – Ruby","url":"https://jobs.lever.co/cloudwalk/df1eb004-8d8c-4758-88b7-0725a01bffe1","primera_vez":"2026-12-26","ultima_vez":"2026-12-26","fit":0,"enviada":false,"estado":"descartada"},
+  "ilogica|desarrollador-rails-react-colombia": {"empresa":"Ilógica","titulo":"Desarrollador Rails React (Colombia)","url":"https://www.getonbrd.com/empleos/programacion/desarrollador-rails-react-colombia-ilogica-remote","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"cerrada"},
+  "alium|staff-rails-engineer": {"empresa":"Alium","titulo":"Staff Rails Engineer","url":"https://gorails.com/jobs/staff-rails-engineer-c992b4cf","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"descartada"},
+  "findem|staff-full-stack-engineer-rails-react": {"empresa":"Findem","titulo":"Staff Full Stack Engineer - Rails & React","url":"https://jobs.therundown.ai/jobs/181882188-staff-full-stack-engineer-rails-react","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"descartada"},
+  "findem|senior-full-stack-engineer-rails-react": {"empresa":"Findem","titulo":"Senior Full Stack Engineer - Rails & React","url":"https://builtin.com/job/senior-full-stack-engineer-rails-react/7835390","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"descartada"},
+  "circle|greenhouse-5112809008": {"empresa":"Circle","titulo":"Senior Full-Stack Software Engineer, Applied AI","url":"https://circle.so/careers/greenhouse--5112809008","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"cerrada"},
+  "santex|senior-ruby-developer": {"empresa":"Santex","titulo":"Senior Ruby Developer","url":"https://builtin.com/job/senior-ruby-developer/4403551","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"cerrada"},
+  "magmalabs|senior-software-engineer-ruby-on-rails": {"empresa":"MagmaLabs","titulo":"Senior Software Engineer (Ruby on Rails)","url":"https://builtin.com/job/senior-software-engineer-ruby-rails/6594025","primera_vez":"2026-12-27","ultima_vez":"2026-12-27","fit":0,"enviada":false,"estado":"cerrada"}
  }
 }
