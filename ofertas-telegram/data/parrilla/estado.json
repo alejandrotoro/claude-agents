@@ -5,28 +5,28 @@
    "leidos": 43,
    "ofertas": 23,
    "errores": [],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 254,
-   "ofertas": 94,
+   "leidos": 255,
+   "ofertas": 93,
    "errores": [],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
-   "ofertas": 31,
+   "ofertas": 29,
    "errores": [],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,32 +41,29 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "Mercado Libre": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
+   "ok": true,
+   "leidos": 268,
+   "ofertas": 16,
    "errores": [
-    "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
-    "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes termicos parrilla: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "delantal parrillero: Mercado Libre pidió verificación (bloqueo anti-bots)",
-    "ganchos para barril: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "Amazon": {
    "ok": true,
-   "leidos": 176,
-   "ofertas": 10,
+   "leidos": 0,
+   "ofertas": 0,
    "errores": [],
-   "fecha": "2026-12-26T18:47:47-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-26T18:47:47-05:00",
+ "ultima_revision_tiendas": "2026-12-27T01:04:18-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2319,9 +2316,9 @@
    "fecha": "2026-12-19T13:36:52-05:00"
   },
   "ml:MCO2072348128": {
-   "precio": 149836,
+   "precio": 128177,
    "cupon": null,
-   "fecha": "2026-12-19T13:36:52-05:00"
+   "fecha": "2026-12-27T01:04:18-05:00"
   },
   "ml:MCO2056710188": {
    "precio": 23193,
@@ -2457,18 +2454,83 @@
    "precio": 110000,
    "cupon": null,
    "fecha": "2026-12-26T18:47:47-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/afiladordecuchillosportat": {
+   "precio": 10942,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/afiladormanualdecuchillos": {
+   "precio": 22703,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:MCO2068874444": {
+   "precio": 77792,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/10ganchosparaasadordeba": {
+   "precio": 32883,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/kit12ganchosparabarrila": {
+   "precio": 29900,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/6ganchosparaasadordebar": {
+   "precio": 19303,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/12ganchosparaasadordeba": {
+   "precio": 47190,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:MCO2069837945": {
+   "precio": 59900,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:MCO52709332": {
+   "precio": 57799,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:MCO59518092": {
+   "precio": 161299,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:https://www.mercadolibre.com.co/docenaganchosaceroinoxida": {
+   "precio": 60350,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:MCO46995057": {
+   "precio": 44910,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
+  },
+  "ml:MCO46993464": {
+   "precio": 31410,
+   "cupon": null,
+   "fecha": "2026-12-27T01:04:18-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-12-26",
+  "intentado": "2026-12-27",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-26T18:47:47-05:00",
-  "ofertas": 271,
-  "nuevas": 2,
-  "alertas": 2,
+  "fecha": "2026-12-27T01:04:18-05:00",
+  "ofertas": 274,
+  "nuevas": 14,
+  "alertas": 14,
   "tiendas_revisadas": true
  }
 }
