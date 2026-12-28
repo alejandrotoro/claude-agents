@@ -520,3 +520,13 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-28 (07:23): **La regla de `_save_result_to_file` se rompio por DECIMOSEPTIMA vez, otra vez con `memory.md` y otra vez por ser la PRIMERA llamada de la completa.** Diecisiete fallos identicos y el mismo molde en todos. El dano se acoto como siempre: relectura CON la bandera para parchear el archivo sin volver a cargarlo. El arreglo real sigue sin hacerse y sigue siendo el mismo — que el PASO 0 del prompt diga literalmente que las DOS lecturas de GitHub van con `_save_result_to_file` y en la misma tanda que Gmail.
 - 2026-12-28 (07:23): **Se condensaron las notas de corrida del 17 al 23 dic en `estado.json`** porque el archivo llego a **63,7 KB, al filo del limite de 64 KB** de `create_or_update_file`: habria empezado a fallar el guardado en dias. Quedo en 43 KB con los 18 comentarios y las notas de metodo intactos. Regla nueva: cuando `estado.json` pase de ~55 KB, la siguiente completa condensa el bloque de registro diario mas viejo (nunca `comentarios`, nunca las notas de metodo) y deja un resumen unico con fechas, fallos de Chrome, frames y huecos.
 - 2026-12-28 (07:23): **Veintisiete dias sin un comentario nuevo** (el ultimo, conyrt, el 1 dic). El lunes despues de Navidad arranca con las dos bandejas clavadas en el baseline: Instagram con diez entradas en el mismo orden y Facebook en dos con la pagina hablando de ultimo. Van **37 dias** sin que Alejo responda ninguno de los seis correos y las nueve propuestas siguen congeladas.
+- 2026-12-28 (08:23): **El guardado en GitHub ya no tiene que pasar por el contexto.** El conector acepta
+  el argumento `content` de `create_or_update_file` por REFERENCIA: `sha256:<hex>:<ruta absoluta>`, con el
+  archivo en la carpeta de trabajo (/home/claude), NO en /tmp. O sea: se lee el archivo con
+  `_save_result_to_file`, se parchea con python/jq sobre el archivo guardado, se imprime solo su SHA-256
+  y se sube por referencia. Con eso una corrida rapida sin novedades cuesta dos lecturas y un guardado
+  casi gratis, y desaparece el riesgo de corromper el JSON al reescribirlo a mano.
+- 2026-12-28 (08:23): Tras la condensacion de la completa de las 07:23, `estado.json` quedo en **43,2 KB**,
+  con holgura frente al limite de 64 KB de `create_or_update_file`. Ya no hay que condensar por ahora.
+- 2026-12-28 (08:23): **Veintisiete dias sin un comentario nuevo** y 37 sin una respuesta de Alejo por
+  correo. El lunes posterior a Navidad arranco igual que el resto de diciembre.
