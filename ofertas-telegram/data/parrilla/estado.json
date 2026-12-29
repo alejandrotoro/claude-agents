@@ -2,31 +2,31 @@
  "fuentes": {
   "Humo Barriles": {
    "ok": true,
-   "leidos": 43,
-   "ofertas": 23,
+   "leidos": 42,
+   "ofertas": 22,
    "errores": [],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "fecha": "2026-12-29T16:22:47-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "fecha": "2026-12-29T16:22:47-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 255,
-   "ofertas": 94,
+   "leidos": 252,
+   "ofertas": 96,
    "errores": [],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "fecha": "2026-12-29T16:22:47-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
-   "ofertas": 29,
+   "ofertas": 30,
    "errores": [],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "fecha": "2026-12-29T16:22:47-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "fecha": "2026-12-29T16:22:47-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,23 +56,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "fecha": "2026-12-29T16:22:47-05:00"
   },
   "Amazon": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
-   "errores": [
-    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
-    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
-    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
-    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
-    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
-   ],
-   "fecha": "2026-12-29T08:44:08-05:00"
+   "ok": true,
+   "leidos": 176,
+   "ofertas": 9,
+   "errores": [],
+   "fecha": "2026-12-29T16:22:47-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-29T08:44:08-05:00",
+ "ultima_revision_tiendas": "2026-12-29T16:22:47-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2568,6 +2562,26 @@
    "precio": 104500,
    "cupon": null,
    "fecha": "2026-12-29T08:44:08-05:00"
+  },
+  "falabella:154699044": {
+   "precio": 29999,
+   "cupon": null,
+   "fecha": "2026-12-29T16:22:47-05:00"
+  },
+  "falabella:128700730": {
+   "precio": 16900,
+   "cupon": null,
+   "fecha": "2026-12-29T16:22:47-05:00"
+  },
+  "falabella:149127401": {
+   "precio": 38000,
+   "cupon": null,
+   "fecha": "2026-12-29T16:22:47-05:00"
+  },
+  "falabella:141219521": {
+   "precio": 28900,
+   "cupon": null,
+   "fecha": "2026-12-29T16:22:47-05:00"
   }
  },
  "tema": {
@@ -2576,10 +2590,10 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-29T08:44:08-05:00",
-  "ofertas": 284,
-  "nuevas": 2,
-  "alertas": 2,
+  "fecha": "2026-12-29T16:22:47-05:00",
+  "ofertas": 286,
+  "nuevas": 4,
+  "alertas": 4,
   "tiendas_revisadas": true
  }
 }
