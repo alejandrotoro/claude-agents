@@ -1,4 +1,4 @@
-# memory.md — agente de comentarios de dieta.
+[Resource from Github at repo://alejandrotoro/claude-agents/sha/9b115ec20fd4aa9e9706e70c01752f53a592b4fa/contents/comentarios-redes/memory.md] # memory.md — agente de comentarios de dieta.
 
 Panadería "dieta." en Manizales, Colombia.
 Instagram **@dieta_mzls** · Página de Facebook **"Dieta"**.
@@ -542,3 +542,6 @@ _(reglas generales que Alejo dio al responder los correos)_
 - 2026-12-29 (07:23): **Veintiocho dias sin un comentario nuevo** (el ultimo, conyrt, el 1 dic) y **39 dias** sin que Alejo responda ninguno de los seis correos. El martes despues de Navidad arranca con las dos bandejas clavadas en el baseline del 1 dic y las nueve propuestas congeladas.
 - 2026-12-30 (10:23): **Tercer modo de caida de Chrome: `navigate` responde 'Browser extension is not connected'.** Los otros dos fueron lista vacia de `list_connected_browsers` (8 dic) y timeout de `tabs_context_mcp` (19 dic). En los tres casos la regla es la misma: NO insistir, registrar en estado.json y NO avisar a Alejo mientras no haya respuestas aprobadas esperando. Las dos caidas anteriores se curaron solas en horas; la revision de bandejas se recupera en la siguiente completa sin perder nada, porque las entradas nuevas entran arriba.
 - 2026-12-30 (10:23): **41 dias sin una sola respuesta de Alejo por correo** y veintinueve dias sin un comentario nuevo. Las nueve propuestas siguen congeladas; la ultima bandeja verificada es la de la completa de 07:23 de hoy.
+
+- 2026-12-30 (16:23): **El tercer modo de caida de Chrome tambien se cura solo.** El 'Browser extension is not connected' de las 10:23 ya no estaba a las 13:23 ni a las 16:23: navegador sano, Business Suite directo sin login y las dos bandejas intactas. Van **tres de tres** modos de falla que se curan solos en horas (Meta con bandejas vacias el 7 dic, extension desconectada el 8 dic, computador dormido el 19 dic) y ahora el cuarto. Ninguno necesito aviso a Alejo ni perdio un comentario: las entradas nuevas entran arriba y la siguiente completa las recupera.
+- 2026-12-30 (16:23): **Treinta dias sin un comentario nuevo** (el ultimo, conyrt, el 1 dic) y **41 dias** sin que Alejo responda ninguno de los seis correos. Diciembre entero cierra con la bandeja quieta en las dos redes y las nueve propuestas congeladas.
