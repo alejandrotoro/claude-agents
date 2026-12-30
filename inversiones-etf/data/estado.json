@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-29T18:50:00-05:00",
+  "actualizado": "2026-12-30T18:55:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-29T18:50:00-05:00",
+    "fecha": "2026-12-30T18:55:00-05:00",
     "modo": "DIARIO",
-    "resultado": "sin correo: CSPX.L ~797,8 (estimado, -0,26 % vs 24-dic; -10,2 % del máximo 888,76); SMH ~444,0 (-1,70 % con dividendo de 0,1696 ex 29-dic; -33,9 % del máximo); VGIT ~57,10 (-0,10 %); pesos 70,8/15,1/14,1 dentro de banda; sin umbrales nuevos. S&P 500 -0,34 % a 7.393,40 (death cross), Nasdaq -0,61 %, MU -4,5 %, 10 años ~5,06-5,10 %. Sin noticias materiales (reglas 4-6). Todo al resumen del viernes"
+    "resultado": "sin correo: CSPX.L ~799,0 (estimado, -0,08 % vs cierre oficial 29-dic 799,66; -10,1 % del máximo 888,76, en el límite del umbral -10); SMH ~437,1 (-1,56 %; -34,9 % del máximo); VGIT 57,14 (+0,09 %); pesos 71,0/14,9/14,1 dentro de banda; sin umbrales nuevos. S&P 500 -0,84 % a 7.331,44 (tercer día a la baja, borra la ganancia de diciembre), Nasdaq -0,83 %, NVDA -2,5 %; minutas de la Fed apuntan a más alzas en 2027 (en línea con lo esperado); 10 años 5,06 %. ANT ~150,7 (+0,2 %) con polémica por prueba de fingerprinting en Claude Desktop. Sin noticias materiales (reglas 4-6). Todo al resumen del viernes"
   },
   "portafolio": {
     "objetivo": {
@@ -20,39 +20,39 @@
     "nota_referencia": "Precios reales de ejecución confirmados en eToro el 2026-12-17: CSPX.L 749.57 (16-dic 03:00 Bogotá, apertura LSE), SMH 417.75 (15-dic 23:07), VGIT 57.75 (16-dic 09:30). Sin comisiones, sin SL/TP, X1, activos reales.",
     "ultimo_rebalanceo": null,
     "pesos_estimados": {
-      "CSPX.L": 0.7077,
-      "SMH": 0.1514,
-      "VGIT": 0.1409
+      "CSPX.L": 0.7096,
+      "SMH": 0.1493,
+      "VGIT": 0.1411
     }
   },
   "precios": {
     "CSPX.L": {
-      "fecha": "2026-12-29",
-      "cierre": 797.8,
-      "nota": "ESTIMADO: no apareció el cierre LSE del 29-dic. Base: cierre oficial LSE 24-dic 799,88 (londonstockexchange.com; investing dio 799,74) x S&P 500 del 28-dic (-0,16 %) y de la mañana del 29-dic (~-0,1 % a las 10 a. m. ET, antes del cierre de Londres). NAV iShares 24-dic 803,32",
-      "var_dia_pct": -0.26,
-      "var_semana_pct": -0.26,
+      "fecha": "2026-12-30",
+      "cierre": 799.0,
+      "nota": "ESTIMADO: cierre oficial LSE 29-dic 799,66 (londonstockexchange.com 'Previous close'; el estimado de ayer 797,8 quedó corto). 30-dic a las 12:41 UK cotizaba 801,1 (+0,18 %) con futuros al alza; el S&P 500 giró a la baja hacia las 10:30 ET, antes del cierre de Londres (11:30 ET). NAV iShares 29-dic 799,30. Confirmar mañana el cierre oficial: si fue >= 799,9 recupera el umbral -10",
+      "var_dia_pct": -0.08,
+      "var_semana_pct": -0.11,
       "max_52s": 888.76,
-      "dist_max_52s_pct": -10.23,
-      "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-5,4 %). Recuperaría el umbral -10 sobre ~799.9"
+      "dist_max_52s_pct": -10.1,
+      "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-5,3 %). Recuperaría el umbral -10 sobre ~799.9"
     },
     "SMH": {
-      "fecha": "2026-12-29",
-      "cierre": 444.0,
-      "nota": "aprox.: stocktitan live blog: SMH cerró -1,70 % ajustado por dividendo; distribución 0,1696 USD con ex-date 29-dic (Fidelity). 451,88 x 0,983 - 0,17 = ~444,0. Fidelity 1:21 PM 444,99. MU -4,5 %",
-      "var_dia_pct": -1.7,
-      "var_semana_pct": -1.04,
+      "fecha": "2026-12-30",
+      "cierre": 437.1,
+      "nota": "aprox.: Yahoo: cayó 1,56 % en la sesión regular desde 444,03 (cierre 29-dic confirmado por etf.com/stockanalysis); rango 436,27-447,67; NAV 444,22 previo. NVDA -2,5 % (AP)",
+      "var_dia_pct": -1.56,
+      "var_semana_pct": -2.6,
       "max_52s": 671.83,
-      "dist_max_52s_pct": -33.9
+      "dist_max_52s_pct": -34.9
     },
     "VGIT": {
-      "fecha": "2026-12-29",
-      "cierre": 57.1,
-      "nota": "aprox.: Morningstar 57,10 a las 14:50 ET (-0,11 %), previo 57,16 (cierre 28-dic, stockanalysis/Yahoo); intradía Vanguard 57,09-57,12. SEC yield 4,88 %; 10 años ~5,06-5,10 %",
-      "var_dia_pct": -0.1,
-      "var_semana_pct": -0.07,
+      "fecha": "2026-12-30",
+      "cierre": 57.14,
+      "nota": "vanguardoffshore.com: precio de mercado 57,14 (+0,05; +0,09 %) y NAV 57,13 al 30-dic. Rendimientos del Tesoro bajaron un poco (10 años 5,06 %)",
+      "var_dia_pct": 0.09,
+      "var_semana_pct": 0.0,
       "max_52s": 60.76,
-      "dist_max_52s_pct": -6.0
+      "dist_max_52s_pct": -5.96
     }
   },
   "similares_semana": {
@@ -85,7 +85,7 @@
     "ANT": {
       "cierre": 157.05,
       "var_semana_pct_aprox": 1.3,
-      "nota": "récord de cierre 24-dic; +89 % desde la IPO (83); cap. ~2,1 billones USD; desbloqueo 5-ene-2027 (hasta 303 M acciones); Citi Buy 185, Jefferies top pick; insiders vendieron ~636 M USD en 3 meses (GuruFocus)"
+      "nota": "récord de cierre 24-dic; +89 % desde la IPO (83); cap. ~2,1 billones USD; desbloqueo 5-ene-2027 (hasta 303 M acciones), luego 353 M el 19-ene y 353 M el 2-feb; Citi Buy 185, Jefferies top pick; insiders vendieron ~636 M USD en 3 meses (GuruFocus)"
     },
     "ANT_21dic": {
       "cierre": 148.5,
@@ -109,9 +109,14 @@
       "nota": "cierre confirmado por fool.com (29-dic). Zacks: +47,5 % en un mes, sugiere esperar mejor entrada; 24/7: 61 veces ventas, sobre el objetivo de Barclays 148"
     },
     "ANT_29dic": {
-      "cierre": 152.84,
-      "var_dia_pct": -0.86,
-      "nota": "Yahoo historical: O 155,22 H 159,54 L 152,68 C 152,84. ARK (ARKX) tiene ~83.700 acciones y el Charitable Trust de Cramer empezó a comprar el 28-dic (24/7 Wall St); Amodei testificará en el Congreso en febrero (Kalshi digest); Rosenblatt objetivo 145"
+      "cierre": 150.34,
+      "var_dia_pct": -2.48,
+      "nota": "CORREGIDO 30-dic: kalkine y jkn.co.kr dan cierre 150,34 (-2,48 %, rango 149,21-159,54, ~113 M acciones); el 152,84 de Yahoo historical era erróneo. ARK (ARKX) y el Charitable Trust de Cramer compran (24/7 Wall St); Amodei testificará en el Congreso en febrero; Rosenblatt objetivo 145"
+    },
+    "ANT_30dic": {
+      "cierre_aprox": 150.69,
+      "var_dia_pct": 0.23,
+      "nota": "TipRanks: +0,23 % a 150,69 pese a cancelaciones de suscripciones (Axios) por una prueba de device fingerprinting en Claude Desktop (15-27 dic, <10 % de cuentas de consumo; Anthropic la desactivó, borra los datos y quitó el código). Media de objetivos de analistas ~149 (bajo el precio)"
     },
     "mercado_22dic": {
       "sp500": 7318.07,
@@ -158,6 +163,20 @@
       "dow": 50455.94,
       "dow_var_pct": -0.05,
       "nota": "Segundo día a la baja; chips restaron ~22 pb al índice (MU -4,54 %, NVDA ~-1 %), megacaps otros 14 pb; Cisco récord (+2,1 %). Primer 'death cross' del S&P 500 desde abril 2025 (media 50 d bajo la de 200 d). 10 años ~5,06 % (swingfolio) / 5,10 % en la mañana (moomoo), 30 años ~5,51 %. Robo de código de modelos Gemini de Alphabet. Sin represalia china concreta nueva"
+    },
+    "mercado_30dic": {
+      "sp500": 7331.44,
+      "sp500_var_pct": -0.84,
+      "sp500_var_semana_pct": -1.3,
+      "sp500_var_anio_pct": 7.1,
+      "nasdaq": 24729.82,
+      "nasdaq_var_pct": -0.83,
+      "nasdaq_var_semana_pct": -1.8,
+      "dow": 49962.51,
+      "dow_var_pct": -0.98,
+      "russell2000_var_pct": -1.53,
+      "vix": 16.82,
+      "nota": "Tercer día a la baja, peor día en dos semanas; 11 sectores en rojo, ~435 acciones abajo; S&P -0,18 % en diciembre con una sesión por delante (AP/stocktitan/TheStreet). NVDA -2,5 %, Alphabet -1,2 %, Meta y Apple abajo; ciberseguridad sube (RBRK +10 %). Minutas de la Fed (2 p. m.) respaldan más alzas en 2027, en línea con la proyección de diciembre (2 alzas). Chicago PMI 53,9 vs 56,0 esperado. 10 años 5,06 % (-1 pb), petróleo WTI 76,36 (-1,7 %), oro 3.532 USD/oz (stockmarketwatch). Dow pierde los 50.000"
     }
   },
   "umbrales_cruzados": {
@@ -232,8 +251,10 @@
     "2026-12-28: ataque de EE. UU. a Cuba; reacción del mercado mínima (S&P 500 -0,16 %).",
     "2026-12-29: S&P 500 -0,34 % (7.393,40) y primer 'death cross' desde abril 2025; rendimiento del bono a 10 años ~5,1 % (30 años ~5,5 %): presión para VGIT y para acciones caras. Micron -4,5 % lideró la caída de chips.",
     "2026-12-29: SMH pagó una segunda distribución pequeña (0,1696 USD, ex-date 29-dic) además de la anual del 21-dic.",
-    "2026-12-29: ANT 152,84 (-0,9 %); Cathie Wood (ARKX) y el fondo de Jim Cramer compran; Amodei testificará en el Congreso en febrero; desbloqueo de acciones el 5-ene (en 'Lo que viene').",
-    "El viernes 1-ene-2027 no hay mercado: el resumen semanal usa los cierres del 31-dic (semana 28-31 dic)."
+    "2026-12-29: ANT 150,34 (-2,5 %; corregido, no 152,84); Cathie Wood (ARKX) y el fondo de Jim Cramer compran; Amodei testificará en el Congreso en febrero; desbloqueo de acciones el 5-ene (303 M), 19-ene y 2-feb (353 M cada uno) (en 'Lo que viene').",
+    "2026-12-30: S&P 500 -0,84 % a 7.331,44, tercer día a la baja, borra la ganancia de diciembre (-0,2 % en el mes); NVDA -2,5 %. Las minutas de la Fed respaldan más alzas en 2027 (en línea con lo esperado; próxima reunión 26-27 ene, mercado ve ~85 % de alza). CSPX.L quedó justo en el límite del -10 % de su máximo (888,76, print anómalo; vs NAV máx. ~-5 %).",
+    "2026-12-30: Anthropic: polémica por una prueba de 'fingerprinting' de dispositivos en Claude Desktop (15-27 dic, <10 % de cuentas de consumo), ya desactivada; Axios reporta cancelaciones de suscripciones; la acción casi no se movió (~150,7).",
+    "El viernes 1-ene-2027 no hay mercado: el resumen semanal usa los cierres del 31-dic (semana 28-31 dic). LSE con media jornada el 31-dic."
   ],
   "noticias_vistas": [
     "ap|wall street rallies to its best day in weeks as ai chip stocks lead the way",
@@ -333,7 +354,23 @@
     "eurasiabusinessnews|stock market today december 29 2026 treasury yields rise and stocks slip as the santa rally stalls",
     "fool|could investing 5000 in anthropic help make you a millionaire",
     "fool|could anthropic stock hit 1000 in 2027",
-    "247wallst|cathie wood and jim cramer are both buying anthropic the stock has soared 69 in a month"
+    "247wallst|cathie wood and jim cramer are both buying anthropic the stock has soared 69 in a month",
+    "yahoo|stock market news for dec 30 2026",
+    "thestreet|stock market today december 30 2026 stocks fall for a third straight day and wipe out the s p 500s december gain",
+    "ap|how major us stock indexes fared wednesday 12 30 2026",
+    "investrade|market review december 30 2026",
+    "swingfolio|us close 30 dec 2026 s p 500 0 84 rbrk 10 17",
+    "stocktitan|stock market today december 30 2026 s p 500 falls for a third day",
+    "vistapglobal|stocks slide as fed minutes point to more 2027 rate hikes while cybersecurity shares surge",
+    "stockmarketwatch|market digest wednesday december 30 2026",
+    "ceoeconomy|s p 500 falls 0 84 to 7331 44 as major indexes log third straight losing session",
+    "trefis|the s p 500 is ending 2026 5 below its record should you sell before 2027",
+    "kalkine|why wednesdays fed minutes could matter more than mondays headlines for stocks",
+    "kalkine|can anthropic recover after a 2 5 slide over the claude desktop fingerprinting test",
+    "tipranks|anthropic stock holds up as angry claude users cancel subscriptions over hidden device check",
+    "financefeeds|anthropic stock 155 303 million shares unlock on 5 january",
+    "chipdispatch|anthropics 303 million-share unlock opens january 5 what to watch",
+    "xtb|nvidia under pressure again us tightens chip export controls singapore charges megaspeed"
   ],
   "respuestas_procesadas": [],
   "correccion_pendiente": "2026-12-25: el resumen semanal dijo por error que CSPX.L da exposición indirecta a ANT 'vía el S&P 500'; ANT está en el Nasdaq-100 (QQQM) y en AIQ/CHAT, NO consta que esté en el S&P 500. Aclararlo en una línea en el próximo correo y luego borrar este campo."
