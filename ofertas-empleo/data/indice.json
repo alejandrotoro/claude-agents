@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-30T07:55:00-05:00",
- "ultima_ejecucion": {"fecha": "2026-12-30", "resultado": "Sin nuevas"},
+ "actualizado": "2026-12-31T07:50:00-05:00",
+ "ultima_ejecucion": {"fecha": "2026-12-31", "resultado": "Sin nuevas"},
  "ofertas": {
   "jobgether|technical-lead-ruby-on-rails-ai-native": {"empresa":"Jobgether","titulo":"Technical Lead (Ruby on Rails, AI-Native)","url":"https://jobs.lever.co/jobgether/3af3bbb2-3646-4a73-9d9f-bf2c0b8fb89f","primera_vez":"2026-11-20","ultima_vez":"2026-12-06","fit":84,"enviada":true,"estado":"abierta"},
   "amplemarket|tech-lead": {"empresa":"Amplemarket","titulo":"Tech Lead","url":"https://job-boards.greenhouse.io/amplemarket/jobs/4782681101","primera_vez":"2026-11-20","ultima_vez":"2026-11-20","fit":78,"enviada":true,"estado":"abierta"},
@@ -37,7 +37,7 @@
   "truelogic|tech-lead-ruby-react-health-care-latam": {"empresa":"Truelogic","titulo":"Tech Lead (Ruby/React) - Health Care (Latam)","url":"https://joinrise.co/truelogic/tech-lead-rubyreact-health-care-latam-b7gc","primera_vez":"2026-11-20","ultima_vez":"2026-12-07","fit":0,"enviada":false,"estado":"cerrada"},
   "recurly|senior-software-engineer-ruby-on-rails": {"empresa":"Recurly","titulo":"Senior Software Engineer, Ruby on Rails","url":"https://jobs.lever.co/recurly/2e768828-8774-410f-9d95-95ab2f4f8509","primera_vez":"2026-11-20","ultima_vez":"2026-12-07","fit":0,"enviada":false,"estado":"descartada"},
   "cobre|site-reliability-engineer-senior": {"empresa":"Cobre","titulo":"Site Reliability Engineer Senior","url":"https://job-boards.greenhouse.io/cobre/jobs/4130480009","primera_vez":"2026-11-20","ultima_vez":"2026-11-20","fit":0,"enviada":false,"estado":"descartada"},
-  "serpapi|senior-fullstack-engineer": {"empresa":"SerpApi","titulo":"Senior Fullstack Engineer","url":"https://serpapi.com/careers/senior-fullstack-engineer","primera_vez":"2026-11-21","ultima_vez":"2026-12-17","fit":89,"enviada":true,"estado":"abierta"},
+  "serpapi|senior-fullstack-engineer": {"empresa":"SerpApi","titulo":"Senior Fullstack Engineer","url":"https://serpapi.com/careers/senior-fullstack-engineer","primera_vez":"2026-11-21","ultima_vez":"2026-12-31","fit":89,"enviada":true,"estado":"abierta"},
   "devlane|sr-backend-engineer-ruby-on-rails": {"empresa":"Devlane","titulo":"Sr. Backend Engineer - Ruby on Rails","url":"https://arc.dev/remote-jobs/j/devlane-sr-backend-engineer-ruby-on-rails-pvbiwdngx3","primera_vez":"2026-11-21","ultima_vez":"2026-12-06","fit":66,"enviada":false,"estado":"no-verificada"},
   "sur|senior-ruby-on-rails-developer": {"empresa":"Sur","titulo":"Senior Ruby on Rails Developer","url":"https://apply.workable.com/surglobal/jobs/view/37825587FE.md","primera_vez":"2026-11-21","ultima_vez":"2026-12-10","fit":0,"enviada":false,"estado":"descartada"},
   "monterail|senior-fullstack-developer-freelancer-ruby-on-rails-and-typescript": {"empresa":"Monterail","titulo":"Senior Fullstack Developer - Freelancer (Ruby on Rails and TypeScript)","url":"https://apply.workable.com/monterail/jobs/view/A5547F50D3.md","primera_vez":"2026-11-21","ultima_vez":"2026-12-19","fit":69,"enviada":false,"estado":"cerrada"},
@@ -429,6 +429,7 @@
   "booster-seo|senior-ruby-on-rails-engineer": {"empresa":"Booster SEO","titulo":"Senior Ruby on Rails Engineer","url":"https://www.workingnomads.com/jobs/senior-ruby-on-rails-engineer-booster-seo","primera_vez":"2026-12-30","ultima_vez":"2026-12-30","fit":0,"enviada":false,"estado":"cerrada"},
   "factored|controller": {"empresa":"Factored","titulo":"Controller","url":"https://job-boards.greenhouse.io/factored/jobs/4636502008","primera_vez":"2026-12-30","ultima_vez":"2026-12-30","fit":0,"enviada":false,"estado":"descartada"},
   "latamcent|mid-senior-ruby-on-rails-developer": {"empresa":"LatAmCent","titulo":"Mid-Senior Ruby on Rails Developer","url":"https://www.remoterocketship.com/gb/company/latamcent/jobs/mid-senior-ruby-on-rails-developer-colombia-remote","primera_vez":"2026-12-30","ultima_vez":"2026-12-30","fit":0,"enviada":false,"estado":"descartada"},
-  "jobgether|senior-ruby-on-rails-developer-6810646b": {"empresa":"Jobgether","titulo":"Senior Ruby On Rails Developer","url":"https://jobgether.com/offer/6810646b7522fcc6fd11b17b-senior-ruby-on-rails-developer","primera_vez":"2026-12-30","ultima_vez":"2026-12-30","fit":0,"enviada":false,"estado":"descartada"}
+  "jobgether|senior-ruby-on-rails-developer-6810646b": {"empresa":"Jobgether","titulo":"Senior Ruby On Rails Developer","url":"https://jobgether.com/offer/6810646b7522fcc6fd11b17b-senior-ruby-on-rails-developer","primera_vez":"2026-12-30","ultima_vez":"2026-12-30","fit":0,"enviada":false,"estado":"descartada"},
+  "jobgether|senior-software-engineer-ee675e38": {"empresa":"Jobgether","titulo":"Senior Software Engineer (Ruby, South America)","url":"https://jobs.lever.co/jobgether/ee675e38-64b8-4ad3-9eb6-84f9958d8901","primera_vez":"2026-12-31","ultima_vez":"2026-12-31","fit":0,"enviada":false,"estado":"no-verificada"}
  }
 }
