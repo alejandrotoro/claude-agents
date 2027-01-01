@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:54:08-05:00",
+ "actualizado": "2027-01-01T06:28:01-05:00",
  "productos": {
   "afilador": "Afilador de cuchillos",
   "guantes": "Guantes térmicos",
@@ -24,25 +24,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:153814676",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador De Cuchillos Electrico Cocina · CHINA",
-   "url": "https://www.falabella.com.co/falabella-co/product/153814675/afilador-de-cuchillos-electrico-cocina",
-   "imagen": "https://media.falabella.com.co/falabellaCO/153814676_01/public",
-   "moneda": "COP",
-   "precio": 12490,
-   "precio_antes": 33900,
-   "descuento": 63,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-28T06:55:19-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:153859661",
@@ -60,7 +42,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-28T06:55:19-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
+  },
+  {
+   "id": "falabella:153814676",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador De Cuchillos Electrico Cocina · CHINA",
+   "url": "https://www.falabella.com.co/falabella-co/product/153814675/afilador-de-cuchillos-electrico-cocina",
+   "imagen": "https://media.falabella.com.co/falabellaCO/153814676_01/public",
+   "moneda": "COP",
+   "precio": 12490,
+   "precio_antes": 33900,
+   "descuento": 63,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2026-12-28T06:55:19-05:00",
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:126259085",
@@ -78,7 +78,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:154835770",
@@ -96,7 +96,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:154857614",
@@ -114,7 +114,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:157489450",
@@ -132,7 +132,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-27T21:57:52-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
+  },
+  {
+   "id": "falabella:158636880",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador de cuchillos eléctrico. · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/158636879/afilador-de-cuchillos-electrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/158636880_01/public",
+   "moneda": "COP",
+   "precio": 42999,
+   "precio_antes": 95000,
+   "descuento": 55,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2027-01-01T06:28:01-05:00",
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:133407703",
@@ -150,7 +168,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-21T14:16:06-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:713011",
@@ -168,7 +186,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-21T14:16:06-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:130769983",
@@ -186,7 +204,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-28T17:45:24-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:3048260",
@@ -204,7 +222,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-22T11:58:39-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:140427101",
@@ -222,43 +240,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B08FWNCNH9",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Longzon 5-in-1 Kitchen Knife Accessories 4 Stage Knife Sharpener & Cut-Resistant Glove, Quickly Sharpens Restores Dull Blades, Stocking Stuffers for Kitchen Home Manual Use,Fits Most Knives & Scissors",
-   "url": "https://www.amazon.com/dp/B08FWNCNH9",
-   "imagen": "https://m.media-amazon.com/images/I/71Iw87jBnnL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 14.99,
-   "precio_antes": 30.99,
-   "descuento": 52,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:154963879",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador De Cuchillos Zebbris Tijeras Navajas Acero Inoxidable · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/154963878/afilador-de-cuchillos-tijeras-navajas-acero-inoxidable",
-   "imagen": "https://media.falabella.com.co/falabellaCO/154963879_01/public",
-   "moneda": "COP",
-   "precio": 19900,
-   "precio_antes": 40900,
-   "descuento": 51,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-31T16:58:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:9937712578839",
@@ -276,25 +258,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B079WWFZY6",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "4-in-1 Kitchen Knife Accessories: 3-Stage Knife Sharpener Helps Repair, Restore, Polish Blades and Cut-Resistant Glove (Black)",
-   "url": "https://www.amazon.com/dp/B079WWFZY6",
-   "imagen": "https://m.media-amazon.com/images/I/81Zk39cqnvL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 14.99,
-   "precio_antes": 30,
-   "descuento": 50,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:141447306",
@@ -312,7 +276,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:141020326",
@@ -330,25 +294,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T21:01:16-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B079J4KT8H",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Kaluns Grilling Accessories, Gifts for Men Christmas Grilling Gifts for Dad, Heavy Duty Stainless Steel BBQ Grill Tools Set for Outdoor Grill with Aluminum Case and Apron, Birthday Gifts for Men",
-   "url": "https://www.amazon.com/dp/B079J4KT8H",
-   "imagen": "https://m.media-amazon.com/images/I/81i+4JZR+dL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 29.99,
-   "precio_antes": 59.99,
-   "descuento": 50,
-   "cupon": null,
-   "temporada": "Navidad",
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119411286",
@@ -366,7 +312,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594822",
@@ -384,7 +330,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:125442232",
@@ -402,7 +348,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:154857334",
@@ -420,7 +366,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "ml:MCO35945689",
@@ -438,7 +384,8 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2026-12-31T21:54:08-05:00",
+   "sin_confirmar": true
   },
   {
    "id": "falabella:119256654",
@@ -456,7 +403,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T21:01:16-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:15628394463511",
@@ -474,7 +421,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:122505408",
@@ -492,7 +439,7 @@
    "temporada": null,
    "nota": "Con tarjeta CMR: $65.900",
    "visto": "2026-12-27T21:57:52-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:151986592",
@@ -510,7 +457,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:15628586385687",
@@ -528,7 +475,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:15628416483607",
@@ -546,7 +493,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:153040829",
@@ -564,7 +511,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T21:01:16-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:156317524",
@@ -582,7 +529,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:711296",
@@ -600,7 +547,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-30T21:44:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:133236439",
@@ -618,7 +565,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:152077751",
@@ -636,7 +583,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:718442",
@@ -654,7 +601,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10406448988439",
@@ -672,7 +619,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119415412",
@@ -690,7 +637,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594835",
@@ -708,7 +655,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594836",
@@ -726,7 +673,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119405846",
@@ -744,7 +691,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594824",
@@ -762,7 +709,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:145385660",
@@ -780,7 +727,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10370772861207",
@@ -798,7 +745,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:151234856",
@@ -816,43 +763,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-21T04:17:32-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B0BZ84MYP4",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "delantal",
-   "titulo": "Canvas Aprons for Men Women, Heavy Duty BBQ Apron with Pockets",
-   "url": "https://www.amazon.com/dp/B0BZ84MYP4",
-   "imagen": "https://m.media-amazon.com/images/I/71J942YDRoL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 14.99,
-   "precio_antes": 22.99,
-   "descuento": 35,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B0HHLRBTKN",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Rolling Knife Sharpener, Knife Sharpener with Diamond & Ceramic Sharpening Discs, 15° & 20° Magnetic Angle Guides for Kitchen, Chef, Pocket & Hard Steel Knives",
-   "url": "https://www.amazon.com/dp/B0HHLRBTKN",
-   "imagen": "https://m.media-amazon.com/images/I/61dev7fDSfL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 39.99,
-   "precio_antes": 61.89,
-   "descuento": 35,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:152176238",
@@ -870,7 +781,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:153401476",
@@ -888,25 +799,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T21:01:16-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B079V77CFL",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Pit Barrel Cooker Stainless Steel Turkey Hook Hanger | Smoker and BBQ Accessory for Turkeys, Chickens, Ducks, Geese, and Other Poultry",
-   "url": "https://www.amazon.com/dp/B079V77CFL",
-   "imagen": "https://m.media-amazon.com/images/I/51AP-ClQ28L._AC_UY218_.jpg",
-   "moneda": "USD",
-   "precio": 17.25,
-   "precio_antes": 25.99,
-   "descuento": 34,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:145667077",
@@ -924,7 +817,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T21:03:06-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119722343",
@@ -942,7 +835,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:145877451",
@@ -960,7 +853,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:712327",
@@ -978,7 +871,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:133236560",
@@ -996,43 +889,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:161087748",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador y Ahumador en Combo Mediano Vikingo 28 Libras Acero inoxidable 25 personas Edición Especial · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/161087747/barril-asador-y-ahumador-en-combo-mediano-vikingo-28-libras-acero-inoxidable-25-personas-edicion-especial",
-   "imagen": "https://media.falabella.com.co/falabellaCO/161087748_01/public",
-   "moneda": "COP",
-   "precio": 690900,
-   "precio_antes": 1025000,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-29T08:44:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:151063827",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador y Ahumador en Combo Mediano Vikingo 28 Libras Acero inoxidable 25 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/151063825/combo-barril-asador-mediano-vikingo-22-libras-acero-inoxidable",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151063827_01/public",
-   "moneda": "COP",
-   "precio": 690900,
-   "precio_antes": 1025000,
-   "descuento": 33,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-17T14:10:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:9872927949079",
@@ -1050,7 +907,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:152601346",
@@ -1068,7 +925,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119409002",
@@ -1086,7 +943,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594823",
@@ -1104,7 +961,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:152086540",
@@ -1122,7 +979,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378891360",
@@ -1140,43 +997,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B09PZDXSLL",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Orange Ninja Serrated & Kitchen Knife Sharpener – 4-Stage Sharpening Tool",
-   "url": "https://www.amazon.com/dp/B09PZDXSLL",
-   "imagen": "https://m.media-amazon.com/images/I/61fhLli2yzL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 24.99,
-   "precio_antes": 35.99,
-   "descuento": 31,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B0HQNJ6X4L",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Rolling Knife Sharpener Kit, Knife Sharpening Kit for Kitchen, Walnut",
-   "url": "https://www.amazon.com/dp/B0HQNJ6X4L",
-   "imagen": "https://m.media-amazon.com/images/I/81umCGV0fXL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 24.99,
-   "precio_antes": 35.99,
-   "descuento": 31,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746382659680",
@@ -1194,7 +1015,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746377744480",
@@ -1212,25 +1033,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:160784293",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Afilador De Cuchillos 3 Etapas · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/160784292/afilador-de-cuchillos-3-etapas",
-   "imagen": "https://media.falabella.com.co/falabellaCO/160784293_01/public",
-   "moneda": "COP",
-   "precio": 35000,
-   "precio_antes": 50000,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-28T06:55:19-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:655264",
@@ -1248,7 +1051,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-23T05:31:32-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:122250235",
@@ -1266,7 +1069,7 @@
    "temporada": null,
    "nota": "Con tarjeta CMR: $165.900",
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746379087968",
@@ -1284,7 +1087,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458491007072",
@@ -1302,25 +1105,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:152079980",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril asador Accesorio Base Para Pollo Entero · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152079979/accesorio-base-pollo-para-barril-asador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152079980_01/public",
-   "moneda": "COP",
-   "precio": 65900,
-   "precio_antes": 94000,
-   "descuento": 30,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053306976",
@@ -1338,7 +1123,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458490876000",
@@ -1356,7 +1141,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458490941536",
@@ -1374,7 +1159,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458490810464",
@@ -1392,7 +1177,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378367072",
@@ -1410,7 +1195,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458490581088",
@@ -1428,7 +1213,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458490646624",
@@ -1446,7 +1231,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458490548320",
@@ -1464,7 +1249,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746375549024",
@@ -1482,7 +1267,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:9289117237527",
@@ -1500,7 +1285,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313052946528",
@@ -1518,7 +1303,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053110368",
@@ -1536,7 +1321,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313052979296",
@@ -1554,7 +1339,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053143136",
@@ -1572,7 +1357,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053241440",
@@ -1590,7 +1375,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053208672",
@@ -1608,7 +1393,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053274208",
@@ -1626,7 +1411,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053175904",
@@ -1644,7 +1429,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313053044832",
@@ -1662,7 +1447,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458488811616",
@@ -1680,7 +1465,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458488746080",
@@ -1698,7 +1483,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458488516704",
@@ -1716,7 +1501,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458488582240",
@@ -1734,7 +1519,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458488385632",
@@ -1752,7 +1537,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458487631968",
@@ -1770,7 +1555,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458484944992",
@@ -1788,7 +1573,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458486452320",
@@ -1806,7 +1591,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458483404896",
@@ -1824,7 +1609,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458482094176",
@@ -1842,7 +1627,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458481078368",
@@ -1860,7 +1645,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458475180128",
@@ -1878,7 +1663,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458474197088",
@@ -1896,7 +1681,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458472296544",
@@ -1914,7 +1699,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458465546336",
@@ -1932,7 +1717,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458463481952",
@@ -1950,7 +1735,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458462105696",
@@ -1968,7 +1753,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458460991584",
@@ -1986,7 +1771,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458455584864",
@@ -2004,7 +1789,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458460172384",
@@ -2022,7 +1807,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:9695828345111",
@@ -2040,7 +1825,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458454241376",
@@ -2058,7 +1843,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458452734048",
@@ -2076,7 +1861,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378661984",
@@ -2094,7 +1879,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378563680",
@@ -2112,7 +1897,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458449784928",
@@ -2130,7 +1915,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458448932960",
@@ -2148,7 +1933,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458447720544",
@@ -2166,7 +1951,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458446377056",
@@ -2184,7 +1969,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746374107232",
@@ -2202,7 +1987,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746375057504",
@@ -2220,7 +2005,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746373976160",
@@ -2238,7 +2023,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458445426784",
@@ -2256,7 +2041,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458439135328",
@@ -2274,7 +2059,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458440806496",
@@ -2292,7 +2077,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458438152288",
@@ -2310,7 +2095,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458436579424",
@@ -2328,7 +2113,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458435301472",
@@ -2346,7 +2131,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458432581728",
@@ -2364,7 +2149,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458431434848",
@@ -2382,7 +2167,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15420715991136",
@@ -2400,7 +2185,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458428289120",
@@ -2418,7 +2203,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458424979552",
@@ -2436,7 +2221,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383609952",
@@ -2454,7 +2239,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383675488",
@@ -2472,7 +2257,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383511648",
@@ -2490,7 +2275,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383347808",
@@ -2508,7 +2293,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383151200",
@@ -2526,7 +2311,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458423177312",
@@ -2544,7 +2329,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746377252960",
@@ -2562,7 +2347,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458419572832",
@@ -2580,7 +2365,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-22T17:13:30-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458411348064",
@@ -2598,7 +2383,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378465376",
@@ -2616,7 +2401,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458409578592",
@@ -2634,7 +2419,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458408300640",
@@ -2652,7 +2437,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458405974112",
@@ -2670,7 +2455,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458404401248",
@@ -2688,7 +2473,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458401026144",
@@ -2706,7 +2491,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458397388896",
@@ -2724,7 +2509,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458396078176",
@@ -2742,7 +2527,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378793056",
@@ -2760,7 +2545,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458394931296",
@@ -2778,7 +2563,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458391162976",
@@ -2796,7 +2581,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458388639840",
@@ -2814,7 +2599,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458388508768",
@@ -2832,7 +2617,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458388213856",
@@ -2850,7 +2635,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458297970784",
@@ -2868,7 +2653,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383806560",
@@ -2886,7 +2671,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458292564064",
@@ -2904,7 +2689,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458291875936",
@@ -2922,7 +2707,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458290729056",
@@ -2940,7 +2725,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458280243296",
@@ -2958,7 +2743,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458278015072",
@@ -2976,7 +2761,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458276868192",
@@ -2994,7 +2779,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458264776800",
@@ -3012,7 +2797,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458260451424",
@@ -3030,7 +2815,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:655266",
@@ -3048,7 +2833,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-23T05:31:32-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:469988",
@@ -3066,7 +2851,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-23T05:31:32-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:160022635",
@@ -3084,7 +2869,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:146689296",
@@ -3102,7 +2887,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T21:01:16-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:147783284",
@@ -3120,43 +2905,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:152414956",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador y Ahumador Mediano Vikingo 28 Libras Acero inoxidable 25 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/152414955/barril-asador-mediano-vikingo-28-libras-acero-inoxidable",
-   "imagen": "https://media.falabella.com.co/falabellaCO/152414956_01/public",
-   "moneda": "COP",
-   "precio": 499900,
-   "precio_antes": 690000,
-   "descuento": 28,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-17T08:29:51-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:158748656",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril asador y ahumador Combo conquistador acero inoxidable Barril Grande 38 Libras 35 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/158748655/barril-asador-y-ahumador-combo-conquistador-vikingo-barriles-acero-inoxidable-barril-grande",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158748656_01/public",
-   "moneda": "COP",
-   "precio": 949900,
-   "precio_antes": 1316900,
-   "descuento": 28,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-17T14:10:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:151515769",
@@ -3174,7 +2923,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:133407287",
@@ -3192,7 +2941,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:718443",
@@ -3210,7 +2959,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:718440",
@@ -3228,7 +2977,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:147782969",
@@ -3246,43 +2995,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:151084210",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador y Ahumador Combo Mediano con Termómetro Inteligente Vikingo 28 Libras Acero inoxidable 25 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/151084209/combo-barril-asador-mediano-con-termometro-inteligente-vikingo-22-libras-acero-inoxidable",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151084210_01/public",
-   "moneda": "COP",
-   "precio": 890900,
-   "precio_antes": 1225000,
-   "descuento": 27,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-29T08:44:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:158775722",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril asador y ahumador Combo Élite con accesorios 28 Libras 25 Personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/158775721/barril-asador-y-ahumador-combo-elite-vikingo-barriles-con-accesorios",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158775722_01/public",
-   "moneda": "COP",
-   "precio": 1099900,
-   "precio_antes": 1508900,
-   "descuento": 27,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-17T14:10:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:141128155",
@@ -3300,7 +3013,25 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T08:44:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
+  },
+  {
+   "id": "falabella:152420252",
+   "fuente": "Falabella",
+   "tipo_fuente": "tienda",
+   "producto": "afilador",
+   "titulo": "Afilador de Cuchillos Eléctrico · GENERICO",
+   "url": "https://www.falabella.com.co/falabella-co/product/152420251/afilador-de-cuchillos-electrico",
+   "imagen": "https://media.falabella.com.co/falabellaCO/152420252_01/public",
+   "moneda": "COP",
+   "precio": 33800,
+   "precio_antes": 45600,
+   "descuento": 26,
+   "cupon": null,
+   "temporada": null,
+   "nota": null,
+   "visto": "2027-01-01T06:28:01-05:00",
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119405533",
@@ -3318,7 +3049,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594826",
@@ -3336,25 +3067,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:158775967",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril asador y ahumador Combo Supremo con accesorios Barril Grande 38 Libras 35 personas · VIKINGO BARRILES",
-   "url": "https://www.falabella.com.co/falabella-co/product/158775965/barril-asador-y-ahumador-combo-supremo-vikingo-barriles-con-accesorios-barril-grande",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158775967_01/public",
-   "moneda": "COP",
-   "precio": 1199900,
-   "precio_antes": 1618900,
-   "descuento": 26,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-17T14:10:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:15652991697175",
@@ -3372,7 +3085,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:8214431662359",
@@ -3390,61 +3103,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:142996596",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio chaquiro para barril ahumador kit de asado · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/142996595/Accesorio-chaquiro-para-barril-ahumador-kit-de-asado",
-   "imagen": "https://media.falabella.com.co/falabellaCO/142996596_01/public",
-   "moneda": "COP",
-   "precio": 76000,
-   "precio_antes": 100000,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:158307020",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Accesorio chaquiro para barril ahumador kit ganchos por 10 + 2 Jaladores · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/158307019/accesorio-chaquiro-para-barril-ahumador-kit-ganchos-por-10-2-jaladores",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158307020_01/public",
-   "moneda": "COP",
-   "precio": 42750,
-   "precio_antes": 56250,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:158263184",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Accesorio de Embutidos para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/158263183/colgador-para-chorizos-y-embutidos-en-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158263184_01/public",
-   "moneda": "COP",
-   "precio": 52250,
-   "precio_antes": 68750,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498733152",
@@ -3462,169 +3121,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143042447",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Base Parrilla para Barril Ahumador Pequeño Chaquiro · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143042446/Accesorio-para-barril-ahumador-base-parrilla-pequena",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143042447_01/public",
-   "moneda": "COP",
-   "precio": 39900,
-   "precio_antes": 52500,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-31T10:29:12-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:142996053",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Cenicero para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/142996052/Accesorio-chaquiro-para-barril-ahumador-cenicero",
-   "imagen": "https://media.falabella.com.co/falabellaCO/142996053_01/public",
-   "moneda": "COP",
-   "precio": 26600,
-   "precio_antes": 35000,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B001CA5LZ6",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "Chef'sChoice 1520 Electric Knife Sharpeners for 15 and 20-Degree Straight and Serrated Knives Diamond Abrasives Precision Angle Control, 3-Stage, White",
-   "url": "https://www.amazon.com/dp/B001CA5LZ6",
-   "imagen": "https://m.media-amazon.com/images/I/611OmXWhPRL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 129.99,
-   "precio_antes": 170.99,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143061717",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Funda protectora grande para barril ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143061715/Funda-protectora-grande-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143061717_01/public",
-   "moneda": "COP",
-   "precio": 76000,
-   "precio_antes": 100000,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143043395",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Funda protectora mediana para barril ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143043394/Funda-protectora-mediana-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143043395_01/public",
-   "moneda": "COP",
-   "precio": 66500,
-   "precio_antes": 87500,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143043103",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Funda protectora pequeña para barril ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143043102/Funda-protectora-pequena-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143043103_01/public",
-   "moneda": "COP",
-   "precio": 57000,
-   "precio_antes": 75000,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143059045",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Kit de 10 Ganchos + 2 Jaladores para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143059044/Accesorio-chaquiro-ganchos-por-10-mas-dos-jaladores",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143059045_01/public",
-   "moneda": "COP",
-   "precio": 42800,
-   "precio_antes": 56250,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143058748",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "ganchos",
-   "titulo": "Kit de 15 Ganchos para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143058747/Accesorio-chaquiro-para-barril-ahumador-kit-ganchos-por-15",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143058748_01/public",
-   "moneda": "COP",
-   "precio": 42750,
-   "precio_antes": 56250,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143040119",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Kit de 6 Pinchos Chaquiro para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143040118/Accesorio-chaquiro-para-barril-ahumador-kit-de-pinchos",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143040119_01/public",
-   "moneda": "COP",
-   "precio": 33250,
-   "precio_antes": 43750,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746383904864",
@@ -3642,79 +3139,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143033371",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Soporte para Pescado de Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143033370/Accesorio-chaquiro-para-barril-ahumador-pescado",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143033371_01/public",
-   "moneda": "COP",
-   "precio": 52250,
-   "precio_antes": 68750,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143033108",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Soporte para Pollo Borracho de Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143033107/Accesorio-chaquiro-para-barril-ahumador-pollo-borracho",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143033108_01/public",
-   "moneda": "COP",
-   "precio": 52250,
-   "precio_antes": 68750,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143041691",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Termómetro para Barriles · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143041690/Termometro-para-barril-ahumador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143041691_01/public",
-   "moneda": "COP",
-   "precio": 47500,
-   "precio_antes": 62500,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:143032807",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Vaporizador para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/143032806/Accesorio-chaquiro-para-barril-ahumador-vaporizador",
-   "imagen": "https://media.falabella.com.co/falabellaCO/143032807_01/public",
-   "moneda": "COP",
-   "precio": 23750,
-   "precio_antes": 31250,
-   "descuento": 24,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:655265",
@@ -3732,7 +3157,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-23T05:31:32-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:119404237",
@@ -3750,7 +3175,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T16:22:47-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594837",
@@ -3768,7 +3193,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T16:22:47-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594839",
@@ -3786,7 +3211,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:718441",
@@ -3804,7 +3229,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:152084600",
@@ -3822,7 +3247,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-17T14:10:13-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:547012",
@@ -3840,25 +3265,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-23T05:31:32-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:142995833",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Canastilla multiuso para Barril Ahumador · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/142995832/Accesorio-chaquiro-para-barril-ahumador-canastilla-multiuso",
-   "imagen": "https://media.falabella.com.co/falabellaCO/142995833_01/public",
-   "moneda": "COP",
-   "precio": 52250,
-   "precio_antes": 66000,
-   "descuento": 21,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:162075009",
@@ -3876,25 +3283,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-26T18:47:47-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "amazon:B0BLXSCGL8",
-   "fuente": "Amazon",
-   "tipo_fuente": "tienda",
-   "producto": "afilador",
-   "titulo": "5 Precision Adjust Knife Sharpener- 3-Stage Premium Kitchen Knife Sharpener",
-   "url": "https://www.amazon.com/dp/B0BLXSCGL8",
-   "imagen": "https://m.media-amazon.com/images/I/51DaIRUdRUL._AC_UL320_.jpg",
-   "moneda": "USD",
-   "precio": 39.99,
-   "precio_antes": 49.99,
-   "descuento": 20,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Confirma en la página que envía a Colombia",
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:594828",
@@ -3912,7 +3301,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:8212667433239",
@@ -3930,7 +3319,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:152211239",
@@ -3948,7 +3337,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-30T04:37:01-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15470002110560",
@@ -3966,7 +3355,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10298134003991",
@@ -3984,7 +3373,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "homecenter:718439",
@@ -4002,7 +3391,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10310475874583",
@@ -4020,7 +3409,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10298156417303",
@@ -4038,7 +3427,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "ml:MCO46257719",
@@ -4056,25 +3445,8 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:120766199",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Barril Asador Ahumador InGrill Basik Mini para 15 Personas · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/120766190/Barril-Asador-y-Ahumador-mini-basik-6-a-8-Libras.",
-   "imagen": "https://media.falabella.com.co/falabellaCO/120766199_01/public",
-   "moneda": "COP",
-   "precio": 299900,
-   "precio_antes": 369900,
-   "descuento": 19,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2026-12-31T21:54:08-05:00",
+   "sin_confirmar": true
   },
   {
    "id": "homecenter:3106087",
@@ -4092,7 +3464,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:159026565",
@@ -4110,7 +3482,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-28T06:55:19-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10310625624343",
@@ -4128,43 +3500,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:119176618",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes de seguridad FIDIO HV PVC Térmico Talla Única · KIM",
-   "url": "https://www.falabella.com.co/falabella-co/product/119176616/Guantes-de-seguridad-FIDIO-HV-PVC-Termico-Talla-Unica",
-   "imagen": "https://media.falabella.com.co/sodimacCO/358995_1/public",
-   "moneda": "COP",
-   "precio": 34900,
-   "precio_antes": 42900,
-   "descuento": 19,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "homecenter:358995",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes de seguridad FIDIO HV PVC Térmico Talla Única · Kim",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/358995/public",
-   "moneda": "COP",
-   "precio": 34900,
-   "precio_antes": 42900,
-   "descuento": 19,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:141129782",
@@ -4182,61 +3518,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:150363251",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Combo Navideño - Barril 12 Libras - Accesorios · AL BARRIL",
-   "url": "https://www.falabella.com.co/falabella-co/product/150363250/combo-navideno-barril-10-libras-accesorios",
-   "imagen": "https://media.falabella.com.co/falabellaCO/150363251_01/public",
-   "moneda": "COP",
-   "precio": 489000,
-   "precio_antes": 600000,
-   "descuento": 18,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-27T08:40:25-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:119164985",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes de seguridad FAVONIO HV PVC Térmico Talla Única · KIM",
-   "url": "https://www.falabella.com.co/falabella-co/product/119164979/Guantes-de-seguridad-FAVONIO-HV-PVC-Termico-Talla-Unica",
-   "imagen": "https://media.falabella.com.co/sodimacCO/358996_1/public",
-   "moneda": "COP",
-   "precio": 46900,
-   "precio_antes": 56900,
-   "descuento": 18,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "homecenter:358996",
-   "fuente": "Homecenter",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes de seguridad FAVONIO HV PVC Térmico Talla Única · Kim",
-   "url": "",
-   "imagen": "https://media.falabella.com/sodimacCO/358996/public",
-   "moneda": "COP",
-   "precio": 46900,
-   "precio_antes": 56900,
-   "descuento": 18,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10059069948183",
@@ -4254,7 +3536,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7746378956896",
@@ -4272,7 +3554,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:15458442313824",
@@ -4290,7 +3572,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313051668576",
@@ -4308,25 +3590,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:151516276",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "COMBO AHUMADOR HASTA 15 PERSONAS EN ACERO INOXIDABLE - INGRILL · IN GRILL",
-   "url": "https://www.falabella.com.co/falabella-co/product/151516275/combo-ahumador-mini-basik-8-libras-en-acero-inoxidable-ingrill",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151516276_01/public",
-   "moneda": "COP",
-   "precio": 399900,
-   "precio_antes": 476900,
-   "descuento": 16,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:141130001",
@@ -4344,7 +3608,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:8300397854999",
@@ -4362,7 +3626,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:8214429270295",
@@ -4380,7 +3644,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:133626156",
@@ -4398,7 +3662,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:10292323352855",
@@ -4416,25 +3680,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:158356809",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "barril",
-   "titulo": "Morral para Transportar Barril Ahumador Chaquiro Pequeño · AHUMADORES CHAQUIRO",
-   "url": "https://www.falabella.com.co/falabella-co/product/158356808/morral-para-transportar-ahumador-pequeno",
-   "imagen": "https://media.falabella.com.co/falabellaCO/158356809_01/public",
-   "moneda": "COP",
-   "precio": 90250,
-   "precio_antes": 104500,
-   "descuento": 14,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-31T01:53:04-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:10313050620000",
@@ -4452,7 +3698,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:15653081743639",
@@ -4470,7 +3716,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-16T01:46:28-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:122276762",
@@ -4488,7 +3734,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-29T21:01:16-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "humo:8624796139799",
@@ -4506,7 +3752,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "falabella:159961802",
@@ -4524,7 +3770,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498274400",
@@ -4542,7 +3788,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498405472",
@@ -4560,7 +3806,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498208864",
@@ -4578,7 +3824,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704499028064",
@@ -4596,7 +3842,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498929760",
@@ -4614,7 +3860,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498569312",
@@ -4632,7 +3878,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "steakbeer:7704498110560",
@@ -4650,7 +3896,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   },
   {
    "id": "ml:MCO46995057",
@@ -4668,7 +3914,8 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-27T01:04:18-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2026-12-31T21:54:08-05:00",
+   "sin_confirmar": true
   },
   {
    "id": "ml:MCO49369401",
@@ -4686,7 +3933,8 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2026-12-31T21:54:08-05:00",
+   "sin_confirmar": true
   },
   {
    "id": "ml:MCO46993464",
@@ -4704,7 +3952,8 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-12-27T01:04:18-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2026-12-31T21:54:08-05:00",
+   "sin_confirmar": true
   },
   {
    "id": "falabella:123076074",
@@ -4722,63 +3971,7 @@
    "temporada": null,
    "nota": null,
    "visto": "2026-11-29T09:52:38-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:151863477",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guante 100% Impermeable Negro Térmicos tres capas Palma antideslizante WP06 · SUOMY",
-   "url": "https://www.falabella.com.co/falabella-co/product/151794247/guante-wp-06",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151863477_01/public",
-   "moneda": "COP",
-   "precio": 91000,
-   "precio_antes": 101000,
-   "descuento": 10,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "falabella:151446191",
-   "fuente": "Falabella",
-   "tipo_fuente": "tienda",
-   "producto": "guantes",
-   "titulo": "Guantes 100% Impermeable Negro Térmicos Tres capas palma antideslizante · GENERICO",
-   "url": "https://www.falabella.com.co/falabella-co/product/151446190/guantes-100-impermeable-negro-termicos-tres-capas-palma-antideslizante",
-   "imagen": "https://media.falabella.com.co/falabellaCO/151446191_01/public",
-   "moneda": "COP",
-   "precio": 89900,
-   "precio_antes": 99900,
-   "descuento": 10,
-   "cupon": null,
-   "temporada": null,
-   "nota": null,
-   "visto": "2026-12-31T21:54:08-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
-  },
-  {
-   "id": "tg:DescuentosHome/30972",
-   "fuente": "Telegram · DescuentosHome",
-   "tipo_fuente": "telegram",
-   "producto": "barril",
-   "titulo": "Barril 12 Libras - Asador & Ahumador - Accesorios",
-   "url": "https://www.facebook.com/permalink.php?id=172360569291366&story_fbid=122249095202110292",
-   "imagen": "https://cdn1.telesco.pe/file/E1m5fDptFAmBUiLq-SkDsnPYeud2vsTKMYne3fqdl9vNQJS63g2rluwmt97OvKUqXVg84A7xnj6nQHJKmyN_HsGdUcrbEAjRdjBbItcgfEh6DvfmrcBUudc0S4QLy9HMw0iuangpsEBbO_UZ3yoJN5E-msYM1BDne0lIHJ2ELbTAgmJEzKbjguW8UwjxrmVQqEDBvJ33CB2k8X9wmO9tZsNq4SaOqMEGZ0DMB9gJB_m8wDMuTSoUg_OlSpoLAFIuXyeZXXJfBJ_nmJEqzeTaIRtuoa8VkLOjA7jaJVzem2BZfb-gLDq0Jhh-wFHNm4iqrxJVQJ_3kDX2HT1X4KFBvA.jpg",
-   "moneda": "COP",
-   "precio": 286438,
-   "precio_antes": null,
-   "descuento": null,
-   "cupon": null,
-   "temporada": null,
-   "nota": "Publicada 2026-12-25 22:46 · Mercado Libre",
-   "link_post": "https://t.me/DescuentosHome/30972",
-   "ts": "2026-12-25T22:46:37-05:00",
-   "visto": "2026-12-26T02:32:24-05:00",
-   "actualizado": "2026-12-31T21:54:08-05:00"
+   "actualizado": "2027-01-01T06:28:01-05:00"
   }
  ],
  "fuentes": {
@@ -4786,35 +3979,35 @@
    "ok": true,
    "leidos": 42,
    "ofertas": 22,
-   "fecha": "2026-12-31T21:54:08-05:00",
+   "fecha": "2027-01-01T06:28:01-05:00",
    "errores": []
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
-   "fecha": "2026-12-31T21:54:08-05:00",
+   "fecha": "2027-01-01T06:28:01-05:00",
    "errores": []
   },
   "Falabella": {
    "ok": true,
    "leidos": 250,
-   "ofertas": 89,
-   "fecha": "2026-12-31T21:54:08-05:00",
+   "ofertas": 57,
+   "fecha": "2027-01-01T06:28:01-05:00",
    "errores": []
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
-   "ofertas": 26,
-   "fecha": "2026-12-31T21:54:08-05:00",
+   "ofertas": 24,
+   "fecha": "2027-01-01T06:28:01-05:00",
    "errores": []
   },
   "Éxito": {
    "ok": false,
    "leidos": 0,
    "ofertas": 0,
-   "fecha": "2026-12-31T21:54:08-05:00",
+   "fecha": "2027-01-01T06:28:01-05:00",
    "errores": [
     "afilador de cuchillos: HTTP 403 (posible bloqueo anti-bots)",
     "guantes para asar: HTTP 403 (posible bloqueo anti-bots)",
@@ -4826,11 +4019,12 @@
    ]
   },
   "Mercado Libre": {
-   "ok": true,
-   "leidos": 96,
-   "ofertas": 5,
-   "fecha": "2026-12-31T21:54:08-05:00",
+   "ok": false,
+   "leidos": 0,
+   "ofertas": 0,
+   "fecha": "2027-01-01T06:28:01-05:00",
    "errores": [
+    "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes termicos parrilla: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "delantal parrillero: Mercado Libre pidió verificación (bloqueo anti-bots)",
@@ -4841,10 +4035,15 @@
   },
   "Amazon": {
    "ok": true,
-   "leidos": 182,
-   "ofertas": 10,
-   "fecha": "2026-12-31T21:54:08-05:00",
-   "errores": []
+   "leidos": 48,
+   "ofertas": 0,
+   "fecha": "2027-01-01T06:28:01-05:00",
+   "errores": [
+    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
+    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
+    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
+    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
+   ]
   }
  },
  "tema_telegram": false
