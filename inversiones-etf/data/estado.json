@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-31T19:05:00-05:00",
+  "actualizado": "2027-01-01T18:55:00-05:00",
   "ultima_ejecucion": {
-    "fecha": "2026-12-31T19:05:00-05:00",
-    "modo": "DIARIO",
-    "resultado": "sin correo: CSPX.L 789,74 (LSE media jornada, -0,71 % vs cierre oficial 30-dic 795,37; semana -1,27 %; -11,1 % del máximo 888,76); SMH 431,04 (-1,40 %; semana ~-4 %; -35,8 % del máximo); VGIT ~56,82 (-0,56 %; -6,5 % del máximo); pesos 70,9/14,9/14,2 dentro de banda; sin umbrales nuevos. S&P 500 -0,90 % a 7.265,61 (cuarto día a la baja; semana -2,2 %; año +6,1 %); 10 años +14 pb a 5,20 % (máximo de fin de año desde 1999) por reporte de posibles ataques de EE. UU. a Irán, petróleo al alza y arancel de 15 % al cobre refinado (vigente 1-ene). NVDA -1,33 % (caso Megaspeed/Singapur). ANT ~-6/-7 % intradía (~143) por reporte NYT de que SpaceX usó Claude para entrenar Grok y Grok 5 beta. Ninguna regla 1-6 se cumple: todo al resumen del viernes"
+    "fecha": "2027-01-01T18:55:00-05:00",
+    "modo": "SEMANAL",
+    "resultado": "correo enviado (resumen semanal; feriado de Año Nuevo, cierres del 31-dic, semana 28-31 dic): CSPX.L 789,74 (semana -1,3 %; -11,1 % del máximo 888,76; NAV 31-dic 785,55); SMH 431,04 (semana ~-4 %; -35,8 %); VGIT ~56,82 (semana ~-0,6 %; -6,5 %); pesos 70,9/14,9/14,2 dentro de banda; sin umbrales nuevos. ANT cierre confirmado 144,70 (-5,65 %, semana -7,9 %). Ley de chips vigente desde 1-ene. 1 sugerencia (evidencia mixta): considerar 65/20/15 en el aporte del 15. Se envió la corrección de ANT/S&P 500. Sin respuestas de Alejo"
   },
   "portafolio": {
     "objetivo": {
@@ -29,17 +29,17 @@
     "CSPX.L": {
       "fecha": "2026-12-31",
       "cierre": 789.74,
-      "nota": "londonstockexchange.com company-page: precio 789,74 (-0,71 %, -5,63) el 31-dic (media jornada, cierre 12:30 GMT); cierre oficial 30-dic 795,37 (el estimado de ayer 799,0 quedó alto: el umbral -10 nunca se recuperó). NAV iShares 30-dic 792,60. Semana vs cierre oficial 24-dic 799,88",
+      "nota": "londonstockexchange.com company-page: precio 789,74 (-0,71 %) el 31-dic (media jornada); cierre oficial 30-dic 795,37. NAV iShares 31-dic 785,55 (-0,89 %); NAV TR YTD 30-dic +8,08 % -> 2026 ~+7,1 %. Semana vs cierre oficial 24-dic 799,88. Próxima sesión LSE: 4-ene",
       "var_dia_pct": -0.71,
       "var_semana_pct": -1.27,
       "max_52s": 888.76,
       "dist_max_52s_pct": -11.14,
-      "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, la distancia sería ~-5,3 %). Recuperaría el umbral -10 sobre ~799.9"
+      "nota_max": "888.76 es el máximo de mercado en LSE (6-ene-2026); el máximo NAV de iShares es 843.55 (con ese, ~-6,9 % usando el NAV 785,55). Ojo: el 6-ene-2027 el print de 888,76 sale de la ventana de 52 semanas; revisar el nuevo máximo 52s (probablemente ~846). Recuperaría el umbral -10 sobre ~799.9"
     },
     "SMH": {
       "fecha": "2026-12-31",
       "cierre": 431.04,
-      "nota": "stockanalysis/investing: cierre 431,04 (-6,10; -1,40 %) desde 437,14 (cierre 30-dic, Fidelity 4:15 PM); rango 427,43-437,60 (Yahoo). Semana aprox. vs cierre 24-dic (~448,8), incluye distribución 0,1696 del 29-dic",
+      "nota": "stockanalysis/investing: cierre 431,04 (-1,40 %) desde 437,14. Semana aprox. vs cierre 24-dic (~448,8), incluye distribución 0,1696 del 29-dic. 2026 TR ~+22 % (totalrealreturns +23,67 % al 29-dic)",
       "var_dia_pct": -1.4,
       "var_semana_pct": -4.0,
       "max_52s": 671.83,
@@ -48,7 +48,7 @@
     "VGIT": {
       "fecha": "2026-12-31",
       "cierre": 56.82,
-      "nota": "aprox.: Morningstar 56,82 (-0,32; -0,55 %) a las 5:12 PM; etf.com 56,76 a las 3:39 PM; previo 57,14. 10 años +14 pb a 5,20 % (CNBC/Bloomberg)",
+      "nota": "aprox.: Morningstar 56,82 (-0,55 %) a las 5:12 PM; previo 57,14. 10 años cerró 2026 en 5,20 % (CNBC/Bloomberg)",
       "var_dia_pct": -0.56,
       "var_semana_pct": -0.56,
       "max_52s": 60.76,
@@ -56,149 +56,71 @@
     }
   },
   "similares_semana": {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-31",
+    "semana": "28-31 dic 2026 (1-ene feriado)",
     "VOO": {
-      "cierre": 680.68,
-      "var_semana_pct_aprox": 1.5,
-      "var_anio_pct_aprox": 8.6,
-      "nota": "semana incluye ex-dividendo 2,04 el 21-dic; S&P 500 7.430,93, semana +1,77 %, año ~+8,6 % (precio)"
+      "var_semana_pct_aprox": -2.2,
+      "var_anio_pct": 6.04,
+      "var_anio_tr_pct": 7.29,
+      "nota": "slickcharts (precio) y totalrealreturns (TR) al 31-dic; semana ~ S&P 500"
     },
     "QQQM": {
-      "cierre": 280.38,
-      "var_semana_pct_aprox": 0.4,
-      "var_anio_pct_aprox": 6.4,
-      "nota": "ex-dividendo 1,48 el 21-dic; año aproximado"
+      "var_semana_pct_aprox": -2.7,
+      "var_anio_tr_pct_aprox": 8.5,
+      "nota": "TR +10,44 % al 29-dic (totalrealreturns) ajustado con 30-31 dic; semana ~ Nasdaq"
     },
     "SOXX": {
-      "cierre": 141.76,
-      "var_semana_pct_aprox": -4.5,
-      "var_anio_pct_aprox": 41,
-      "nota": "SOX semana -4,4 %; año aprox. vs mínimo 52s 100,37 del 31-dic-2025; -35 % del máximo 218,65 (22-jun)"
+      "var_semana_pct_aprox": -4,
+      "var_anio_tr_pct_aprox": 36,
+      "nota": "TR +37,74 % al 30-dic (totalrealreturns); -36,7 % del máximo TR del 22-jun"
     },
     "AIQ": {
-      "cierre": 59.72,
-      "nota": "semana sin dato fiable; retorno 1 año +16,9 % (stockanalysis)"
+      "nota": "sin dato fiable esta semana"
     },
     "IAUM": {
-      "nota": "oro 3.647 USD/oz el 24-dic, -1,2 % en la semana, ~-17 % en el año (USA Today/goldprice)"
+      "var_semana_pct_aprox": -3,
+      "var_anio_pct_aprox": -16,
+      "nota": "oro 3.532 USD/oz el 30-dic; peor año desde 2013 (Admiral Markets/Reuters, SCMP)"
     },
     "ANT": {
-      "cierre": 157.05,
-      "var_semana_pct_aprox": 1.3,
-      "nota": "récord de cierre 24-dic; +89 % desde la IPO (83); cap. ~2,1 billones USD; desbloqueo 5-ene-2027 (hasta 303 M acciones), luego 353 M el 19-ene y 353 M el 2-feb; Citi Buy 185, Jefferies top pick; insiders vendieron ~636 M USD en 3 meses (GuruFocus)"
-    },
-    "ANT_21dic": {
-      "cierre": 148.5,
-      "var_dia_pct": -4.2
-    },
-    "ANT_22dic": {
-      "cierre": 137.85,
-      "var_dia_pct": -7.17
-    },
-    "ANT_23dic": {
-      "cierre": 152.89,
-      "var_dia_pct": 10.9
-    },
-    "ANT_24dic": {
-      "cierre": 157.05,
-      "var_dia_pct": 2.71
-    },
-    "ANT_28dic": {
-      "cierre": 154.16,
-      "var_dia_pct": -1.84,
-      "nota": "cierre confirmado por fool.com (29-dic). Zacks: +47,5 % en un mes, sugiere esperar mejor entrada; 24/7: 61 veces ventas, sobre el objetivo de Barclays 148"
-    },
-    "ANT_29dic": {
-      "cierre": 150.34,
-      "var_dia_pct": -2.48,
-      "nota": "CORREGIDO 30-dic: kalkine y jkn.co.kr dan cierre 150,34 (-2,48 %, rango 149,21-159,54, ~113 M acciones); el 152,84 de Yahoo historical era erróneo. ARK (ARKX) y el Charitable Trust de Cramer compran (24/7 Wall St); Amodei testificará en el Congreso en febrero; Rosenblatt objetivo 145"
-    },
-    "ANT_30dic": {
-      "cierre": 153.37,
-      "var_dia_pct": 2.02,
-      "nota": "CORREGIDO 31-dic: coinglass/fool/financefeeds dan cierre 153,37 (+2,02 %); el 150,69 de TipRanks era intradía. Musk dice que Tesla firmó un acuerdo de largo plazo con Anthropic (financefeeds)"
-    },
-    "mercado_22dic": {
-      "sp500": 7318.07,
-      "sp500_var_pct": -0.42,
-      "nasdaq": 24745.98,
-      "nasdaq_var_pct": -1.08,
-      "sox_var_pct": -4.57
-    },
-    "mercado_23dic": {
-      "sp500": 7378.44,
-      "sp500_var_pct": 0.82,
-      "nasdaq": 25028.96,
-      "nasdaq_var_pct": 1.14,
-      "dow": 50106.46,
-      "sox_var_pct": 1.7,
-      "nota": "tregua EE. UU.-China extendida al 10-jul-2027; PCE de noviembre más caliente"
-    },
-    "mercado_24dic": {
-      "sp500": 7430.93,
-      "sp500_var_pct": 0.71,
-      "nasdaq": 25187.15,
-      "nasdaq_var_pct": 0.63,
-      "dow": 50539.15,
-      "sox_var_pct": -0.9,
-      "sox_var_semana_pct": -4.4,
-      "nota": "sesión corta; Trump dice que firmará la ley de exportación de chips (ABC/NPR: con discreción presidencial sobre qué chips vender). Mercado ve 63 % de probabilidad de alza de la Fed en marzo (Schwab)"
-    },
-    "mercado_28dic": {
-      "sp500": 7418.97,
-      "sp500_var_pct": -0.16,
-      "nasdaq": 25091,
-      "nasdaq_var_pct": -0.38,
-      "dow": 50481.92,
-      "dow_var_pct": -0.11,
-      "sox_var_pct": 0.84,
-      "nota": "Trump (Truth Social, 27-dic) no firma la Export Controls Modernization Act pero la deja ser ley (vigente 1-ene-2027; Blackwell con negación de licencia, tope 50 % a China en chips cubiertos); China amenaza represalias (tierras raras: USAR +13 %). Ataque de EE. UU. a astillero naval en La Habana. SOX abrió -1,7 % y cerró +0,8 %; megacaps restaron. S&P 500 a ~5 % de su máximo (6-oct). LSE cerrada"
-    },
-    "mercado_29dic": {
-      "sp500": 7393.4,
-      "sp500_var_pct": -0.34,
-      "sp500_var_semana_pct": -0.5,
-      "nasdaq": 24936.33,
-      "nasdaq_var_pct": -0.61,
-      "dow": 50455.94,
-      "dow_var_pct": -0.05,
-      "nota": "Segundo día a la baja; chips restaron ~22 pb al índice (MU -4,54 %, NVDA ~-1 %), megacaps otros 14 pb; Cisco récord (+2,1 %). Primer 'death cross' del S&P 500 desde abril 2025 (media 50 d bajo la de 200 d). 10 años ~5,06 % (swingfolio) / 5,10 % en la mañana (moomoo), 30 años ~5,51 %. Robo de código de modelos Gemini de Alphabet. Sin represalia china concreta nueva"
-    },
-    "mercado_30dic": {
-      "sp500": 7331.44,
-      "sp500_var_pct": -0.84,
-      "sp500_var_semana_pct": -1.3,
-      "sp500_var_anio_pct": 7.1,
-      "nasdaq": 24729.82,
-      "nasdaq_var_pct": -0.83,
-      "nasdaq_var_semana_pct": -1.8,
-      "dow": 49962.51,
-      "dow_var_pct": -0.98,
-      "russell2000_var_pct": -1.53,
-      "vix": 16.82,
-      "nota": "Tercer día a la baja, peor día en dos semanas; 11 sectores en rojo, ~435 acciones abajo; S&P -0,18 % en diciembre con una sesión por delante (AP/stocktitan/TheStreet). NVDA -2,5 %, Alphabet -1,2 %, Meta y Apple abajo; ciberseguridad sube (RBRK +10 %). Minutas de la Fed (2 p. m.) respaldan más alzas en 2027, en línea con la proyección de diciembre (2 alzas). Chicago PMI 53,9 vs 56,0 esperado. 10 años 5,06 % (-1 pb), petróleo WTI 76,36 (-1,7 %), oro 3.532 USD/oz (stockmarketwatch). Dow pierde los 50.000"
-    },
-    "ANT_31dic": {
-      "cierre_aprox": 143.3,
-      "var_dia_pct_aprox": -6.6,
-      "nota": "SIN CIERRE CONFIRMADO: intradía 142,4-143,7 (-6 a -7 %; Benzinga 12:02 ET, FourWeekMBA 1:38 PM, Robinhood rango 141,97-153,14). Motivos: NYT (30-dic) dice que ingenieros de SpaceX usaron Claude para entrenar Grok (destilación, prohibida por los términos), Anthropic prioriza seguridad aunque frene modelos nuevos, Musk lanza Grok 5 beta (Yahoo); cae bajo la media de objetivos de analistas. Confirmar cierre con dos fuentes"
+      "cierre": 144.7,
+      "var_dia_pct": -5.65,
+      "var_semana_pct": -7.86,
+      "nota": "cierre 31-dic confirmado (stockanalysis, investor.anthropic.com, TipRanks, coinglass): 144,70, rango 141,97-152,90, vol ~108 M; +74 % sobre IPO 83; -7,9 % del récord 157,05 (24-dic); máximo intradía 161,87. Motivos: NYT (SpaceX usó Claude para entrenar Grok), Grok 5 beta, polémica de la prueba de dispositivos (Umber Finch) y filtración de títulos de chats a Sift; Pomerantz investiga para posibles demandas. Objetivo medio analistas ~149,5. Desbloqueos: 5-ene (303 M), 19-ene (353 M), 2-feb (353 M). Musk: acuerdo de largo plazo Tesla-Anthropic (30-dic)"
     },
     "mercado_31dic": {
       "sp500": 7265.61,
       "sp500_var_pct": -0.9,
       "sp500_var_semana_pct": -2.2,
       "sp500_var_anio_pct": 6.1,
-      "sp500_var_mes_pct": -1.08,
       "nasdaq": 24493.17,
-      "nasdaq_var_pct": -0.96,
+      "nasdaq_var_semana_pct": -2.76,
       "nasdaq_var_anio_pct": 5.3,
       "dow": 49520.78,
-      "dow_var_pct": -0.9,
       "dow_var_anio_pct": 3.0,
-      "russell2000": 2621.44,
-      "nota": "Cuarto día a la baja y cuarto mes a la baja (peor último día de año desde 2015); ~96 % del S&P en rojo. NYT/Bloomberg: Trump sopesa nuevos ataques a Irán -> petróleo (Brent +4 %); arancel de 15 % al cobre refinado desde 1-ene (cobre +10 %); 10 años +14 pb a 5,20 % (cierre de año más alto desde 1999), 2 años 4,98 %, 30 años 5,58 %; dólar en máximo desde abril 2025. NVDA -1,33 % a 134,85 (caso Megaspeed/Singapur, cancelaciones de pedidos; -27 % en 2026), AMD -1,41 %. Energía (XLE) +40 % en el año (AP/TheStreet/fool/CNBC)"
+      "tasa_10a": 5.2,
+      "trm_cop": 3466.66,
+      "nota": "Cuatro días y cuatro meses a la baja. 10 años 5,20 % (máximo de cierre de año desde 1999). TRM 31-dic 3.466,66 (dolar-colombia.com); cierre 2025 3.757,08 -> peso ~+8 % en 2026. Ley de exportación de chips vigente desde 1-ene-2027; China estudia restringir tierras raras (Reuters vía CBS, 23-dic)"
     }
   },
+  "historial_semanal": [
+    {
+      "semana": "2026-12-21/24",
+      "CSPX.L_pct": 1.3,
+      "SMH_pct": -4.7,
+      "VGIT_pct": -0.2,
+      "sp500_pct": 1.77,
+      "ANT_cierre": 157.05
+    },
+    {
+      "semana": "2026-12-28/31",
+      "CSPX.L_pct": -1.27,
+      "SMH_pct": -4.0,
+      "VGIT_pct": -0.6,
+      "sp500_pct": -2.2,
+      "ANT_cierre": 144.7
+    }
+  ],
   "umbrales_cruzados": {
     "CSPX.L": [
       "-10"
@@ -264,22 +186,15 @@
       "tipo": "resumen_semanal",
       "ticker": "CSPX.L,SMH,VGIT",
       "detalle": "semana 21-24 dic: CSPX.L +1,3 %, SMH -4,7 %, VGIT -0,2 %; pesos estimados 70,7 / 15,3 / 14,1; todo dentro de banda; sin sugerencias"
+    },
+    {
+      "fecha": "2027-01-01",
+      "tipo": "resumen_semanal",
+      "ticker": "CSPX.L,SMH,VGIT",
+      "detalle": "semana 28-31 dic: CSPX.L -1,3 %, SMH ~-4 %, VGIT ~-0,6 %; pesos 70,9 / 14,9 / 14,2 dentro de banda; cierre de 2026; ley de chips vigente; sugerencia (mixta) de considerar 65/20/15 en el aporte del 15; corrección ANT/S&P 500 enviada"
     }
   ],
-  "pendiente_resumen_viernes": [
-    "2026-12-28: la ley de exportación de chips será ley el 1-ene-2027 sin firma de Trump (no hubo alerta: continuación de la del 21-dic y SMH cerró +0,7 %). Explicar qué cambia desde el 1-ene y la amenaza de represalias de China (tierras raras).",
-    "2026-12-28: ataque de EE. UU. a Cuba; reacción del mercado mínima (S&P 500 -0,16 %).",
-    "2026-12-29: S&P 500 -0,34 % (7.393,40) y primer 'death cross' desde abril 2025; rendimiento del bono a 10 años ~5,1 % (30 años ~5,5 %): presión para VGIT y para acciones caras. Micron -4,5 % lideró la caída de chips.",
-    "2026-12-29: SMH pagó una segunda distribución pequeña (0,1696 USD, ex-date 29-dic) además de la anual del 21-dic.",
-    "2026-12-29: ANT 150,34 (-2,5 %; corregido, no 152,84); Cathie Wood (ARKX) y el fondo de Jim Cramer compran; Amodei testificará en el Congreso en febrero; desbloqueo de acciones el 5-ene (303 M), 19-ene y 2-feb (353 M cada uno) (en 'Lo que viene').",
-    "2026-12-30: S&P 500 -0,84 % a 7.331,44, tercer día a la baja, borra la ganancia de diciembre (-0,2 % en el mes); NVDA -2,5 %. Las minutas de la Fed respaldan más alzas en 2027 (en línea con lo esperado; próxima reunión 26-27 ene, mercado ve ~85 % de alza). CSPX.L quedó justo en el límite del -10 % de su máximo (888,76, print anómalo; vs NAV máx. ~-5 %).",
-    "2026-12-30: Anthropic: polémica por una prueba de 'fingerprinting' de dispositivos en Claude Desktop (15-27 dic, <10 % de cuentas de consumo), ya desactivada; Axios reporta cancelaciones de suscripciones; la acción casi no se movió (~150,7).",
-    "El viernes 1-ene-2027 no hay mercado: el resumen semanal usa los cierres del 31-dic (semana 28-31 dic). LSE con media jornada el 31-dic.",
-    "2026-12-31: S&P 500 -0,9 % a 7.265,61; semana -2,2 %, diciembre -1,1 %, 2026 +6,1 % (Nasdaq +5,3 %, Dow +3 %). Cuatro días y cuatro meses a la baja. CSPX.L 789,74 (-1,3 % en la semana).",
-    "2026-12-31: el bono a 10 años cerró el año en 5,20 % (+14 pb en el día; el más alto en un cierre de año desde 1999) por reporte de posibles ataques a Irán, petróleo y arancel de 15 % al cobre refinado (vigente 1-ene): VGIT -0,6 % en el día y ~-6,5 % de su máximo. Explicar el efecto en el respaldo (rinde ~4,9 % SEC, pero precio sensible a tasas).",
-    "2026-12-31: SMH 431,04 (-1,4 %; ~-4 % en la semana; -35,8 % del máximo); NVDA cierra 2026 -27 % por el caso Megaspeed (Singapur).",
-    "2026-12-31: ANT cayó ~6-7 % intradía (~143) por reporte NYT de que SpaceX usó Claude para entrenar Grok y por Grok 5 beta; el 30-dic había cerrado en 153,37 (+2,0 %, corregido). Desbloqueo de 303 M acciones el 5-ene."
-  ],
+  "pendiente_resumen_viernes": [],
   "noticias_vistas": [
     "ap|wall street rallies to its best day in weeks as ai chip stocks lead the way",
     "benzinga|chip stocks add 530 billion as micron jumps on apple deal",
@@ -410,8 +325,19 @@
     "fourweekmba|why is anthropic ant stock down today one reason named",
     "fxleaders|anthropic stock ant ends 2026 falling despite bullish analysts as spacex dispute raises questions",
     "financefeeds|anthropic stock 153 musk says tesla signed long-term deal",
-    "fool|anthropic jumped 13 before joining the nasdaq-100 then fell 4 2 on day one"
+    "fool|anthropic jumped 13 before joining the nasdaq-100 then fell 4 2 on day one",
+    "tipranks|anthropic stock ant drops 5 65 on final day of 2026 after claude privacy leak",
+    "stockanalysis|anthropic falls 5 7 researcher says claude desktop sent private chat titles to fraud firm sift",
+    "247wallst|anthropic fell 6 in 2026s final session closing below where jim cramers trust bought in",
+    "prnewswire|investor alert pomerantz law firm investigates claims on behalf of investors of anthropic",
+    "tymtrades|daily market summary fri 1 jan 2027",
+    "marketdailytape|morning tape oil jumped on iran talk and stocks ended the year lower",
+    "tradersagency|chip export law set to take effect january 1 2027 without trumps signature tightening china restrictions",
+    "admiralmarkets|week ahead 4-8 january 2027 will jobs jolt markets",
+    "kalkine|what the first two weeks of january hold for markets an anthropic lockup ces and a gdp date",
+    "fxleaders|week ahead us jobs report ism and eurozone inflation open 2027 trading",
+    "admiralmarkets|gold heads for its worst year since 2013 what drove the 2026 drop",
+    "dolar-colombia|trm vigente el jueves 31 de diciembre del 2026"
   ],
-  "respuestas_procesadas": [],
-  "correccion_pendiente": "2026-12-25: el resumen semanal dijo por error que CSPX.L da exposición indirecta a ANT 'vía el S&P 500'; ANT está en el Nasdaq-100 (QQQM) y en AIQ/CHAT, NO consta que esté en el S&P 500. Aclararlo en una línea en el próximo correo y luego borrar este campo."
+  "respuestas_procesadas": []
 }
