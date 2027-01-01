@@ -5,28 +5,28 @@
    "leidos": 42,
    "ofertas": 22,
    "errores": [],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "fecha": "2026-12-31T21:54:08-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "fecha": "2026-12-31T21:54:08-05:00"
   },
   "Falabella": {
    "ok": true,
    "leidos": 250,
-   "ofertas": 88,
+   "ofertas": 89,
    "errores": [],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "fecha": "2026-12-31T21:54:08-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
    "ofertas": 26,
    "errores": [],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "fecha": "2026-12-31T21:54:08-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,14 +41,13 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "fecha": "2026-12-31T21:54:08-05:00"
   },
   "Mercado Libre": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
+   "ok": true,
+   "leidos": 96,
+   "ofertas": 5,
    "errores": [
-    "afilador de cuchillos: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes para asar: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "guantes termicos parrilla: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "delantal parrillero: Mercado Libre pidió verificación (bloqueo anti-bots)",
@@ -56,23 +55,17 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "fecha": "2026-12-31T21:54:08-05:00"
   },
   "Amazon": {
-   "ok": false,
-   "leidos": 0,
-   "ofertas": 0,
-   "errores": [
-    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
-    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
-    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
-    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)",
-    "barrel smoker accessories: HTTP 503 (posible bloqueo anti-bots)"
-   ],
-   "fecha": "2026-12-31T16:58:28-05:00"
+   "ok": true,
+   "leidos": 182,
+   "ofertas": 10,
+   "errores": [],
+   "fecha": "2026-12-31T21:54:08-05:00"
   }
  },
- "ultima_revision_tiendas": "2026-12-31T16:58:28-05:00",
+ "ultima_revision_tiendas": "2026-12-31T21:54:08-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2588,18 +2581,33 @@
    "precio": 28900,
    "cupon": null,
    "fecha": "2026-12-29T16:22:47-05:00"
+  },
+  "ml:MCO35945689": {
+   "precio": 59900,
+   "cupon": null,
+   "fecha": "2026-12-31T21:54:08-05:00"
+  },
+  "ml:MCO46257719": {
+   "precio": 33390,
+   "cupon": null,
+   "fecha": "2026-12-31T21:54:08-05:00"
+  },
+  "ml:MCO49369401": {
+   "precio": 40410,
+   "cupon": null,
+   "fecha": "2026-12-31T21:54:08-05:00"
   }
  },
  "tema": {
-  "intentado": "2026-12-29",
+  "intentado": "2026-12-31",
   "error": "Bad Request: the chat is not a forum"
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2026-12-31T16:58:28-05:00",
+  "fecha": "2026-12-31T21:54:08-05:00",
   "ofertas": 265,
-  "nuevas": 0,
-  "alertas": 0,
+  "nuevas": 3,
+  "alertas": 3,
   "tiendas_revisadas": true
  }
 }
