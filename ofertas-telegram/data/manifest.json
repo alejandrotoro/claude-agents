@@ -1,6 +1,6 @@
 {
- "actualizado": "2027-01-01T20:20:11-05:00",
- "hoy": "2027-01-01",
+ "actualizado": "2027-01-02T02:54:16-05:00",
+ "hoy": "2027-01-02",
  "canales": [
   "DescuentosHome",
   "DescuentosTech",
@@ -45,8 +45,8 @@
  ],
  "resumen": {
   "2027-01-01": {
-   "total": 22,
-   "con_cupon": 9
+   "total": 24,
+   "con_cupon": 11
   },
   "2026-12-31": {
    "total": 6,

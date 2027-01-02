@@ -5,28 +5,28 @@
    "leidos": 42,
    "ofertas": 22,
    "errores": [],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "fecha": "2027-01-02T02:54:22-05:00"
   },
   "Steak and Beer": {
    "ok": true,
    "leidos": 119,
    "ofertas": 112,
    "errores": [],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "fecha": "2027-01-02T02:54:22-05:00"
   },
   "Falabella": {
    "ok": true,
-   "leidos": 245,
-   "ofertas": 55,
+   "leidos": 250,
+   "ofertas": 51,
    "errores": [],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "fecha": "2027-01-02T02:54:22-05:00"
   },
   "Homecenter": {
    "ok": true,
    "leidos": 216,
    "ofertas": 24,
    "errores": [],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "fecha": "2027-01-02T02:54:22-05:00"
   },
   "Éxito": {
    "ok": false,
@@ -41,7 +41,7 @@
     "accesorios barril asador: HTTP 403 (posible bloqueo anti-bots)",
     "barril asador: HTTP 403 (posible bloqueo anti-bots)"
    ],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "fecha": "2027-01-02T02:54:22-05:00"
   },
   "Mercado Libre": {
    "ok": false,
@@ -56,17 +56,22 @@
     "accesorios barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)",
     "barril asador: Mercado Libre pidió verificación (bloqueo anti-bots)"
    ],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "fecha": "2027-01-02T02:54:22-05:00"
   },
   "Amazon": {
    "ok": true,
-   "leidos": 176,
-   "ofertas": 10,
-   "errores": [],
-   "fecha": "2027-01-01T20:20:39-05:00"
+   "leidos": 16,
+   "ofertas": 1,
+   "errores": [
+    "knife sharpener: HTTP 503 (posible bloqueo anti-bots)",
+    "bbq gloves heat resistant: HTTP 503 (posible bloqueo anti-bots)",
+    "grill apron: HTTP 503 (posible bloqueo anti-bots)",
+    "meat hooks smoker: HTTP 503 (posible bloqueo anti-bots)"
+   ],
+   "fecha": "2027-01-02T02:54:22-05:00"
   }
  },
- "ultima_revision_tiendas": "2027-01-01T20:20:39-05:00",
+ "ultima_revision_tiendas": "2027-01-02T02:54:22-05:00",
  "avisadas": {
   "tg:DescuentosHome/28831": {
    "precio": 10,
@@ -2610,10 +2615,10 @@
  },
  "inicializado": true,
  "ultima_ejecucion": {
-  "fecha": "2027-01-01T20:20:39-05:00",
-  "ofertas": 228,
-  "nuevas": 1,
-  "alertas": 1,
+  "fecha": "2027-01-02T02:54:22-05:00",
+  "ofertas": 215,
+  "nuevas": 0,
+  "alertas": 0,
   "tiendas_revisadas": true
  }
 }
