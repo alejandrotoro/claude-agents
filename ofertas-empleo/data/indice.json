@@ -1,6 +1,6 @@
 {
- "actualizado": "2027-01-01T07:50:00-05:00",
- "ultima_ejecucion": {"fecha": "2027-01-01", "resultado": "Sin nuevas"},
+ "actualizado": "2027-01-02T07:45:00-05:00",
+ "ultima_ejecucion": {"fecha": "2027-01-02", "resultado": "Sin nuevas"},
  "ofertas": {
   "jobgether|technical-lead-ruby-on-rails-ai-native": {"empresa":"Jobgether","titulo":"Technical Lead (Ruby on Rails, AI-Native)","url":"https://jobs.lever.co/jobgether/3af3bbb2-3646-4a73-9d9f-bf2c0b8fb89f","primera_vez":"2026-11-20","ultima_vez":"2026-12-06","fit":84,"enviada":true,"estado":"abierta"},
   "amplemarket|tech-lead": {"empresa":"Amplemarket","titulo":"Tech Lead","url":"https://job-boards.greenhouse.io/amplemarket/jobs/4782681101","primera_vez":"2026-11-20","ultima_vez":"2026-11-20","fit":78,"enviada":true,"estado":"abierta"},
@@ -443,6 +443,11 @@
   "remote-co|senior-software-engineer-fullstack-70ea0490": {"empresa":"Empresa no identificada (Remote.co)","titulo":"Senior Software Engineer, Fullstack","url":"https://remote.co/job-details/senior-software-engineer-fullstack-70ea0490-f3b2-4720-a0ef-b5f50ff0f043","primera_vez":"2027-01-01","ultima_vez":"2027-01-01","fit":0,"enviada":false,"estado":"descartada"},
   "arc-dev|senior-full-stack-engineer-colombia": {"empresa":"Arc.dev (cliente sin nombre)","titulo":"Senior Full Stack Engineer","url":"https://remoterocketship.com/company/arc-dev/jobs/senior-full-stack-rails-engineer-ft-colombia-colombia","primera_vez":"2027-01-01","ultima_vez":"2027-01-01","fit":0,"enviada":false,"estado":"descartada"},
   "pavago|ruby-on-rails-developer-9216716b": {"empresa":"Pavago","titulo":"Ruby on Rails Developer","url":"https://jobs.workable.com/jobs/9216716b-8c2b-43ff-ad06-527bff9af6c6","primera_vez":"2027-01-01","ultima_vez":"2027-01-01","fit":0,"enviada":false,"estado":"descartada"},
-  "lucky-rabbit|backend-developer-remote": {"empresa":"Lucky Rabbit","titulo":"Backend Developer - Remote","url":"https://jobs.workable.com/jobs/fbabd3ec-bc80-479a-b382-492b3a060721","primera_vez":"2027-01-01","ultima_vez":"2027-01-01","fit":0,"enviada":false,"estado":"descartada"}
+  "lucky-rabbit|backend-developer-remote": {"empresa":"Lucky Rabbit","titulo":"Backend Developer - Remote","url":"https://jobs.workable.com/jobs/fbabd3ec-bc80-479a-b382-492b3a060721","primera_vez":"2027-01-01","ultima_vez":"2027-01-01","fit":0,"enviada":false,"estado":"descartada"},
+  "arionkoder|greenhouse-4523003008": {"empresa":"Arionkoder","titulo":"(Greenhouse 4523003008)","url":"https://job-boards.greenhouse.io/arionkoder/jobs/4523003008","primera_vez":"2027-01-02","ultima_vez":"2027-01-02","fit":0,"enviada":false,"estado":"cerrada"},
+  "arionkoder|software-architect": {"empresa":"Arionkoder","titulo":"Software Architect (Technical Lead/Architect LATAM)","url":"https://job-boards.greenhouse.io/arionkoder/jobs/5284709008","primera_vez":"2027-01-02","ultima_vez":"2027-01-02","fit":0,"enviada":false,"estado":"descartada"},
+  "nortal|senior-software-engineer-ruby-on-rails-rubyonremote-74886": {"empresa":"Nortal","titulo":"Senior Software Engineer Ruby on Rails","url":"https://rubyonremote.com/jobs/74886-senior-software-engineer-ruby-on-rails-at-nortal","primera_vez":"2027-01-02","ultima_vez":"2027-01-02","fit":0,"enviada":false,"estado":"cerrada"},
+  "wizeline|senior-ruby-on-rails-software-engineer": {"empresa":"Wizeline","titulo":"Senior Ruby on Rails Software Engineer","url":"https://builtin.com/job/senior-ruby-rails-software-engineer/3539550","primera_vez":"2027-01-02","ultima_vez":"2027-01-02","fit":0,"enviada":false,"estado":"descartada"},
+  "forusall|senior-ruby-on-rails-engineer-ai-computrabajo-medellin": {"empresa":"ForUsAll (FUA Colombia)","titulo":"Senior Ruby on Rails Engineer AI (Medellín)","url":"https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-senior-ruby-on-rails-engineer-ai-en-medellin-8FC7621445024C2F61373E686DCF3405","primera_vez":"2027-01-02","ultima_vez":"2027-01-02","fit":0,"enviada":false,"estado":"descartada"}
  }
 }
